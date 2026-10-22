@@ -12,6 +12,10 @@
 
 [cet_full_list.json](https://github.com/exam-data/CETVocabulary/blob/master/cet_full_list.json) 里面存储了所有的数据，字段包括 `序号`、`词频`、`六级`、`单词`、`释义`、`其他拼写`、`分类名称`（117 个语义主题分类，与考研词汇数据一致）、`CEFR等级`、`学术词汇`、`高级词汇`、`综合得分`（智能重排评分）、`例句`、`例句翻译`、`例句来源`（与考研词汇重合的词条直接继承其例句，来源标注照旧；其余词条为生成短句）。另提供 `cet_reranked.json` / `cet_reranked_simple.json`（及同名 sql）智能重排版本，规则与考研词汇一致。也已转换成 [sql 文件](https://github.com/exam-data/CETVocabulary/blob/master/cet_full_list.sql)。
 
+## 衍生数据
+
+- `cet_beyond_ks3000.json`（及同名 sql）：剔除《普通高中英语课程标准（2017 年版 2020 年修订）》课标 3000 词后剩余的 **2734** 个超课标词（含 `原序号` 回溯主表）。
+
 本仓库数据基于 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 共享，程序基于 [MIT License](https://github.com/exam-data/CETVocabulary/blob/master/LICENSE-CODE).
 
 去 [Release 页面](https://github.com/exam-data/CETVocabulary/releases)下载 PDF 版本。
