@@ -34,7 +34,7 @@ INSERT INTO `cet_reranked` VALUES (2, 1373, 84, '★', 'cognitive', '认知的',
 
 INSERT INTO `cet_reranked` VALUES (3, 2060, 41, NULL, 'exploit', '开发、利用', NULL, '土地、地形与自然资源', 'B2', 1, 1, 112.38, 'exploit this opportunity', '利用这个机会', '真题 2011英一·T3');
 
-INSERT INTO `cet_reranked` VALUES (4, 2072, 41, NULL, 'utility', '实用、公共设施', NULL, '工具、器械与设备', 'B2', 1, 1, 112.38, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4, 2072, 41, NULL, 'utility', '实用、公共设施', NULL, '工具、器械与设备', 'B2', 1, 1, 112.38, 'The utility of this tool is obvious.', '这个工具的实用性显而易见。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5, 1746, 56, NULL, 'profound', '深刻的', NULL, '知识、学问与智慧', NULL, 1, 1, 110.43, 'a profound effect on us', '对我们深远的影响', '真题 2012英一·T1');
 
@@ -62,7 +62,7 @@ INSERT INTO `cet_reranked` VALUES (16, 2098, 40, NULL, 'render', '使得、给�
 
 INSERT INTO `cet_reranked` VALUES (17, 1596, 65, NULL, 'curriculum', '课程', NULL, '学科、课程与学术研究', 'B1', 1, 1, 106.9, 'curriculum reform', '课程改革', '真题 2014英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (18, 2706, 22, NULL, 'utilize', '利用', NULL, '通用动词(难以归类的行为)', 'B2', 1, 1, 106.35, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (18, 2706, 22, NULL, 'utilize', '利用', NULL, '通用动词(难以归类的行为)', 'B2', 1, 1, 106.35, 'We should utilize the library resources for our research.', '我们应该利用图书馆资源进行研究。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (19, 2255, 34, '★', 'elaborate', '复杂的、详尽的', NULL, '制造、破坏与物理改变', NULL, 1, 1, 105.55, 'elaborate policies', '详细制定政策', '真题 2005·T4');
 
@@ -124,7 +124,7 @@ INSERT INTO `cet_reranked` VALUES (47, 674, 228, NULL, 'fit', '健康的、适�
 
 INSERT INTO `cet_reranked` VALUES (48, 3489, 10, '★', 'adverse', '不利的', NULL, '缺点、问题与负面评价', 'B2', 1, 1, 98.98, 'adverse weather conditions', '不利的天气条件', '真题 2019英一·T1');
 
-INSERT INTO `cet_reranked` VALUES (49, 2944, 17, '★', 'conserve', '保护、节约', NULL, '环境、生态与污染', NULL, 1, 1, 98.9, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (49, 2944, 17, '★', 'conserve', '保护、节约', NULL, '环境、生态与污染', NULL, 1, 1, 98.9, 'We should conserve water in our daily life.', '我们在日常生活中应该节约用水。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (50, 1430, 78, NULL, 'faculty', '能力、院系', NULL, '教育机构与设施', 'B2', 1, 0, 98.69, 'The faculty of memory declines with age.', '记忆能力会随着年龄增长而衰退。', 'DeepSeek');
 
@@ -140,7 +140,7 @@ INSERT INTO `cet_reranked` VALUES (55, 4, 28550, NULL, 'and', '和', NULL, '介�
 
 INSERT INTO `cet_reranked` VALUES (56, 776, 189, NULL, 'aspect', '样子、方面', NULL, '整体、部分与组成', 'B1', 1, 0, 97.47, 'the most important aspect', '最重要的一个方面', '真题 2007·T2');
 
-INSERT INTO `cet_reranked` VALUES (57, 1564, 68, '★', 'slash', '斜杠、削减、砍', NULL, '制造、破坏与物理改变', 'B2', 1, 0, 97.34, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (57, 1564, 68, '★', 'slash', '斜杠、削减、砍', NULL, '制造、破坏与物理改变', 'B2', 1, 0, 97.34, 'The school decided to slash its travel budget.', '学校决定大幅削减差旅预算。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (58, 21, 6132, NULL, 'more', '更多的', NULL, '数量、程度与范围', 'B1', 0, 0, 97.21, 'More research is needed to confirm these findings.', '需要更多研究来证实这些发现。', 'DeepSeek');
 
@@ -162,7 +162,7 @@ INSERT INTO `cet_reranked` VALUES (66, 1711, 58, '★', 'trait', '特征', NULL,
 
 INSERT INTO `cet_reranked` VALUES (67, 1713, 58, NULL, 'virtue', '美德、优点', NULL, '优点、美德与正面评价', 'B2', 1, 0, 95.78, 'have the virtue of simplicity', '具有简单的优点', '真题 2011英二·T2');
 
-INSERT INTO `cet_reranked` VALUES (68, 3324, 12, '★', 'degrade', '贬低、降低、降解', NULL, '缺点、问题与负面评价', NULL, 1, 1, 95.65, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (68, 3324, 12, '★', 'degrade', '贬低、降低、降解', NULL, '缺点、问题与负面评价', NULL, 1, 1, 95.65, 'Plastic bags degrade slowly in the soil.', '塑料袋在土壤中降解缓慢。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (69, 3366, 12, NULL, 'peasant', '农民', NULL, '农业、种植与畜牧', NULL, 1, 1, 95.65, 'The peasant worked hard to support his family.', '那个农民辛勤劳作以养家糊口。', 'DeepSeek');
 
@@ -226,7 +226,7 @@ INSERT INTO `cet_reranked` VALUES (98, 1088, 121, NULL, 'stock', '股票、库�
 
 INSERT INTO `cet_reranked` VALUES (99, 3647, 9, '★', 'discourse', '讨论、谈话', 'discorse', '说、讲与口头表达', NULL, 1, 1, 93.03, 'discourse analysis', '语篇分析', '真题 2006·T1');
 
-INSERT INTO `cet_reranked` VALUES (100, 3696, 9, '★', 'physiological', '生理学的', NULL, '人体部位与生理机能', NULL, 1, 1, 93.03, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (100, 3696, 9, '★', 'physiological', '生理学的', NULL, '人体部位与生理机能', NULL, 1, 1, 93.03, 'The study focuses on physiological changes during sleep.', '这项研究关注睡眠期间的生理变化。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (101, 3725, 9, '★', 'vegetation', '植物', NULL, '生物、动物与植物', NULL, 1, 1, 93.03, 'Thick vegetation covers the mountain slopes.', '茂密的植物覆盖着山坡。', 'DeepSeek');
 
@@ -258,7 +258,7 @@ INSERT INTO `cet_reranked` VALUES (114, 2086, 40, NULL, 'harvest', '收获', NUL
 
 INSERT INTO `cet_reranked` VALUES (115, 2104, 40, NULL, 'transmit', '传送、发射', NULL, '通讯、邮政与联络', 'B2', 1, 0, 92.14, 'The satellite transmits signals to remote regions worldwide.', '这颗卫星向全球偏远地区传送信号。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (116, 3843, 8, '★', 'swap', '交换', NULL, '贸易、市场与买卖', NULL, 1, 1, 91.97, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (116, 3843, 8, '★', 'swap', '交换', NULL, '贸易、市场与买卖', NULL, 1, 1, 91.97, 'Let\'s swap seats so we can sit together.', '我们交换一下座位吧，这样就能坐在一起了。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (117, 2123, 39, NULL, 'ultimate', '终极', NULL, '开始、结束与持续', 'B2', 1, 0, 91.89, 'the ultimate status', '最高地位', '真题 2018英一·T4');
 
@@ -284,7 +284,7 @@ INSERT INTO `cet_reranked` VALUES (127, 234, 732, NULL, 'sentence', '句子、�
 
 INSERT INTO `cet_reranked` VALUES (128, 1254, 97, NULL, 'contract', '合同、缩小', NULL, '法律、法规与司法', 'B2', 0, 1, 90.85, 'renew a contract', '为合同续期', '真题 2017英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (129, 3859, 7, '★', 'aesthetic', '美学', NULL, '艺术、音乐与美术', NULL, 1, 1, 90.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (129, 3859, 7, '★', 'aesthetic', '美学', NULL, '艺术、音乐与美术', NULL, 1, 1, 90.79, 'The course explores the aesthetic of modern art.', '这门课程探讨现代艺术的美学。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (130, 3885, 7, '★', 'denote', '表示', NULL, '语言、文字与符号', NULL, 1, 1, 90.79, 'a red light denotes no traffic', '红灯表示禁止通行', '真题 2005·T4');
 
@@ -370,9 +370,9 @@ INSERT INTO `cet_reranked` VALUES (170, 2529, 26, '★', 'precede', '先于', NU
 
 INSERT INTO `cet_reranked` VALUES (171, 2544, 26, '★', 'toxic', '有毒的', NULL, '环境、生态与污染', 'B2', 1, 0, 87.96, 'toxic substances', '有毒的物质', '真题 2010英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (172, 4137, 5, '★', 'artifact', '人工制品', NULL, '通用名词(具体物件杂项)', NULL, 1, 1, 87.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (172, 4137, 5, '★', 'artifact', '人工制品', NULL, '通用名词(具体物件杂项)', NULL, 1, 1, 87.92, 'The museum displays an ancient stone artifact.', '博物馆展出了一件古代石制人工制品。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (173, 4155, 5, '★', 'connotation', '涵义', NULL, '语言、文字与符号', NULL, 1, 1, 87.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (173, 4155, 5, '★', 'connotation', '涵义', NULL, '语言、文字与符号', NULL, 1, 1, 87.92, 'The word \'home\' has a warm connotation.', '“家”这个词带有温暖的涵义。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (174, 316, 535, NULL, 'sense', '感觉', NULL, '记忆、注意与心智感知', 'B2', 0, 0, 87.84, 'She felt a deep sense of relief after the exam.', '考试结束后，她感到一种深深的如释重负感。', 'DeepSeek');
 
@@ -580,7 +580,7 @@ INSERT INTO `cet_reranked` VALUES (275, 4605, 3, '★', 'synthesis', '合成', N
 
 INSERT INTO `cet_reranked` VALUES (276, 457, 357, NULL, 'force', '强迫、迫使', NULL, '领导、权力与服从', 'B2', 0, 0, 83.81, 'the force of the explosion', '爆炸的力量', '真题 2023英一·T1');
 
-INSERT INTO `cet_reranked` VALUES (277, 1927, 47, NULL, 'unemployed', '失业的', NULL, '工作、就业与职业生涯', 'B1', 1, 0, 83.71, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (277, 1927, 47, NULL, 'unemployed', '失业的', NULL, '工作、就业与职业生涯', 'B1', 1, 0, 83.71, 'He has been unemployed since last summer.', '他从去年夏天起就一直失业。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (278, 2459, 28, '★', 'momentum', '势头', NULL, '物理、化学与实验', NULL, 1, 0, 83.67, 'gain momentum', '获得动力', '真题 2010英二·T1');
 
@@ -664,7 +664,7 @@ INSERT INTO `cet_reranked` VALUES (317, 2560, 25, NULL, 'emit', '放射', NULL, 
 
 INSERT INTO `cet_reranked` VALUES (318, 2561, 25, '★', 'entity', '实体', NULL, '抽象概念与泛指名词(其他)', NULL, 1, 0, 82.58, 'The company is a legal entity with limited liability.', '该公司是一个承担有限责任的法律实体。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (319, 2571, 25, '★', 'pesticide', '农药', NULL, '农业、种植与畜牧', NULL, 1, 0, 82.58, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (319, 2571, 25, '★', 'pesticide', '农药', NULL, '农业、种植与畜牧', NULL, 1, 0, 82.58, 'Farmers should use less pesticide on their crops.', '农民应少给庄稼使用农药。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (320, 525, 311, NULL, 'factor', '因素、因子', NULL, '原因、理由与根据', 'B2', 0, 0, 82.43, 'a major factor', '一个主要因素', '真题 2007·T1');
 
@@ -692,7 +692,7 @@ INSERT INTO `cet_reranked` VALUES (331, 2095, 40, NULL, 'primitive', '原始的�
 
 INSERT INTO `cet_reranked` VALUES (332, 3156, 14, NULL, 'dense', '浓密的、密集的', NULL, '数量、程度与范围', 'B2', 1, 0, 82.08, 'a dense crowd', '密集的人群', '真题 2017英一·T2');
 
-INSERT INTO `cet_reranked` VALUES (333, 3164, 14, NULL, 'fiber', '纤维', NULL, '材料、原料与物质', 'B2', 1, 0, 82.08, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (333, 3164, 14, NULL, 'fiber', '纤维', NULL, '材料、原料与物质', 'B2', 1, 0, 82.08, 'Vegetables are rich in fiber and vitamins.', '蔬菜富含纤维和维生素。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (334, 3204, 14, NULL, 'thread', '线', NULL, '材料、原料与物质', 'B2', 1, 0, 82.08, 'The needle is too small to hold the thread.', '针太小了，穿不进这根线。', 'DeepSeek');
 
@@ -762,13 +762,13 @@ INSERT INTO `cet_reranked` VALUES (366, 25, 5481, NULL, 'this', '这', NULL, '�
 
 INSERT INTO `cet_reranked` VALUES (367, 590, 271, NULL, 'picture', '图片', NULL, '艺术、音乐与美术', 'B2', 0, 0, 81.06, 'the true picture', '真实的情况', '真题 2007·T3');
 
-INSERT INTO `cet_reranked` VALUES (368, 4712, 2, '★', 'incumbent', '在职者、在职的', NULL, '职业与职位', NULL, 1, 1, 80.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (368, 4712, 2, '★', 'incumbent', '在职者、在职的', NULL, '职业与职位', NULL, 1, 1, 80.99, 'The incumbent mayor visited our campus today.', '现任市长今天参观了我们校园。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (369, 4730, 2, '★', 'maternal', '慈母般的', NULL, '家庭与亲属关系', NULL, 1, 1, 80.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (369, 4730, 2, '★', 'maternal', '慈母般的', NULL, '家庭与亲属关系', NULL, 1, 1, 80.99, 'She gave me a maternal smile.', '她给了我一个慈母般的微笑。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (370, 4777, 2, '★', 'tract', '小册子', NULL, '新闻媒体与出版', NULL, 1, 1, 80.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (370, 4777, 2, '★', 'tract', '小册子', NULL, '新闻媒体与出版', NULL, 1, 1, 80.99, 'She handed me a tract about saving energy.', '她递给我一本关于节能的小册子。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (371, 4778, 2, '★', 'trauma', '创伤', NULL, '健康、疾病与医疗', NULL, 1, 1, 80.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (371, 4778, 2, '★', 'trauma', '创伤', NULL, '健康、疾病与医疗', NULL, 1, 1, 80.99, 'The accident left him with deep emotional trauma.', '那场事故给他留下了深深的情感创伤。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (372, 1246, 98, NULL, 'pace', '速度、行进', NULL, '走、跑、跳与身体移动', 'B1', 0, 1, 80.95, 'increase my pace', '加快我的步伐', '真题 2013英一·T1');
 
@@ -794,7 +794,7 @@ INSERT INTO `cet_reranked` VALUES (382, 3320, 12, '★', 'chunk', '厚块、大�
 
 INSERT INTO `cet_reranked` VALUES (383, 239, 707, NULL, 'lead', '带领', NULL, '领导、权力与服从', 'B1', 0, 0, 80.62, 'Strong leaders can lead their teams through difficult times.', '强有力的领导者能带领团队度过艰难时期。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (384, 1715, 57, NULL, 'automate', '使自动化', NULL, '科学、技术与发明', NULL, 0, 1, 80.6, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (384, 1715, 57, NULL, 'automate', '使自动化', NULL, '科学、技术与发明', NULL, 0, 1, 80.6, 'The factory plans to automate its assembly line.', '这家工厂计划将装配线自动化。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (385, 617, 258, NULL, 'experiment', '实验', NULL, '物理、化学与实验', 'B2', 0, 0, 80.57, 'design an experiment', '设计一个实验', '真题 2007·T1');
 
@@ -808,7 +808,7 @@ INSERT INTO `cet_reranked` VALUES (389, 242, 700, NULL, 'off', '关闭、不在�
 
 INSERT INTO `cet_reranked` VALUES (390, 2753, 20, '★', 'allocate', '分配', NULL, '给予、获得与占有', NULL, 1, 0, 80.45, 'allocate funds for the new project', '把资金拨给新项目', '真题 2023英二·T2');
 
-INSERT INTO `cet_reranked` VALUES (391, 2782, 20, NULL, 'halfway', '不彻底的、中途的', NULL, '数量、程度与范围', NULL, 1, 0, 80.45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (391, 2782, 20, NULL, 'halfway', '不彻底的、中途的', NULL, '数量、程度与范围', NULL, 1, 0, 80.45, 'We stopped halfway through the long movie.', '我们看那部长电影看到一半就停了。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (392, 2787, 20, NULL, 'initiate', '开始', NULL, '开始、结束与持续', NULL, 1, 0, 80.45, 'The government initiated a new policy to reduce pollution.', '政府启动了一项减少污染的新政策。', 'DeepSeek');
 
@@ -846,7 +846,7 @@ INSERT INTO `cet_reranked` VALUES (408, 1801, 53, NULL, 'amateur', '业余爱好
 
 INSERT INTO `cet_reranked` VALUES (409, 3404, 11, NULL, 'axis', '轴', NULL, '数学、数量与计算', 'B2', 1, 0, 79.85, 'The Earth rotates on its axis once a day.', '地球每天绕其轴自转一次。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (410, 3428, 11, '★', 'flip', '翻转、掷', NULL, '移动、运输与位置变化(通用动词)', 'B2', 1, 0, 79.85, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (410, 3428, 11, '★', 'flip', '翻转、掷', NULL, '移动、运输与位置变化(通用动词)', 'B2', 1, 0, 79.85, 'She likes to flip pancakes in the pan.', '她喜欢在锅里翻转煎饼。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (411, 3444, 11, NULL, 'neat', '整洁的', NULL, '优点、美德与正面评价', 'B2', 1, 0, 79.85, 'She keeps her desk neat and organized.', '她保持书桌整洁有序。', 'DeepSeek');
 
@@ -986,7 +986,7 @@ INSERT INTO `cet_reranked` VALUES (478, 740, 206, NULL, 'deep', '深的', NULL, 
 
 INSERT INTO `cet_reranked` VALUES (479, 741, 206, NULL, 'fire', '火、开除', NULL, '火、光与热', 'B2', 0, 0, 78.33, 'hire and fire the staff', '招聘和解雇职员', '真题 2022英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (480, 2498, 27, NULL, 'shortly', '立刻', NULL, '副词(方式/时间/程度)', 'B1', 1, 0, 78.32, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (480, 2498, 27, NULL, 'shortly', '立刻', NULL, '副词(方式/时间/程度)', 'B1', 1, 0, 78.32, 'The meeting will begin shortly after lunch.', '会议将在午饭后立刻开始。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (481, 1469, 75, NULL, 'leisure', '空闲、悠闲', NULL, '娱乐、游戏与休闲', 'A2', 1, 0, 78.31, 'have leisure to read', '有闲暇读书', '真题 2016英一·T2');
 
@@ -1034,7 +1034,7 @@ INSERT INTO `cet_reranked` VALUES (502, 1511, 71, NULL, 'brief', '简短的', NU
 
 INSERT INTO `cet_reranked` VALUES (503, 3085, 15, NULL, 'defect', '缺陷', NULL, '缺点、问题与负面评价', NULL, 1, 0, 77.73, 'The engineer found a serious defect in the design.', '工程师在设计中发现了一个严重缺陷。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (504, 3104, 15, '★', 'grid', '网格', NULL, '形状、尺寸与度量', NULL, 1, 0, 77.73, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (504, 3104, 15, '★', 'grid', '网格', NULL, '形状、尺寸与度量', NULL, 1, 0, 77.73, 'The city streets form a neat grid.', '城市街道构成整齐的网格。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (505, 37, 3908, NULL, 'answer', '回答', NULL, '问答、请求、命令与建议', 'A1', 0, 0, 77.71, 'She answered the question with confidence.', '她自信地回答了这个问题。', 'DeepSeek');
 
@@ -1106,7 +1106,7 @@ INSERT INTO `cet_reranked` VALUES (538, 3851, 8, NULL, 'underneath', '在下面'
 
 INSERT INTO `cet_reranked` VALUES (539, 342, 490, NULL, 'interest', '兴趣', NULL, '心理态度与欲望', 'B1', 0, 0, 76.96, 'the public interest', '公众的利益', '真题 2020英二·T2');
 
-INSERT INTO `cet_reranked` VALUES (540, 4871, 1, '★', 'fusion', '融合', NULL, '整体、部分与组成', NULL, 1, 1, 76.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (540, 4871, 1, '★', 'fusion', '融合', NULL, '整体、部分与组成', NULL, 1, 1, 76.93, 'The fusion of two cultures creates new music.', '两种文化的融合创造了新的音乐。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (541, 345, 488, NULL, 'complete', '完全地', NULL, '整体、部分与组成', 'B1', 0, 0, 76.92, 'complete the project', '完成这个项目', '真题 2008·T2');
 
@@ -1126,7 +1126,7 @@ INSERT INTO `cet_reranked` VALUES (548, 2667, 23, NULL, 'workshop', '车间', NU
 
 INSERT INTO `cet_reranked` VALUES (549, 814, 176, NULL, 'screen', '屏幕', NULL, '计算机、软件与互联网', 'B2', 0, 0, 76.76, 'The screen displays the latest economic data clearly.', '屏幕清晰地显示着最新的经济数据。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (550, 1610, 64, '★', 'haven', '港湾', NULL, '水、海洋与河流', 'B1', 0, 1, 76.74, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (550, 1610, 64, '★', 'haven', '港湾', NULL, '水、海洋与河流', 'B1', 0, 1, 76.74, 'The small boat found a safe haven.', '小船找到了一个安全的港湾。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (551, 349, 479, NULL, 'able', '有能力的', NULL, '通用形容词(性质状态杂项)', 'B1', 0, 0, 76.74, 'She is able to solve complex problems quickly.', '她能够迅速解决复杂问题。', 'DeepSeek');
 
@@ -1152,7 +1152,7 @@ INSERT INTO `cet_reranked` VALUES (561, 357, 469, NULL, 'reduce', '减少', NULL
 
 INSERT INTO `cet_reranked` VALUES (562, 358, 469, NULL, 'tend', '趋向于、照料', NULL, '变化、发展与趋势', 'B1', 0, 0, 76.53, 'written language tends to be formal', '书面语倾向于正式', '真题 2008·T3');
 
-INSERT INTO `cet_reranked` VALUES (563, 3211, 13, '★', 'antibiotic', '抗生素', NULL, '健康、疾病与医疗', NULL, 1, 0, 76.39, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (563, 3211, 13, '★', 'antibiotic', '抗生素', NULL, '健康、疾病与医疗', NULL, 1, 0, 76.39, 'The doctor prescribed an antibiotic for my infection.', '医生为我的感染开了抗生素。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (564, 3245, 13, '★', 'hawk', '鹰', NULL, '生物、动物与植物', NULL, 1, 0, 76.39, 'hawk his wares in the street', '在街上兜售他的商品', '真题 2009·T2');
 
@@ -1162,7 +1162,7 @@ INSERT INTO `cet_reranked` VALUES (566, 3253, 13, NULL, 'layout', '布局', NULL
 
 INSERT INTO `cet_reranked` VALUES (567, 3255, 13, '★', 'lever', '杠杆', NULL, '工具、器械与设备', NULL, 1, 0, 76.39, 'lever the door open', '用杠杆把门撬开', '真题 2017英二·T1');
 
-INSERT INTO `cet_reranked` VALUES (568, 3258, 13, '★', 'metabolism', '新陈代谢', NULL, '生物、动物与植物', NULL, 1, 0, 76.39, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (568, 3258, 13, '★', 'metabolism', '新陈代谢', NULL, '生物、动物与植物', NULL, 1, 0, 76.39, 'Regular exercise can improve your metabolism.', '规律运动能改善你的新陈代谢。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (569, 3280, 13, NULL, 'sin', '犯罪', NULL, '宗教、信仰与仪式', NULL, 1, 0, 76.39, 'He confessed that sin had ruined his life.', '他承认罪恶毁了他的一生。', 'DeepSeek');
 
@@ -1398,7 +1398,7 @@ INSERT INTO `cet_reranked` VALUES (684, 2446, 28, NULL, 'discard', '抛弃、丢
 
 INSERT INTO `cet_reranked` VALUES (685, 2452, 28, NULL, 'gadget', '小玩意儿', NULL, '通用名词(具体物件杂项)', NULL, 0, 1, 73.67, 'This handy gadget saves us a lot of time.', '这个小巧的玩意儿为我们节省了大量时间。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (686, 2455, 28, '★', 'intellect', '智力', NULL, '知识、学问与智慧', NULL, 0, 1, 73.67, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (686, 2455, 28, '★', 'intellect', '智力', NULL, '知识、学问与智慧', NULL, 0, 1, 73.67, 'Her intellect impressed all the professors.', '她的智力给所有教授留下了深刻印象。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (687, 2464, 28, '★', 'quest', '探索、寻求', NULL, '心理态度与欲望', NULL, 0, 1, 73.67, 'the quest for happiness', '对幸福的追求', '真题 2015英一·T4');
 
@@ -1556,7 +1556,7 @@ INSERT INTO `cet_reranked` VALUES (763, 80, 2258, NULL, 'get', '得到', NULL, '
 
 INSERT INTO `cet_reranked` VALUES (764, 2590, 24, NULL, 'charter', '宪章', NULL, '法律、法规与司法', NULL, 0, 1, 72.19, 'the charter school', '特许学校( 美国教育体制下的一种特殊学校)', '真题 2012英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (765, 2605, 24, NULL, 'hack', '雇佣文人、咳嗽', NULL, '职业与职位', NULL, 0, 1, 72.19, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (765, 2605, 24, NULL, 'hack', '雇佣文人、咳嗽', NULL, '职业与职位', NULL, 0, 1, 72.19, 'The editor hired a hack to write the article.', '编辑雇了一名雇佣文人来写这篇文章。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (766, 540, 302, NULL, 'act', '行为、行动、扮演', NULL, '通用动词(难以归类的行为)', 'B1', 0, 0, 72.14, 'act as interpreter', '起口译员的作用( 当口译员)', '真题 2022英一·T4');
 
@@ -1734,7 +1734,7 @@ INSERT INTO `cet_reranked` VALUES (852, 149, 1190, NULL, 'less', '更少', NULL,
 
 INSERT INTO `cet_reranked` VALUES (853, 3888, 7, '★', 'differentiate', '区分', NULL, '异同、相似与对比', NULL, 1, 0, 70.79, 'differentiate the difference', '区分差异', '真题 2013英二·T3');
 
-INSERT INTO `cet_reranked` VALUES (854, 3919, 7, '★', 'indigenous', '土生土长的', NULL, '国家、民族与地区', NULL, 1, 0, 70.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (854, 3919, 7, '★', 'indigenous', '土生土长的', NULL, '国家、民族与地区', NULL, 1, 0, 70.79, 'These plants are indigenous to this island.', '这些植物是这座岛上土生土长的。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (855, 151, 1177, NULL, 'show', '展示、展现', NULL, '文学、戏剧与影视', 'A2', 0, 0, 70.72, 'Recent studies show a clear link between sleep and memory.', '近期研究表明，睡眠与记忆之间存在明确关联。', 'DeepSeek');
 
@@ -1922,7 +1922,7 @@ INSERT INTO `cet_reranked` VALUES (946, 671, 229, NULL, 'various', '各种各样
 
 INSERT INTO `cet_reranked` VALUES (947, 2381, 30, NULL, 'junior', '年资较浅的', NULL, '性别、年龄与人口', 'A2', 1, 0, 69.34, 'Junior staff often handle routine tasks in the office.', '年资较浅的员工通常处理办公室的日常事务。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (948, 2384, 30, NULL, 'mall', '购物中心', NULL, '贸易、市场与买卖', 'A2', 1, 0, 69.34, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (948, 2384, 30, NULL, 'mall', '购物中心', NULL, '贸易、市场与买卖', 'A2', 1, 0, 69.34, 'We often meet friends at the mall.', '我们经常在购物中心见朋友。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (949, 672, 228, NULL, 'above', '在…上面', NULL, '介词、连词与功能词', 'B1', 0, 0, 69.34, 'The plane flew above the thick clouds.', '飞机在厚厚的云层上方飞行。', 'DeepSeek');
 
@@ -2056,7 +2056,7 @@ INSERT INTO `cet_reranked` VALUES (1013, 182, 928, NULL, 'language', '语言、�
 
 INSERT INTO `cet_reranked` VALUES (1014, 3039, 16, '★', 'premise', '前提', 'premize', '思考、推理与分析', NULL, 0, 1, 68.33, 'a necessary premise to an argument', '一个论点的必要前提', '真题 2016英一·T3');
 
-INSERT INTO `cet_reranked` VALUES (1015, 3042, 16, '★', 'salvage', '打捞、抢救', NULL, '帮助、阻碍与影响', NULL, 0, 1, 68.33, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1015, 3042, 16, '★', 'salvage', '打捞、抢救', NULL, '帮助、阻碍与影响', NULL, 0, 1, 68.33, 'Divers tried to salvage the sunken boat.', '潜水员们试图打捞那艘沉船。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1016, 739, 206, NULL, 'bill', '账单', NULL, '金钱、银行与金融', 'B1', 0, 0, 68.33, 'the Education Reform Bill', '教育改革法案', '真题 2020英一·T3');
 
@@ -2124,7 +2124,7 @@ INSERT INTO `cet_reranked` VALUES (1047, 313, 542, NULL, 'area', '地区、范�
 
 INSERT INTO `cet_reranked` VALUES (1048, 314, 540, NULL, 'million', '百万', NULL, '数词、代词与限定词', 'A2', 0, 0, 67.93, 'two million people', '两百万人', '真题 2005·T2');
 
-INSERT INTO `cet_reranked` VALUES (1049, 4150, 5, '★', 'censor', '审查、审查员', NULL, '新闻媒体与出版', NULL, 1, 0, 67.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1049, 4150, 5, '★', 'censor', '审查、审查员', NULL, '新闻媒体与出版', NULL, 1, 0, 67.92, 'The school decided to censor the student newspaper.', '学校决定审查学生报纸。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1050, 4165, 5, NULL, 'crystal', '水晶', NULL, '材料、原料与物质', NULL, 1, 0, 67.92, 'The crystal in the cave reflects light beautifully.', '洞穴中的水晶美丽地反射着光线。', 'DeepSeek');
 
@@ -2256,7 +2256,7 @@ INSERT INTO `cet_reranked` VALUES (1113, 203, 820, NULL, 'same', '同样的', NU
 
 INSERT INTO `cet_reranked` VALUES (1114, 799, 182, NULL, 'waste', '浪费', NULL, '环境、生态与污染', 'B1', 0, 0, 67.09, 'The new policy wastes public resources on unnecessary projects.', '这项新政策在不必要的项目上浪费公共资源。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1115, 3143, 14, NULL, 'beforehand', '预先、事先', NULL, '副词(方式/时间/程度)', NULL, 0, 1, 67.08, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1115, 3143, 14, NULL, 'beforehand', '预先、事先', NULL, '副词(方式/时间/程度)', NULL, 0, 1, 67.08, 'Please let me know beforehand if you cannot come.', '如果你不能来，请事先告诉我。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1116, 3174, 14, '★', 'hamper', '妨碍', NULL, '帮助、阻碍与影响', NULL, 0, 1, 67.08, 'hamper progress', '阻碍进步', '真题 2008·T4');
 
@@ -2270,7 +2270,7 @@ INSERT INTO `cet_reranked` VALUES (1120, 3195, 14, NULL, 'resent', '恨', NULL, 
 
 INSERT INTO `cet_reranked` VALUES (1121, 3200, 14, '★', 'slack', '松弛的、淡季、萧条的', NULL, '通用形容词(性质状态杂项)', NULL, 0, 1, 67.08, 'a slack student', '懒散的学生', '真题 2005·T1');
 
-INSERT INTO `cet_reranked` VALUES (1122, 3202, 14, '★', 'subsistence', '生存', NULL, '生命阶段与生老病死', NULL, 0, 1, 67.08, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1122, 3202, 14, '★', 'subsistence', '生存', NULL, '生命阶段与生老病死', NULL, 0, 1, 67.08, 'Farmers depend on the land for their subsistence.', '农民靠土地维持生存。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1123, 204, 816, NULL, 'important', '重要的', NULL, '重要性、必要性与价值评价', 'A1', 0, 0, 67.06, 'Education plays an important role in economic growth.', '教育在经济增长中发挥着重要作用。', 'DeepSeek');
 
@@ -2392,7 +2392,7 @@ INSERT INTO `cet_reranked` VALUES (1181, 3270, 13, NULL, 'premier', '总理', NU
 
 INSERT INTO `cet_reranked` VALUES (1182, 3276, 13, '★', 'repel', '击退、排斥', NULL, '帮助、阻碍与影响', NULL, 0, 1, 66.39, 'The new policy may repel foreign investors.', '新政策可能会排斥外国投资者。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1183, 3283, 13, '★', 'snail', '蜗牛', NULL, '生物、动物与植物', NULL, 0, 1, 66.39, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1183, 3283, 13, '★', 'snail', '蜗牛', NULL, '生物、动物与植物', NULL, 0, 1, 66.39, 'A snail moves slowly across the wet garden.', '一只蜗牛在潮湿的花园里缓缓爬行。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1184, 3294, 13, NULL, 'transit', '运输', NULL, '交通、运输与车辆', NULL, 0, 1, 66.39, 'The city improved public transit to reduce traffic.', '该市改善公共交通以减少交通拥堵。', 'DeepSeek');
 
@@ -2432,7 +2432,7 @@ INSERT INTO `cet_reranked` VALUES (1201, 851, 166, NULL, 'attempt', '试图、�
 
 INSERT INTO `cet_reranked` VALUES (1202, 232, 746, NULL, 'technology', '技术、工艺', NULL, '科学、技术与发明', 'A1', 0, 0, 66.16, 'Modern technology has greatly changed our daily lives.', '现代技术极大地改变了我们的日常生活。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1203, 2182, 36, NULL, 'airplane', '飞机', NULL, '交通、运输与车辆', 'A1', 1, 0, 66.11, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1203, 2182, 36, NULL, 'airplane', '飞机', NULL, '交通、运输与车辆', 'A1', 1, 0, 66.11, 'The airplane landed safely at the airport.', '飞机安全降落在机场。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1204, 1656, 60, NULL, 'barrier', '障碍', NULL, '帮助、阻碍与影响', 'B2', 0, 0, 66.11, 'the removal of trade barriers', '贸易壁垒的消除', '真题 2012英一·T4');
 
@@ -2442,7 +2442,7 @@ INSERT INTO `cet_reranked` VALUES (1206, 1664, 60, NULL, 'privilege', '特权、
 
 INSERT INTO `cet_reranked` VALUES (1207, 1669, 60, NULL, 'upset', '沮丧、难过', NULL, '情绪与情感', 'B2', 0, 0, 66.11, 'upset a lot of people', '使很多人烦恼', '真题 2008·T2');
 
-INSERT INTO `cet_reranked` VALUES (1208, 4287, 4, NULL, 'algebra', '代数学', NULL, '数学、数量与计算', NULL, 1, 0, 66.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1208, 4287, 4, NULL, 'algebra', '代数学', NULL, '数学、数量与计算', NULL, 1, 0, 66.09, 'Algebra is my favorite subject this semester.', '代数学是我这学期最喜欢的科目。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1209, 4311, 4, '★', 'calcium', '钙', NULL, '物理、化学与实验', NULL, 1, 0, 66.09, 'Calcium is essential for strong bones and teeth.', '钙对强健骨骼和牙齿至关重要。', 'DeepSeek');
 
@@ -2452,9 +2452,9 @@ INSERT INTO `cet_reranked` VALUES (1211, 4347, 4, '★', 'friction', '摩擦', N
 
 INSERT INTO `cet_reranked` VALUES (1212, 4381, 4, '★', 'nitrogen', '氮', NULL, '物理、化学与实验', NULL, 1, 0, 66.09, 'Nitrogen is essential for plant growth and crop production.', '氮对植物生长和作物生产至关重要。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1213, 4383, 4, '★', 'onset', '发作', NULL, '健康、疾病与医疗', NULL, 1, 0, 66.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1213, 4383, 4, '★', 'onset', '发作', NULL, '健康、疾病与医疗', NULL, 1, 0, 66.09, 'The doctor noted the sudden onset of his fever.', '医生注意到他突然发烧发作。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1214, 4444, 4, '★', 'urine', '尿', NULL, '人体部位与生理机能', NULL, 1, 0, 66.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1214, 4444, 4, '★', 'urine', '尿', NULL, '人体部位与生理机能', NULL, 1, 0, 66.09, 'The doctor tested a sample of urine.', '医生检测了一份尿液样本。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1215, 142, 1218, NULL, 'must', '必须', NULL, '介词、连词与功能词', 'A1', 0, 0, 66.06, 'Students must submit their essays by Friday.', '学生必须在周五前提交论文。', 'DeepSeek');
 
@@ -2566,7 +2566,7 @@ INSERT INTO `cet_reranked` VALUES (1268, 3335, 12, NULL, 'fluctuate', '波动', 
 
 INSERT INTO `cet_reranked` VALUES (1269, 3344, 12, '★', 'hitherto', '迄今', NULL, '副词(方式/时间/程度)', NULL, 0, 1, 65.65, 'Hitherto, we have learned a lot of words.', '到目前为止, 我们已经学了很多单词。', '真题 2011英一·T1');
 
-INSERT INTO `cet_reranked` VALUES (1270, 3347, 12, NULL, 'innovate', '创新', NULL, '科学、技术与发明', NULL, 0, 1, 65.65, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1270, 3347, 12, NULL, 'innovate', '创新', NULL, '科学、技术与发明', NULL, 0, 1, 65.65, 'Students innovate to solve everyday campus problems.', '学生们通过创新来解决日常校园问题。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1271, 3369, 12, '★', 'predecessor', '前任', NULL, '人物身份与社会角色', NULL, 0, 1, 65.65, 'compared with their predecessors', '与他们的前辈相比', '真题 2015英一·T4');
 
@@ -2584,7 +2584,7 @@ INSERT INTO `cet_reranked` VALUES (1277, 1731, 57, NULL, 'trace', '痕迹、微�
 
 INSERT INTO `cet_reranked` VALUES (1278, 886, 156, NULL, 'intend', '想要（做某事）', NULL, '目的、计划与方法', 'B1', 0, 0, 65.56, 'intend to be a lawyer', '打算当律师', '真题 2005·T3');
 
-INSERT INTO `cet_reranked` VALUES (1279, 888, 156, NULL, 'recognize', '意识到、认可', NULL, '记忆、注意与心智感知', 'B1', 0, 0, 65.56, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1279, 888, 156, NULL, 'recognize', '意识到、认可', NULL, '记忆、注意与心智感知', 'B1', 0, 0, 65.56, 'I recognize the importance of daily practice.', '我意识到每日练习的重要性。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1280, 390, 424, NULL, 'customer', '顾客', NULL, '人物身份与社会角色', 'A2', 0, 0, 65.52, 'The company listens carefully to every customer.', '公司认真倾听每一位顾客的意见。', 'DeepSeek');
 
@@ -2658,7 +2658,7 @@ INSERT INTO `cet_reranked` VALUES (1314, 915, 150, NULL, 'fix', '固定、修理
 
 INSERT INTO `cet_reranked` VALUES (1315, 916, 150, NULL, 'unless', '除非', NULL, '介词、连词与功能词', 'B1', 0, 0, 65.17, 'The plan will fail unless the funding is approved.', '除非资金获批，否则该计划将失败。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1316, 406, 409, NULL, 'online', '在线', NULL, '计算机、软件与互联网', 'A2', 0, 0, 65.16, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1316, 406, 409, NULL, 'online', '在线', NULL, '计算机、软件与互联网', 'A2', 0, 0, 65.16, 'Students often take online courses at home.', '学生们经常在家上在线课程。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1317, 252, 672, NULL, 'today', '在今天、现今', NULL, '时间、日期与时期', 'A1', 0, 0, 65.12, 'Today, many graduates face fierce competition in the job market.', '现今，许多毕业生在就业市场上面临激烈竞争。', 'DeepSeek');
 
@@ -2740,7 +2740,7 @@ INSERT INTO `cet_reranked` VALUES (1355, 1811, 53, NULL, 'keen', '热忱的', NU
 
 INSERT INTO `cet_reranked` VALUES (1356, 258, 656, NULL, 'buy', '购买', NULL, '贸易、市场与买卖', 'A1', 0, 0, 64.88, 'buy that nonsense', '相信那些谬论', '真题 2005·T2');
 
-INSERT INTO `cet_reranked` VALUES (1357, 3402, 11, '★', 'autonomous', '自治的', NULL, '政治、政府与制度', NULL, 0, 1, 64.85, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1357, 3402, 11, '★', 'autonomous', '自治的', NULL, '政治、政府与制度', NULL, 0, 1, 64.85, 'The region became autonomous after years of negotiation.', '经过多年谈判，该地区获得了自治。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1358, 3414, 11, NULL, 'comprise', '包含', 'comprize', '整体、部分与组成', NULL, 0, 1, 64.85, 'The committee comprises experts from several fields.', '该委员会包含来自多个领域的专家。', 'DeepSeek');
 
@@ -2878,7 +2878,7 @@ INSERT INTO `cet_reranked` VALUES (1424, 987, 136, NULL, 'rely', '依靠', NULL,
 
 INSERT INTO `cet_reranked` VALUES (1425, 446, 371, NULL, 'effort', '努力', NULL, '意志、决心与习惯', 'A2', 0, 0, 64.19, 'make an effort', '作出努力', '真题 2005·T4');
 
-INSERT INTO `cet_reranked` VALUES (1426, 1396, 82, NULL, 'workforce', '劳动力', NULL, '工作、就业与职业生涯', NULL, 0, 0, 64.19, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1426, 1396, 82, NULL, 'workforce', '劳动力', NULL, '工作、就业与职业生涯', NULL, 0, 0, 64.19, 'The company needs a larger workforce this year.', '公司今年需要更多的劳动力。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1427, 274, 611, NULL, 'reason', '理由', NULL, '原因、理由与根据', 'A1', 0, 0, 64.17, 'reason and emotion', '理智和情感', '真题 2012英一·T3');
 
@@ -2918,7 +2918,7 @@ INSERT INTO `cet_reranked` VALUES (1444, 995, 134, NULL, 'assume', '假设、揣
 
 INSERT INTO `cet_reranked` VALUES (1445, 3505, 10, NULL, 'chill', '寒冷、寒冷的', NULL, '天气、气候与自然现象', NULL, 0, 1, 63.98, 'A sudden chill reduced crop yields across the region.', '突如其来的寒冷降低了该地区的农作物产量。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1446, 3517, 10, '★', 'credible', '可信的', NULL, '真伪、虚实与确定性', NULL, 0, 1, 63.98, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1446, 3517, 10, '★', 'credible', '可信的', NULL, '真伪、虚实与确定性', NULL, 0, 1, 63.98, 'Her story sounds credible to everyone.', '她的说法在大家听来是可信的。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1447, 3529, 10, '★', 'embark', '着手', NULL, '开始、结束与持续', NULL, 0, 1, 63.98, 'Firms embark on new strategies to survive competition.', '企业着手实施新战略以求在竞争中生存。', 'DeepSeek');
 
@@ -2966,7 +2966,7 @@ INSERT INTO `cet_reranked` VALUES (1468, 4517, 3, '★', 'gauge', '测量', 'gag
 
 INSERT INTO `cet_reranked` VALUES (1469, 4564, 3, '★', 'paradigm', '范例', NULL, '抽象概念与泛指名词(其他)', NULL, 1, 0, 63.86, 'This study offers a new paradigm for economic research.', '这项研究为经济研究提供了一个新的范例。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1470, 4565, 3, '★', 'partition', '隔断、隔墙', NULL, '建筑、房屋与住所', NULL, 1, 0, 63.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1470, 4565, 3, '★', 'partition', '隔断、隔墙', NULL, '建筑、房屋与住所', NULL, 1, 0, 63.86, 'A glass partition divides the office into two rooms.', '一道玻璃隔断把办公室分成两个房间。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1471, 4608, 3, '★', 'thermal', '热量的、热的', NULL, '火、光与热', NULL, 1, 0, 63.86, 'Thermal energy can be converted into electricity efficiently.', '热能可以高效地转化为电能。', 'DeepSeek');
 
@@ -3002,7 +3002,7 @@ INSERT INTO `cet_reranked` VALUES (1486, 465, 352, NULL, 'international', '国�
 
 INSERT INTO `cet_reranked` VALUES (1487, 1040, 128, NULL, 'display', '陈列、显示', NULL, '感官动作与感知', 'B1', 0, 0, 63.6, 'display his ignorance', '表现他的无知', '真题 2014英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (1488, 1446, 77, NULL, 'preview', '预览', NULL, '计算机、软件与互联网', NULL, 0, 0, 63.57, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1488, 1446, 77, NULL, 'preview', '预览', NULL, '计算机、软件与互联网', NULL, 0, 0, 63.57, 'You can preview the document before printing it.', '打印前你可以先预览这份文档。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1489, 297, 575, NULL, 'bad', '坏的', NULL, '缺点、问题与负面评价', 'A1', 0, 0, 63.56, 'The bad weather delayed the research team\'s field survey.', '恶劣的天气延误了研究团队的实地调查。', 'DeepSeek');
 
@@ -3136,7 +3136,7 @@ INSERT INTO `cet_reranked` VALUES (1553, 1091, 120, NULL, 'press', '报刊、新
 
 INSERT INTO `cet_reranked` VALUES (1554, 503, 327, NULL, 'sure', '肯定的', NULL, '真伪、虚实与确定性', 'A2', 0, 0, 62.93, 'We are sure that the plan will succeed.', '我们确信这个计划会成功。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1555, 4157, 5, NULL, 'converse', '交谈、谈话', NULL, '交流、讨论与协商', 'B2', 0, 1, 62.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1555, 4157, 5, NULL, 'converse', '交谈、谈话', NULL, '交流、讨论与协商', 'B2', 0, 1, 62.92, 'We often converse in English after class.', '我们课后经常用英语交谈。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1556, 4173, 5, NULL, 'diagram', '图表', NULL, '数学、数量与计算', 'B1', 1, 0, 62.92, 'The diagram shows how the data flows.', '该图表展示了数据如何流动。', 'DeepSeek');
 
@@ -3174,7 +3174,7 @@ INSERT INTO `cet_reranked` VALUES (1572, 1101, 118, NULL, 'decrease', '减少', 
 
 INSERT INTO `cet_reranked` VALUES (1573, 1105, 118, NULL, 'refuse', '拒绝', NULL, '问答、请求、命令与建议', 'B1', 0, 0, 62.79, 'The company refused to release its financial data.', '该公司拒绝公布其财务数据。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1574, 510, 322, NULL, 'center', '中心、中央', NULL, '空间、位置与距离', 'A2', 0, 0, 62.78, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1574, 510, 322, NULL, 'center', '中心、中央', NULL, '空间、位置与距离', 'A2', 0, 0, 62.78, 'The library stands at the center of the campus.', '图书馆位于校园的中心。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1575, 513, 319, NULL, 'quite', '相当的', NULL, '副词(方式/时间/程度)', 'A2', 0, 0, 62.68, 'The results are quite consistent with previous findings.', '这些结果与先前的研究发现相当一致。', 'DeepSeek');
 
@@ -3272,7 +3272,7 @@ INSERT INTO `cet_reranked` VALUES (1621, 3765, 8, NULL, 'counsel', '建议', NUL
 
 INSERT INTO `cet_reranked` VALUES (1622, 3785, 8, '★', 'envisage', '想像', NULL, '想象、创意与梦想', NULL, 0, 1, 61.97, 'envisage the consequences of the war', '设想战争的后果', '真题 2013英一·T3');
 
-INSERT INTO `cet_reranked` VALUES (1623, 3800, 8, '★', 'indefinite', '不确定的', NULL, '真伪、虚实与确定性', NULL, 0, 1, 61.97, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1623, 3800, 8, '★', 'indefinite', '不确定的', NULL, '真伪、虚实与确定性', NULL, 0, 1, 61.97, 'The project has an indefinite deadline.', '这个项目的截止日期不确定。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1624, 3801, 8, NULL, 'irony', '反讽', NULL, '说、讲与口头表达', NULL, 0, 1, 61.97, 'The great irony is that despite all his explanation nobody believed him.', '最具有讽刺意味的情形是：尽管他竭力解释，可没一个人相信他。', '真题 2010英二·T2');
 
@@ -3282,7 +3282,7 @@ INSERT INTO `cet_reranked` VALUES (1626, 3844, 8, '★', 'tangle', '纠纷、纠
 
 INSERT INTO `cet_reranked` VALUES (1627, 549, 297, NULL, 'opinion', '意见', NULL, '信念、观点与哲学思想', 'A2', 0, 0, 61.97, 'express an opinion', '发表意见', '真题 2010英二·T4');
 
-INSERT INTO `cet_reranked` VALUES (1628, 4903, 1, NULL, 'millimeter', '毫米', NULL, '形状、尺寸与度量', 'B2', 1, 0, 61.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1628, 4903, 1, NULL, 'millimeter', '毫米', NULL, '形状、尺寸与度量', 'B2', 1, 0, 61.93, 'The wire is only one millimeter thick.', '这根电线只有一毫米粗。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1629, 1155, 108, NULL, 'active', '活跃的、积极的', NULL, '性格与品性', 'B1', 0, 0, 61.91, 'Many students take an active part in campus activities.', '许多学生积极参加校园活动。', 'DeepSeek');
 
@@ -3292,7 +3292,7 @@ INSERT INTO `cet_reranked` VALUES (1631, 346, 487, NULL, 'under', '在…之下'
 
 INSERT INTO `cet_reranked` VALUES (1632, 2106, 39, NULL, 'classic', '传统的、古典的', NULL, '文学、戏剧与影视', 'B2', 0, 0, 61.89, 'a classic example', '一个典型的例子', '真题 2005·T2');
 
-INSERT INTO `cet_reranked` VALUES (1633, 2116, 39, NULL, 'journalism', '新闻业', NULL, '新闻媒体与出版', 'B2', 0, 0, 61.89, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1633, 2116, 39, NULL, 'journalism', '新闻业', NULL, '新闻媒体与出版', 'B2', 0, 0, 61.89, 'She plans to study journalism after high school.', '她打算高中毕业后学习新闻学。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1634, 2120, 39, NULL, 'setback', '挫折', NULL, '成功、失败与结果', 'B2', 0, 0, 61.89, 'a serious setback', '一次严重的挫折', '真题 2007·T3');
 
@@ -3444,7 +3444,7 @@ INSERT INTO `cet_reranked` VALUES (1707, 2214, 36, NULL, 'wound', '受伤的', N
 
 INSERT INTO `cet_reranked` VALUES (1708, 1659, 60, NULL, 'counterpart', '同行', NULL, '异同、相似与对比', NULL, 0, 0, 61.11, 'your right hand is the counterpart of your left hand', '你的右手是你左手的对应的物体', '真题 2005·T1');
 
-INSERT INTO `cet_reranked` VALUES (1709, 1667, 60, NULL, 'smartphone', '智能手机', NULL, '计算机、软件与互联网', NULL, 0, 0, 61.11, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1709, 1667, 60, NULL, 'smartphone', '智能手机', NULL, '计算机、软件与互联网', NULL, 0, 0, 61.11, 'My smartphone battery dies quickly.', '我的智能手机电池很快就没电了。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1710, 4293, 4, NULL, 'arrow', '箭', NULL, '军事、战争与武器', 'B1', 1, 0, 61.09, 'The arrow flew straight toward the distant target.', '箭径直飞向远处的靶子。', 'DeepSeek');
 
@@ -3512,7 +3512,7 @@ INSERT INTO `cet_reranked` VALUES (1741, 1261, 97, NULL, 'recommend', '推荐', 
 
 INSERT INTO `cet_reranked` VALUES (1742, 2227, 35, NULL, 'fierce', '凶猛的、激烈的', NULL, '通用形容词(性质状态杂项)', 'B2', 0, 0, 60.84, 'a fierce battle', '一场激烈的战斗', '真题 2007·T4');
 
-INSERT INTO `cet_reranked` VALUES (1743, 2231, 35, NULL, 'inquire', '询问', NULL, '问答、请求、命令与建议', 'B2', 0, 0, 60.84, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1743, 2231, 35, NULL, 'inquire', '询问', NULL, '问答、请求、命令与建议', 'B2', 0, 0, 60.84, 'She inquired about the exam schedule politely.', '她礼貌地询问了考试安排。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1744, 2233, 35, NULL, 'laundry', '洗衣', NULL, '房间、家具与家居用品', 'B2', 0, 0, 60.84, 'The hotel offers laundry service for all guests.', '酒店为所有客人提供洗衣服务。', 'DeepSeek');
 
@@ -3524,11 +3524,11 @@ INSERT INTO `cet_reranked` VALUES (1747, 600, 265, NULL, 'apply', '应用', NULL
 
 INSERT INTO `cet_reranked` VALUES (1748, 605, 264, NULL, 'oil', '油', NULL, '能源、燃料与电力', 'A2', 0, 0, 60.8, 'The price of oil rose sharply last month.', '上个月石油价格大幅上涨。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1749, 3881, 7, NULL, 'corps', '兵团、军团', NULL, '军事、战争与武器', NULL, 0, 1, 60.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1749, 3881, 7, NULL, 'corps', '兵团、军团', NULL, '军事、战争与武器', NULL, 0, 1, 60.79, 'The corps marched through the desert for three days.', '军团在沙漠中行军了三天。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1750, 3930, 7, '★', 'mingle', '交往、混合', NULL, '制造、破坏与物理改变', NULL, 0, 1, 60.79, 'Students from different cultures mingle at the international conference.', '来自不同文化的学生在国际会议上相互交往。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1751, 1695, 58, '★', 'mar', '毁坏、破坏', NULL, '制造、破坏与物理改变', NULL, 0, 0, 60.78, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1751, 1695, 58, '★', 'mar', '毁坏、破坏', NULL, '制造、破坏与物理改变', NULL, 0, 0, 60.78, 'Rain marred our school picnic last weekend.', '上周的雨破坏了我们的学校野餐。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1752, 607, 263, NULL, 'exist', '存在', NULL, '生命阶段与生老病死', 'A2', 0, 0, 60.76, 'Does life exist on other planets?', '其他行星上存在生命吗？', '真题 2005·T4');
 
@@ -3654,7 +3654,7 @@ INSERT INTO `cet_reranked` VALUES (1812, 5107, 0, NULL, 'headquarters', '总部�
 
 INSERT INTO `cet_reranked` VALUES (1813, 5224, 0, '★', 'sniff', '嗅、闻', NULL, '感官动作与感知', 'B2', 1, 0, 60, 'The dog sniffed the ground for traces of food.', '那只狗嗅地面寻找食物的踪迹。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1814, 5227, 0, '★', 'specialty', '专业', NULL, '学科、课程与学术研究', 'B2', 1, 0, 60, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1814, 5227, 0, '★', 'specialty', '专业', NULL, '学科、课程与学术研究', 'B2', 1, 0, 60, 'Her specialty is computer science at this university.', '她在这所大学的专业是计算机科学。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1815, 1330, 89, NULL, 'behave', '表现', NULL, '性格与品性', 'B1', 0, 0, 60.0, 'behave with great courage', '表现地很勇敢', '真题 2015英一·T1');
 
@@ -3752,25 +3752,25 @@ INSERT INTO `cet_reranked` VALUES (1861, 437, 383, NULL, 'fast', '快', NULL, '�
 
 INSERT INTO `cet_reranked` VALUES (1862, 3990, 6, '★', 'assimilate', '吸收', NULL, '给予、获得与占有', NULL, 0, 1, 59.46, 'a few people have been assimilated by the system', '少数人已经被这个制度同化了', '真题 2006·T1');
 
-INSERT INTO `cet_reranked` VALUES (1863, 4001, 6, '★', 'brink', '边缘', NULL, '形状、尺寸与度量', NULL, 0, 1, 59.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1863, 4001, 6, '★', 'brink', '边缘', NULL, '形状、尺寸与度量', NULL, 0, 1, 59.46, 'The company was on the brink of bankruptcy last year.', '这家公司去年濒临破产边缘。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1864, 4011, 6, '★', 'clan', '氏族', NULL, '国家、民族与地区', NULL, 0, 1, 59.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1864, 4011, 6, '★', 'clan', '氏族', NULL, '国家、民族与地区', NULL, 0, 1, 59.46, 'The whole clan gathered for the annual festival.', '整个氏族聚在一起庆祝一年一度的节日。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1865, 4012, 6, '★', 'commend', '推荐', NULL, '优点、美德与正面评价', NULL, 0, 1, 59.46, 'The committee commended this policy to the public.', '委员会向公众推荐了这项政策。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1866, 4020, 6, '★', 'cynical', '愤世嫉俗的', NULL, '性格与品性', NULL, 0, 1, 59.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1866, 4020, 6, '★', 'cynical', '愤世嫉俗的', NULL, '性格与品性', NULL, 0, 1, 59.46, 'He became cynical after years of broken promises.', '经过多年空头承诺后，他变得愤世嫉俗。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1867, 4022, 6, '★', 'diffuse', '弥漫', NULL, '移动、运输与位置变化(通用动词)', NULL, 0, 1, 59.46, 'diffuse his anger', '缓解他的怒气', '真题 2008·T1');
 
-INSERT INTO `cet_reranked` VALUES (1868, 4027, 6, '★', 'emulate', '效法', NULL, '帮助、阻碍与影响', NULL, 0, 1, 59.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1868, 4027, 6, '★', 'emulate', '效法', NULL, '帮助、阻碍与影响', NULL, 0, 1, 59.46, 'Many students emulate their teachers\' good habits.', '许多学生效法老师的好习惯。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1869, 4047, 6, '★', 'huddle', '拥挤、混乱', NULL, '移动、运输与位置变化(通用动词)', NULL, 0, 1, 59.46, 'People huddle in crowded shelters after the disaster.', '灾难过后，人们拥挤在避难所里。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1870, 4054, 6, '★', 'jargon', '行话', NULL, '语言、文字与符号', NULL, 0, 1, 59.46, 'Technical jargon often confuses ordinary readers.', '专业行话常常让普通读者感到困惑。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1871, 4063, 6, NULL, 'marvel', '奇迹、惊叹', NULL, '想象、创意与梦想', NULL, 0, 1, 59.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1871, 4063, 6, NULL, 'marvel', '奇迹、惊叹', NULL, '想象、创意与梦想', NULL, 0, 1, 59.46, 'The students marvel at the starry night sky.', '学生们惊叹于繁星点点的夜空。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1872, 4106, 6, '★', 'sprawl', '蔓延、扩张', NULL, '变化、发展与趋势', NULL, 0, 1, 59.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1872, 4106, 6, '★', 'sprawl', '蔓延、扩张', NULL, '变化、发展与趋势', NULL, 0, 1, 59.46, 'The city continues to sprawl into the countryside.', '这座城市不断向乡村蔓延。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1873, 4111, 6, NULL, 'strap', '皮带', NULL, '工具、器械与设备', NULL, 0, 1, 59.46, 'The strap on his old watch finally broke.', '他旧手表上的皮带终于断了。', 'DeepSeek');
 
@@ -3850,9 +3850,9 @@ INSERT INTO `cet_reranked` VALUES (1910, 2418, 29, NULL, 'invisible', '看不见
 
 INSERT INTO `cet_reranked` VALUES (1911, 2419, 29, '★', 'lawsuit', '诉讼', NULL, '法律、法规与司法', 'B2', 0, 0, 59.01, 'file a lawsuit', '提起诉讼', '真题 2011英二·T1');
 
-INSERT INTO `cet_reranked` VALUES (1912, 2422, 29, NULL, 'microwave', '微波、微波炉', NULL, '工具、器械与设备', 'B2', 0, 0, 59.01, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1912, 2422, 29, NULL, 'microwave', '微波、微波炉', NULL, '工具、器械与设备', 'B2', 0, 0, 59.01, 'She heated the soup in the microwave.', '她用微波炉加热了汤。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1913, 2424, 29, NULL, 'optimism', '乐观', NULL, '心理态度与欲望', 'B2', 0, 0, 59.01, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1913, 2424, 29, NULL, 'optimism', '乐观', NULL, '心理态度与欲望', 'B2', 0, 0, 59.01, 'Her optimism helped the team overcome many difficulties.', '她的乐观帮助团队克服了许多困难。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1914, 2426, 29, NULL, 'recreation', '娱乐', NULL, '娱乐、游戏与休闲', 'B2', 0, 0, 59.01, 'A good poetic translation must be a recreation of the original.', '一篇完美的诗体翻译必定是原作的再创造。', '真题 2019英二·T2');
 
@@ -3880,7 +3880,7 @@ INSERT INTO `cet_reranked` VALUES (1925, 1411, 80, NULL, 'deserve', '值得、�
 
 INSERT INTO `cet_reranked` VALUES (1926, 1412, 80, NULL, 'organic', '器官的、有机物的', NULL, '生物、动物与植物', 'B1', 0, 0, 58.94, 'organic vegetables', '有机蔬菜', '真题 2022英二·T1');
 
-INSERT INTO `cet_reranked` VALUES (1927, 697, 219, NULL, 'realize', '认识到、体会到', NULL, '记忆、注意与心智感知', 'A2', 0, 0, 58.94, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1927, 697, 219, NULL, 'realize', '认识到、体会到', NULL, '记忆、注意与心智感知', 'A2', 0, 0, 58.94, 'She suddenly realized her mistake in the exam.', '她突然意识到自己在考试中犯的错误。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1928, 1900, 48, NULL, 'poll', '投票', NULL, '政治、政府与制度', NULL, 0, 0, 58.92, 'conduct a poll', '进行民意调查', '真题 2012英二·T4');
 
@@ -3896,11 +3896,11 @@ INSERT INTO `cet_reranked` VALUES (1933, 454, 360, NULL, 'add', '增加', NULL, 
 
 INSERT INTO `cet_reranked` VALUES (1934, 4542, 3, '★', 'marble', '大理石', NULL, '材料、原料与物质', 'B1', 1, 0, 58.86, 'The ancient temple was built entirely of marble.', '这座古老的庙宇完全由大理石建成。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1935, 4579, 3, '★', 'preoccupy', '使全神贯注', NULL, '记忆、注意与心智感知', 'B2', 0, 1, 58.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1935, 4579, 3, '★', 'preoccupy', '使全神贯注', NULL, '记忆、注意与心智感知', 'B2', 0, 1, 58.86, 'The exam results preoccupy her mind all day.', '考试成绩让她一整天都在全神贯注地想着。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1936, 4593, 3, '★', 'scramble', '争夺', NULL, '走、跑、跳与身体移动', 'B2', 0, 1, 58.86, 'Firms scramble for talent in a tight labor market.', '在紧俏的劳动力市场中，企业争相抢夺人才。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (1937, 4611, 3, '★', 'tread', '踩、踏', NULL, '走、跑、跳与身体移动', 'B2', 0, 1, 58.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1937, 4611, 3, '★', 'tread', '踩、踏', NULL, '走、跑、跳与身体移动', 'B2', 0, 1, 58.86, 'Please do not tread on the wet floor.', '请不要踩在湿滑的地板上。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1938, 455, 358, NULL, 'item', '物品、条款', NULL, '抽象概念与泛指名词(其他)', 'A1', 0, 0, 58.83, 'the most valuable item', '最贵重的一件物品', '真题 2013英一·T1');
 
@@ -3918,7 +3918,7 @@ INSERT INTO `cet_reranked` VALUES (1944, 462, 355, NULL, 'side', '一边', NULL,
 
 INSERT INTO `cet_reranked` VALUES (1945, 1913, 47, NULL, 'dean', '院长、主任', NULL, '职业与职位', NULL, 0, 0, 58.71, 'the assistant dean', '助理院长( 副院长)', '真题 2016英二·T1');
 
-INSERT INTO `cet_reranked` VALUES (1946, 1917, 47, NULL, 'intake', '摄入', NULL, '人体部位与生理机能', NULL, 0, 0, 58.71, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1946, 1917, 47, NULL, 'intake', '摄入', NULL, '人体部位与生理机能', NULL, 0, 0, 58.71, 'Her daily intake of sugar is too high.', '她每天的糖摄入量太高了。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1947, 712, 214, NULL, 'daily', '破晓、开始', NULL, '时间、日期与时期', 'A2', 0, 0, 58.71, 'The daily of a new era brings fresh hope to all.', '新时代的破晓给所有人带来新的希望。', 'DeepSeek');
 
@@ -3968,7 +3968,7 @@ INSERT INTO `cet_reranked` VALUES (1969, 725, 210, NULL, 'court', '法庭、球�
 
 INSERT INTO `cet_reranked` VALUES (1970, 726, 210, NULL, 'drug', '药', NULL, '健康、疾病与医疗', 'A2', 0, 0, 58.52, 'a new drug', '一种新药物', '真题 2006·T4');
 
-INSERT INTO `cet_reranked` VALUES (1971, 1946, 46, '★', 'jack', '千斤顶、插座', NULL, '工具、器械与设备', NULL, 0, 0, 58.5, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1971, 1946, 46, '★', 'jack', '千斤顶、插座', NULL, '工具、器械与设备', NULL, 0, 0, 58.5, 'He used a jack to lift the car.', '他用千斤顶把汽车顶了起来。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1972, 729, 209, NULL, 'accident', '事故', NULL, '事件、事情与经历', 'A2', 0, 0, 58.47, 'a traffic accident', '交通事故', '真题 2012英一·T2');
 
@@ -3982,7 +3982,7 @@ INSERT INTO `cet_reranked` VALUES (1976, 1449, 76, NULL, 'acknowledge', '承认'
 
 INSERT INTO `cet_reranked` VALUES (1977, 1451, 76, NULL, 'airline', '航线', NULL, '交通、运输与车辆', 'B1', 0, 0, 58.44, 'an airline pilot', '航空公司飞行员', '真题 2007·T3');
 
-INSERT INTO `cet_reranked` VALUES (1978, 1452, 76, NULL, 'analyze', '分析', NULL, '思考、推理与分析', 'B1', 0, 0, 58.44, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1978, 1452, 76, NULL, 'analyze', '分析', NULL, '思考、推理与分析', 'B1', 0, 0, 58.44, 'Scientists analyze data to find patterns.', '科学家分析数据以寻找规律。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1979, 1453, 76, NULL, 'announce', '宣布', NULL, '新闻媒体与出版', 'B1', 0, 0, 58.44, 'announce an important decision', '正式宣布一项重要决定', '真题 2011英一·T2');
 
@@ -4002,7 +4002,7 @@ INSERT INTO `cet_reranked` VALUES (1986, 2489, 27, NULL, 'laptop', '笔记本电
 
 INSERT INTO `cet_reranked` VALUES (1987, 2491, 27, NULL, 'margin', '利润、边缘', NULL, '空间、位置与距离', 'B2', 0, 0, 58.32, 'the margin of the wood', '树林的边缘', '真题 2015英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (1988, 2493, 27, '★', 'navigate', '航行、导航', NULL, '交通、运输与车辆', 'B2', 0, 0, 58.32, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (1988, 2493, 27, '★', 'navigate', '航行、导航', NULL, '交通、运输与车辆', 'B2', 0, 0, 58.32, 'Sailors use stars to navigate across the ocean.', '水手们利用星星在海上航行。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (1989, 2496, 27, NULL, 'pretend', '假装', NULL, '真伪、虚实与确定性', 'B2', 0, 0, 58.32, 'Some firms pretend to care about the environment.', '一些公司假装关心环境。', 'DeepSeek');
 
@@ -4058,11 +4058,11 @@ INSERT INTO `cet_reranked` VALUES (2014, 498, 329, NULL, 'soon', '很快的', NU
 
 INSERT INTO `cet_reranked` VALUES (2015, 2511, 26, NULL, 'donate', '捐赠', NULL, '给予、获得与占有', 'B2', 0, 0, 57.96, 'donate money to the charity', '向慈善机构捐款', '真题 2016英一·T3');
 
-INSERT INTO `cet_reranked` VALUES (2016, 2512, 26, NULL, 'download', '下载', NULL, '计算机、软件与互联网', 'B2', 0, 0, 57.96, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2016, 2512, 26, NULL, 'download', '下载', NULL, '计算机、软件与互联网', 'B2', 0, 0, 57.96, 'You can download the app for free.', '你可以免费下载这个应用。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2017, 2515, 26, NULL, 'foresee', '预见', NULL, '思考、推理与分析', 'B2', 0, 0, 57.96, 'foresee some problems', '预见一些问题', '真题 2012英一·T2');
 
-INSERT INTO `cet_reranked` VALUES (2018, 2521, 26, NULL, 'invariably', '总是', NULL, '副词(方式/时间/程度)', 'B2', 0, 0, 57.96, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2018, 2521, 26, NULL, 'invariably', '总是', NULL, '副词(方式/时间/程度)', 'B2', 0, 0, 57.96, 'She invariably arrives early for class.', '她上课总是很早到。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2019, 2523, 26, NULL, 'lest', '以免', NULL, '介词、连词与功能词', 'B2', 0, 0, 57.96, 'We must act now lest the opportunity slip away.', '我们必须立即行动，以免错失良机。', 'DeepSeek');
 
@@ -4082,7 +4082,7 @@ INSERT INTO `cet_reranked` VALUES (2026, 2546, 26, NULL, 'undertake', '承担', 
 
 INSERT INTO `cet_reranked` VALUES (2027, 754, 198, NULL, 'mistake', '错误', NULL, '缺点、问题与负面评价', 'A2', 0, 0, 57.93, 'We should learn from our past mistakes.', '我们应当从过去的错误中吸取教训。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2028, 4135, 5, '★', 'allot', '分配', NULL, '给予、获得与占有', NULL, 0, 1, 57.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2028, 4135, 5, '★', 'allot', '分配', NULL, '给予、获得与占有', NULL, 0, 1, 57.92, 'The teacher will allot ten minutes for group discussion.', '老师将分配十分钟用于小组讨论。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2029, 4136, 5, '★', 'apt', '恰当的', NULL, '通用形容词(性质状态杂项)', NULL, 0, 1, 57.92, 'plants apt to suffer from drought', '易于耐旱的植物', '真题 2020英一·T4');
 
@@ -4092,15 +4092,15 @@ INSERT INTO `cet_reranked` VALUES (2031, 4148, 5, '★', 'canoe', '独木舟', N
 
 INSERT INTO `cet_reranked` VALUES (2032, 4156, 5, NULL, 'conscientious', '认真的、负责的', NULL, '性格与品性', NULL, 0, 1, 57.92, 'She is a conscientious researcher who checks every detail.', '她是一位认真的研究者，会核对每一个细节。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2033, 4162, 5, '★', 'crave', '渴望', NULL, '心理态度与欲望', NULL, 0, 1, 57.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2033, 4162, 5, '★', 'crave', '渴望', NULL, '心理态度与欲望', NULL, 0, 1, 57.92, 'Students often crave a break after long lectures.', '学生们在漫长的讲座后常常渴望休息一下。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2034, 4176, 5, '★', 'dismay', '沮丧', NULL, '情绪与情感', NULL, 0, 1, 57.92, 'She felt deep dismay at the news.', '听到这个消息，她深感沮丧。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2035, 4199, 5, '★', 'indignant', '愤慨的', NULL, '情绪与情感', NULL, 0, 1, 57.92, 'Many workers felt indignant about the sudden pay cut.', '许多工人对突然降薪感到愤慨。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2036, 4226, 5, NULL, 'oversee', '监督', NULL, '管理、组织与职场行为', NULL, 0, 1, 57.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2036, 4226, 5, NULL, 'oversee', '监督', NULL, '管理、组织与职场行为', NULL, 0, 1, 57.92, 'The teacher oversees the students during the exam.', '老师在考试期间监督学生。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2037, 4233, 5, '★', 'poise', '沉着、（优雅的）姿势', NULL, '性格与品性', NULL, 0, 1, 57.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2037, 4233, 5, '★', 'poise', '沉着、（优雅的）姿势', NULL, '性格与品性', NULL, 0, 1, 57.92, 'She showed great poise during the interview.', '她在面试中表现得非常沉着。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2038, 4269, 5, '★', 'turmoil', '混乱', NULL, '情况、环境与背景', NULL, 0, 1, 57.92, 'The financial market fell into turmoil after the crisis.', '危机过后，金融市场陷入了混乱。', 'DeepSeek');
 
@@ -4114,7 +4114,7 @@ INSERT INTO `cet_reranked` VALUES (2042, 1496, 72, NULL, 'capture', '捕获、�
 
 INSERT INTO `cet_reranked` VALUES (2043, 1497, 72, NULL, 'eager', '渴望的', NULL, '心理态度与欲望', 'B1', 0, 0, 57.9, 'eager crowds outside the stadium', '体育场外渴望的观众', '真题 2011英一·T3');
 
-INSERT INTO `cet_reranked` VALUES (2044, 1499, 72, NULL, 'fifth', '第五', NULL, '数词、代词与限定词', 'B1', 0, 0, 57.9, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2044, 1499, 72, NULL, 'fifth', '第五', NULL, '数词、代词与限定词', 'B1', 0, 0, 57.9, 'She finished fifth in the school race.', '她在学校赛跑中获得了第五名。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2045, 1501, 72, NULL, 'inevitable', '不可避免的', NULL, '难易、简繁与可能性', 'B1', 0, 0, 57.9, 'an inevitable consequence of the decision', '这个决定的不可避免的后果', '真题 2005·T4');
 
@@ -4164,7 +4164,7 @@ INSERT INTO `cet_reranked` VALUES (2067, 2559, 25, NULL, 'descend', '下降', NU
 
 INSERT INTO `cet_reranked` VALUES (2068, 2568, 25, NULL, 'offend', '冒犯', NULL, '犯罪、惩罚与监狱', 'B2', 0, 0, 57.58, 'His rude remarks offended many listeners at the meeting.', '他在会上粗鲁的言论冒犯了许多听众。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2069, 2570, 25, '★', 'penguin', '企鹅', NULL, '生物、动物与植物', 'B2', 0, 0, 57.58, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2069, 2570, 25, '★', 'penguin', '企鹅', NULL, '生物、动物与植物', 'B2', 0, 0, 57.58, 'The penguin waddled across the ice.', '企鹅摇摇摆摆地走过冰面。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2070, 2572, 25, NULL, 'prescribe', '开处方', NULL, '健康、疾病与医疗', 'B2', 0, 0, 57.58, 'Doctors often prescribe antibiotics for bacterial infections.', '医生常为细菌感染开抗生素。', 'DeepSeek');
 
@@ -4196,7 +4196,7 @@ INSERT INTO `cet_reranked` VALUES (2083, 1546, 69, NULL, 'universe', '宇宙', N
 
 INSERT INTO `cet_reranked` VALUES (2084, 529, 310, NULL, 'memory', '记忆', NULL, '记忆、注意与心智感知', 'A1', 0, 0, 57.4, 'the loss of memory', '丧失记忆', '真题 2005·T4');
 
-INSERT INTO `cet_reranked` VALUES (2085, 2051, 41, NULL, 'app', '应用', NULL, '计算机、软件与互联网', NULL, 0, 0, 57.38, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2085, 2051, 41, NULL, 'app', '应用', NULL, '计算机、软件与互联网', NULL, 0, 0, 57.38, 'This app helps students learn new words.', '这个应用帮助学生学习新单词。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2086, 2062, 41, '★', 'foster', '培养、培育', NULL, '家庭与亲属关系', NULL, 0, 0, 57.38, 'ignorance fosters superstition', '无知助长迷信', '真题 2009·T1');
 
@@ -4270,9 +4270,9 @@ INSERT INTO `cet_reranked` VALUES (2120, 541, 302, NULL, 'carry', '携带', NULL
 
 INSERT INTO `cet_reranked` VALUES (2121, 2091, 40, NULL, 'mode', '模式、状态', NULL, '目的、计划与方法', NULL, 0, 0, 57.14, 'a mode of communication', '一种交流方式', '真题 2008·T2');
 
-INSERT INTO `cet_reranked` VALUES (2122, 2097, 40, '★', 'proofread', '校对', NULL, '教学、学习与培训', NULL, 0, 0, 57.14, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2122, 2097, 40, '★', 'proofread', '校对', NULL, '教学、学习与培训', NULL, 0, 0, 57.14, 'She proofread my essay before I submitted it.', '她在我提交前校对了我的文章。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2123, 2100, 40, '★', 'skeptical', '怀疑的', NULL, '真伪、虚实与确定性', NULL, 0, 0, 57.14, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2123, 2100, 40, '★', 'skeptical', '怀疑的', NULL, '真伪、虚实与确定性', NULL, 0, 0, 57.14, 'She remains skeptical about the new plan.', '她对这个新计划仍持怀疑态度。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2124, 3201, 14, NULL, 'snake', '蛇', NULL, '生物、动物与植物', 'A1', 1, 0, 57.08, 'A snake slithered silently through the tall grass.', '一条蛇悄无声息地穿过高草。', 'DeepSeek');
 
@@ -4284,19 +4284,19 @@ INSERT INTO `cet_reranked` VALUES (2127, 802, 181, NULL, 'predict', '预测', NU
 
 INSERT INTO `cet_reranked` VALUES (2128, 3742, 8, NULL, 'audio', '音频', NULL, '声音、喊叫与嗓音', 'A2', 1, 0, 56.97, 'The audio quality of online lectures affects student engagement.', '在线讲座的音频质量影响学生的参与度。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2129, 3856, 8, NULL, 'kilometer', '公里', NULL, '形状、尺寸与度量', 'A2', 1, 0, 56.97, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2129, 3856, 8, NULL, 'kilometer', '公里', NULL, '形状、尺寸与度量', 'A2', 1, 0, 56.97, 'The school is two kilometers from my home.', '学校离我家有两公里。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2130, 4798, 1, '★', 'appendix', '附录', NULL, '书籍、文献与图书馆', NULL, 1, 0, 56.93, 'The appendix provides detailed data for each experiment.', '附录提供了每个实验的详细数据。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2131, 4835, 1, '★', 'composite', '复合材料', NULL, '整体、部分与组成', NULL, 1, 0, 56.93, 'Engineers developed a new composite for aircraft wings.', '工程师们研制出一种用于飞机机翼的新型复合材料。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2132, 4854, 1, '★', 'dissertation', '论文', NULL, '书籍、文献与图书馆', NULL, 1, 0, 56.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2132, 4854, 1, '★', 'dissertation', '论文', NULL, '书籍、文献与图书馆', NULL, 1, 0, 56.93, 'She is writing her dissertation on climate change.', '她正在写关于气候变化的论文。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2133, 4864, 1, '★', 'esthetic', '美学', 'aesthetic, esthetical, aesthetical', '艺术、音乐与美术', NULL, 1, 0, 56.93, 'the aesthetic education', '(esthetic)a. 美学的, 审美的', '真题 2011英二·T3');
 
 INSERT INTO `cet_reranked` VALUES (2134, 4870, 1, '★', 'fringe', '边缘', NULL, '空间、位置与距离', NULL, 1, 0, 56.93, 'These groups remain on the fringe of society.', '这些群体仍处于社会的边缘。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2135, 4944, 1, '★', 'sodium', '钠', NULL, '物理、化学与实验', NULL, 1, 0, 56.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2135, 4944, 1, '★', 'sodium', '钠', NULL, '物理、化学与实验', NULL, 1, 0, 56.93, 'Too much sodium in your diet is unhealthy.', '饮食中钠摄入过多不利于健康。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2136, 4947, 1, '★', 'static', '静态的、静电', NULL, '稳定、平衡与常态', NULL, 1, 0, 56.93, 'The static image fails to capture the dynamic process.', '静态图像无法捕捉动态过程。', 'DeepSeek');
 
@@ -4332,7 +4332,7 @@ INSERT INTO `cet_reranked` VALUES (2151, 2647, 23, NULL, 'input', '输入', NULL
 
 INSERT INTO `cet_reranked` VALUES (2152, 2651, 23, NULL, 'leak', '泄露', NULL, '制造、破坏与物理改变', 'B2', 0, 0, 56.78, 'leak news', '泄露消息', '真题 2017英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (2153, 2654, 23, NULL, 'nationwide', '全国性的', NULL, '国家、民族与地区', 'B2', 0, 0, 56.78, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2153, 2654, 23, NULL, 'nationwide', '全国性的', NULL, '国家、民族与地区', 'B2', 0, 0, 56.78, 'The university launched a nationwide reading campaign.', '这所大学发起了一项全国性的阅读活动。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2154, 2657, 23, NULL, 'obey', '遵守、服从', NULL, '领导、权力与服从', 'B2', 0, 0, 56.78, 'obey the law', '服从法律', '真题 2011英二·T4');
 
@@ -4438,11 +4438,11 @@ INSERT INTO `cet_reranked` VALUES (2204, 588, 272, NULL, 'someone', '某人', NU
 
 INSERT INTO `cet_reranked` VALUES (2205, 589, 272, NULL, 'special', '特别的', NULL, '异同、相似与对比', 'A1', 0, 0, 56.09, 'This special training program improves students\' practical skills.', '这个特别的培训项目提高了学生的实践技能。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2206, 4283, 4, '★', 'adversary', '对手', NULL, '冲突、竞争与斗争', NULL, 0, 1, 56.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2206, 4283, 4, '★', 'adversary', '对手', NULL, '冲突、竞争与斗争', NULL, 0, 1, 56.09, 'He defeated his adversary in the final debate.', '他在最后一场辩论中击败了对手。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2207, 4291, 4, '★', 'apprentice', '学徒', NULL, '职业与职位', NULL, 0, 1, 56.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2207, 4291, 4, '★', 'apprentice', '学徒', NULL, '职业与职位', NULL, 0, 1, 56.09, 'The young apprentice learns fast in the workshop.', '这个年轻的学徒在车间里学得很快。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2208, 4326, 4, '★', 'crumble', '崩塌、崩溃', NULL, '制造、破坏与物理改变', NULL, 0, 1, 56.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2208, 4326, 4, '★', 'crumble', '崩塌、崩溃', NULL, '制造、破坏与物理改变', NULL, 0, 1, 56.09, 'The old castle began to crumble after the storm.', '暴风雨过后，那座古堡开始崩塌。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2209, 4337, 4, '★', 'ego', '自我', NULL, '记忆、注意与心智感知', NULL, 0, 1, 56.09, 'the limitations of the ego', '自我的局限性', '真题 2010英二·T1');
 
@@ -4456,13 +4456,13 @@ INSERT INTO `cet_reranked` VALUES (2213, 4377, 4, '★', 'menace', '威胁', NUL
 
 INSERT INTO `cet_reranked` VALUES (2214, 4405, 4, '★', 'reproach', '责备', NULL, '评价、判断与是非标准', NULL, 0, 1, 56.09, 'She reproached him for his careless mistakes.', '她因他的粗心错误而责备他。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2215, 4406, 4, '★', 'repute', '名声', NULL, '人物身份与社会角色', NULL, 0, 1, 56.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2215, 4406, 4, '★', 'repute', '名声', NULL, '人物身份与社会角色', NULL, 0, 1, 56.09, 'The school enjoys a good repute in the city.', '这所学校在本市享有良好的名声。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2216, 4414, 4, '★', 'scorn', '轻蔑、鄙视', NULL, '心理态度与欲望', NULL, 0, 1, 56.09, 'scorn their views', '蔑视他们的观点', '真题 2012英二·T1');
 
 INSERT INTO `cet_reranked` VALUES (2217, 4433, 4, '★', 'suffice', '足够', NULL, '数量、程度与范围', NULL, 0, 1, 56.09, 'A brief explanation should suffice for most readers.', '对大多数读者来说，简短的解释就足够了。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2218, 4435, 4, '★', 'terrain', '地形', NULL, '土地、地形与自然资源', NULL, 0, 1, 56.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2218, 4435, 4, '★', 'terrain', '地形', NULL, '土地、地形与自然资源', NULL, 0, 1, 56.09, 'The mountain terrain makes hiking difficult.', '山地地形使徒步变得困难。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2219, 4446, 4, '★', 'vicinity', '邻近', NULL, '空间、位置与距离', NULL, 0, 1, 56.09, 'Several factories were built in the vicinity of the river.', '几家工厂建在河流附近。', 'DeepSeek');
 
@@ -4502,7 +4502,7 @@ INSERT INTO `cet_reranked` VALUES (2236, 2720, 21, NULL, 'frontier', '边境、�
 
 INSERT INTO `cet_reranked` VALUES (2237, 2721, 21, NULL, 'housewife', '家庭主妇', NULL, '人物身份与社会角色', 'B2', 0, 0, 55.91, 'an able housewife', '一位能干的家庭主妇', '真题 2015英二·T1');
 
-INSERT INTO `cet_reranked` VALUES (2238, 2727, 21, '★', 'medication', '药物', NULL, '健康、疾病与医疗', 'B2', 0, 0, 55.91, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2238, 2727, 21, '★', 'medication', '药物', NULL, '健康、疾病与医疗', 'B2', 0, 0, 55.91, 'The doctor gave him some medication for the pain.', '医生给了他一些止痛药。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2239, 2734, 21, NULL, 'seal', '密封', NULL, '制造、破坏与物理改变', 'B2', 0, 0, 55.91, 'The container must be sealed to prevent air from entering.', '容器必须密封，以防空气进入。', 'DeepSeek');
 
@@ -4550,7 +4550,7 @@ INSERT INTO `cet_reranked` VALUES (2260, 1700, 58, NULL, 'reply', '回复', NULL
 
 INSERT INTO `cet_reranked` VALUES (2261, 1703, 58, NULL, 'steel', '钢', NULL, '材料、原料与物质', 'B1', 0, 0, 55.78, 'The bridge is built with high-strength steel.', '这座桥用高强度钢建造。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2262, 1708, 58, NULL, 'teen', '青少年', NULL, '性别、年龄与人口', 'B1', 0, 0, 55.78, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2262, 1708, 58, NULL, 'teen', '青少年', NULL, '性别、年龄与人口', 'B1', 0, 0, 55.78, 'Every teen needs support from their parents.', '每个青少年都需要父母的支持。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2263, 1710, 58, NULL, 'tour', '旅行', NULL, '旅行、旅游与行程', 'B1', 0, 0, 55.78, 'They toured Europe during the summer vacation.', '他们暑假期间游览了欧洲。', 'DeepSeek');
 
@@ -4618,7 +4618,7 @@ INSERT INTO `cet_reranked` VALUES (2294, 2794, 20, NULL, 'mate', '交配、配�
 
 INSERT INTO `cet_reranked` VALUES (2295, 2796, 20, NULL, 'mess', '混乱', NULL, '缺点、问题与负面评价', 'B2', 0, 0, 55.45, 'The data reveal a mess in the system.', '数据揭示了系统中的混乱。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2296, 2799, 20, '★', 'olive', '橄榄', NULL, '生物、动物与植物', 'B2', 0, 0, 55.45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2296, 2799, 20, '★', 'olive', '橄榄', NULL, '生物、动物与植物', 'B2', 0, 0, 55.45, 'She added olive oil to the salad.', '她往沙拉里加了橄榄油。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2297, 2810, 20, NULL, 'spark', '火星、引起', NULL, '火、光与热', 'B2', 0, 0, 55.45, 'spark a trade war', '引发贸易战争', '真题 2019英一·T3');
 
@@ -4658,7 +4658,7 @@ INSERT INTO `cet_reranked` VALUES (2314, 911, 152, NULL, 'staff', '员工', NULL
 
 INSERT INTO `cet_reranked` VALUES (2315, 912, 152, NULL, 'wish', '希望', NULL, '心理态度与欲望', 'A2', 0, 0, 55.3, 'Many students wish to pursue further study abroad.', '许多学生希望出国深造。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2316, 2285, 33, '★', 'etiquette', '礼仪', NULL, '历史、传统与文化', NULL, 0, 0, 55.26, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2316, 2285, 33, '★', 'etiquette', '礼仪', NULL, '历史、传统与文化', NULL, 0, 0, 55.26, 'Good etiquette makes everyone feel respected and comfortable.', '良好的礼仪让每个人都感到受尊重和自在。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2317, 1760, 55, NULL, 'civil', '公民的', NULL, '社会、群体与公共事务', 'B1', 0, 0, 55.25, 'civil rights', '公民的权利', '真题 2017英一·T3');
 
@@ -4774,9 +4774,9 @@ INSERT INTO `cet_reranked` VALUES (2372, 1826, 52, NULL, 'restrict', '限制', N
 
 INSERT INTO `cet_reranked` VALUES (2373, 658, 236, NULL, 'party', '派对', NULL, '政治、政府与制度', 'A1', 0, 0, 54.68, 'She hosted a party for her classmates last weekend.', '上周末她为同学们举办了一场派对。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2374, 2342, 31, NULL, 'gasoline', '汽油', NULL, '能源、燃料与电力', NULL, 0, 0, 54.66, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2374, 2342, 31, NULL, 'gasoline', '汽油', NULL, '能源、燃料与电力', NULL, 0, 0, 54.66, 'The car ran out of gasoline on the highway.', '汽车在高速公路上没汽油了。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2375, 2363, 31, NULL, 'willpower', '意志力', NULL, '意志、决心与习惯', NULL, 0, 0, 54.66, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2375, 2363, 31, NULL, 'willpower', '意志力', NULL, '意志、决心与习惯', NULL, 0, 0, 54.66, 'Students need willpower to resist phone distractions.', '学生需要意志力来抵制手机的干扰。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2376, 2364, 31, NULL, 'zero', '零', NULL, '数词、代词与限定词', NULL, 0, 0, 54.66, 'The new policy aims to achieve zero carbon emissions by 2050.', '新政策旨在到2050年实现零碳排放。', 'DeepSeek');
 
@@ -4796,7 +4796,7 @@ INSERT INTO `cet_reranked` VALUES (2383, 2883, 18, NULL, 'bend', '弯曲', NULL,
 
 INSERT INTO `cet_reranked` VALUES (2384, 2890, 18, NULL, 'conceal', '隐藏、隐瞒', NULL, '通用动词(难以归类的行为)', 'B2', 0, 0, 54.44, 'conceal a fact', '隐瞒事实', '真题 2021英一·T3');
 
-INSERT INTO `cet_reranked` VALUES (2385, 2891, 18, '★', 'coral', '珊瑚', NULL, '生物、动物与植物', 'B2', 0, 0, 54.44, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2385, 2891, 18, '★', 'coral', '珊瑚', NULL, '生物、动物与植物', 'B2', 0, 0, 54.44, 'The coral reef is home to many fish.', '珊瑚礁是许多鱼类的家园。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2386, 2892, 18, NULL, 'crawl', '爬', NULL, '走、跑、跳与身体移动', 'B2', 0, 0, 54.44, 'The baby crawled across the living room floor.', '婴儿爬过客厅的地板。', 'DeepSeek');
 
@@ -4824,7 +4824,7 @@ INSERT INTO `cet_reranked` VALUES (2397, 971, 138, NULL, 'senior', '年长的、
 
 INSERT INTO `cet_reranked` VALUES (2398, 2374, 30, NULL, 'enlarge', '扩大', NULL, '变化、发展与趋势', NULL, 0, 0, 54.34, 'enlarge your vocabulary', '扩大你的词汇量', '真题 2012英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (2399, 2387, 30, NULL, 'obese', '极肥胖的', NULL, '外貌、服饰与打扮', NULL, 0, 0, 54.34, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2399, 2387, 30, NULL, 'obese', '极肥胖的', NULL, '外貌、服饰与打扮', NULL, 0, 0, 54.34, 'The obese cat struggles to climb the stairs.', '那只极肥胖的猫费力地爬楼梯。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2400, 2394, 30, '★', 'pyramid', '金字塔', NULL, '建筑、房屋与住所', NULL, 0, 0, 54.34, 'The ancient pyramid still attracts thousands of tourists every year.', '这座古老的金字塔每年仍吸引数千名游客。', 'DeepSeek');
 
@@ -4880,7 +4880,7 @@ INSERT INTO `cet_reranked` VALUES (2425, 1907, 48, NULL, 'sympathy', '同情', N
 
 INSERT INTO `cet_reranked` VALUES (2426, 1909, 48, NULL, 'via', '经过', NULL, '介词、连词与功能词', 'B1', 0, 0, 53.92, 'send a message via a friend', '通过朋友传递讯息', '真题 2011英二·T4');
 
-INSERT INTO `cet_reranked` VALUES (2427, 2937, 17, NULL, 'authorize', '授权', NULL, '政治、政府与制度', 'B2', 0, 0, 53.9, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2427, 2937, 17, NULL, 'authorize', '授权', NULL, '政治、政府与制度', 'B2', 0, 0, 53.9, 'The school authorized the club to use the gym.', '学校授权该社团使用体育馆。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2428, 2940, 17, NULL, 'cabinet', '内阁', NULL, '政治、政府与制度', 'B2', 0, 0, 53.9, 'The cabinet approved the new budget proposal.', '内阁批准了新的预算提案。', 'DeepSeek');
 
@@ -4898,21 +4898,21 @@ INSERT INTO `cet_reranked` VALUES (2434, 1006, 132, NULL, 'diet', '饮食', NULL
 
 INSERT INTO `cet_reranked` VALUES (2435, 1010, 132, NULL, 'forward', '前进的', NULL, '副词(方式/时间/程度)', 'A2', 0, 0, 53.9, 'rush forward', '(forwards) ad. 向前 / 向着将来a. 向前的v. 发送 / 促进, 增进', '真题 2015英一·T3');
 
-INSERT INTO `cet_reranked` VALUES (2436, 4461, 3, NULL, 'aptitude', '才能、天资', NULL, '知识、学问与智慧', NULL, 0, 1, 53.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2436, 4461, 3, NULL, 'aptitude', '才能、天资', NULL, '知识、学问与智慧', NULL, 0, 1, 53.86, 'She shows a strong aptitude for learning languages.', '她展现出很强的语言学习天赋。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2437, 4468, 3, '★', 'batter', '连续殴打、面糊', NULL, '制造、破坏与物理改变', NULL, 0, 1, 53.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2437, 4468, 3, '★', 'batter', '连续殴打、面糊', NULL, '制造、破坏与物理改变', NULL, 0, 1, 53.86, 'The chef poured batter into the hot pan.', '厨师把面糊倒进热锅里。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2438, 4485, 3, NULL, 'climax', '高潮', NULL, '抽象概念与泛指名词(其他)', NULL, 0, 1, 53.86, 'The debate reached its climax after two hours.', '辩论在两个小时之后达到了高潮。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2439, 4489, 3, '★', 'confide', '吐露、托付', NULL, '声称、承认、否认与承诺', NULL, 0, 1, 53.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2439, 4489, 3, '★', 'confide', '吐露、托付', NULL, '声称、承认、否认与承诺', NULL, 0, 1, 53.86, 'She confided her secret to her best friend.', '她向最好的朋友吐露了秘密。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2440, 4492, 3, NULL, 'deficient', '不足的', NULL, '难易、简繁与可能性', NULL, 0, 1, 53.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2440, 4492, 3, NULL, 'deficient', '不足的', NULL, '难易、简繁与可能性', NULL, 0, 1, 53.86, 'Her diet is deficient in essential vitamins.', '她的饮食缺乏必需的维生素。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2441, 4526, 3, '★', 'herald', '先驱', NULL, '人物身份与社会角色', NULL, 0, 1, 53.86, 'The invention heralded a new era of communication.', '这项发明预示着一个通信新时代的到来。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2442, 4528, 3, '★', 'hoist', '升起、起重机', NULL, '手部动作', NULL, 0, 1, 53.86, 'Workers hoist the heavy equipment onto the platform.', '工人们把重型设备吊升到平台上。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2443, 4551, 3, '★', 'monotony', '单调', NULL, '品质、性质与抽象状态', NULL, 0, 1, 53.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2443, 4551, 3, '★', 'monotony', '单调', NULL, '品质、性质与抽象状态', NULL, 0, 1, 53.86, 'The monotony of campus life makes students feel bored.', '校园生活的单调让学生感到无聊。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2444, 4556, 3, '★', 'notwithstanding', '尽管', NULL, '介词、连词与功能词', NULL, 0, 1, 53.86, 'Notwithstanding the risks, they proceeded with the plan.', '尽管有风险，他们仍继续推进该计划。', 'DeepSeek');
 
@@ -4920,17 +4920,17 @@ INSERT INTO `cet_reranked` VALUES (2445, 4570, 3, '★', 'pendulum', '钟摆', N
 
 INSERT INTO `cet_reranked` VALUES (2446, 4571, 3, '★', 'peninsula', '半岛', NULL, '土地、地形与自然资源', NULL, 0, 1, 53.86, 'The peninsula is famous for its mild climate.', '这个半岛以气候温和而闻名。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2447, 4572, 3, '★', 'perch', '栖息、栖木', NULL, '生物、动物与植物', NULL, 0, 1, 53.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2447, 4572, 3, '★', 'perch', '栖息、栖木', NULL, '生物、动物与植物', NULL, 0, 1, 53.86, 'A small bird perched on the branch.', '一只小鸟栖息在树枝上。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2448, 4585, 3, '★', 'renown', '名望、声誉', NULL, '优点、美德与正面评价', NULL, 0, 1, 53.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2448, 4585, 3, '★', 'renown', '名望、声誉', NULL, '优点、美德与正面评价', NULL, 0, 1, 53.86, 'The scientist earned worldwide renown for her research.', '这位科学家因其研究赢得了世界性的声誉。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2449, 4589, 3, '★', 'salvation', '拯救', NULL, '宗教、信仰与仪式', NULL, 0, 1, 53.86, 'Education is often seen as salvation for the poor.', '教育常被视为穷人的拯救之道。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2450, 4597, 3, '★', 'solicit', '征求', NULL, '问答、请求、命令与建议', NULL, 0, 1, 53.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2450, 4597, 3, '★', 'solicit', '征求', NULL, '问答、请求、命令与建议', NULL, 0, 1, 53.86, 'The club solicited suggestions from all its members.', '俱乐部向所有成员征求了建议。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2451, 4610, 3, '★', 'timid', '胆怯的', NULL, '性格与品性', NULL, 0, 1, 53.86, 'The timid student hesitated to ask questions in class.', '这个胆怯的学生在课堂上犹豫着不敢提问。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2452, 4627, 3, NULL, 'zoology', '动物学', NULL, '生物、动物与植物', NULL, 0, 1, 53.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2452, 4627, 3, NULL, 'zoology', '动物学', NULL, '生物、动物与植物', NULL, 0, 1, 53.86, 'She studies zoology at a famous university.', '她在一所著名大学学习动物学。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2453, 703, 217, NULL, 'clean', '干净的', NULL, '通用形容词(性质状态杂项)', 'A1', 0, 0, 53.84, 'The laboratory must stay clean during the experiment.', '实验期间实验室必须保持干净。', 'DeepSeek');
 
@@ -4956,11 +4956,11 @@ INSERT INTO `cet_reranked` VALUES (2463, 711, 214, NULL, 'cook', '烹饪', NULL,
 
 INSERT INTO `cet_reranked` VALUES (2464, 1032, 129, NULL, 'novel', '新颖的、长篇小说', NULL, '文学、戏剧与影视', 'A2', 0, 0, 53.68, 'a novel experience', '一段新奇的经历', '真题 2012英一·T3');
 
-INSERT INTO `cet_reranked` VALUES (2465, 1033, 129, NULL, 'organize', '组织', NULL, '管理、组织与职场行为', 'A2', 0, 0, 53.68, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2465, 1033, 129, NULL, 'organize', '组织', NULL, '管理、组织与职场行为', 'A2', 0, 0, 53.68, 'Students organize a charity run every spring.', '学生们每年春天组织一次慈善长跑。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2466, 1035, 129, NULL, 'park', '停车、公园', NULL, '城市、乡村与社区', 'A2', 0, 0, 53.68, 'park the car here', '在这儿停车', '真题 2022英二·T1');
 
-INSERT INTO `cet_reranked` VALUES (2467, 2457, 28, NULL, 'mainstream', '主流', NULL, '社会、群体与公共事务', NULL, 0, 0, 53.67, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2467, 2457, 28, NULL, 'mainstream', '主流', NULL, '社会、群体与公共事务', NULL, 0, 0, 53.67, 'Online learning has become mainstream among college students.', '在线学习已成为大学生中的主流。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2468, 2471, 28, '★', 'tenant', '房客、租户', NULL, '人物身份与社会角色', NULL, 0, 0, 53.67, 'The landlord asked the tenant to pay the rent on time.', '房东要求房客按时支付房租。', 'DeepSeek');
 
@@ -5016,7 +5016,7 @@ INSERT INTO `cet_reranked` VALUES (2493, 1062, 125, NULL, 'truth', '真相', NUL
 
 INSERT INTO `cet_reranked` VALUES (2494, 2993, 16, NULL, 'accordingly', '相应地、因此', NULL, '副词(方式/时间/程度)', 'B2', 0, 0, 53.33, 'Prices rose sharply, and wages adjusted accordingly.', '物价大幅上涨，工资也相应调整。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2495, 3000, 16, '★', 'cocktail', '鸡尾酒', NULL, '食物、饮料与饮食', 'B2', 0, 0, 53.33, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2495, 3000, 16, '★', 'cocktail', '鸡尾酒', NULL, '食物、饮料与饮食', 'B2', 0, 0, 53.33, 'She ordered a fruity cocktail at the party.', '她在聚会上点了一杯水果鸡尾酒。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2496, 3002, 16, NULL, 'crew', '全体船员', NULL, '人物身份与社会角色', 'B2', 0, 0, 53.33, 'The entire crew survived the violent storm at sea.', '全体船员在海上猛烈的风暴中幸存下来。', 'DeepSeek');
 
@@ -5026,7 +5026,7 @@ INSERT INTO `cet_reranked` VALUES (2498, 3004, 16, NULL, 'dash', '猛冲', NULL,
 
 INSERT INTO `cet_reranked` VALUES (2499, 3005, 16, NULL, 'deputy', '副手', NULL, '职业与职位', 'B2', 0, 0, 53.33, 'the deputy head of a school', '副校长', '真题 2011英一·T2');
 
-INSERT INTO `cet_reranked` VALUES (2500, 3007, 16, NULL, 'dropout', '退学学生', NULL, '人物身份与社会角色', 'B2', 0, 0, 53.33, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2500, 3007, 16, NULL, 'dropout', '退学学生', NULL, '人物身份与社会角色', 'B2', 0, 0, 53.33, 'The dropout returned to school last year.', '那个退学学生去年重返校园。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2501, 3009, 16, NULL, 'envy', '嫉妒', NULL, '情绪与情感', 'B2', 0, 0, 53.33, 'the feeling of envy', '忌妒的感觉', '真题 2017英一·T3');
 
@@ -5036,7 +5036,7 @@ INSERT INTO `cet_reranked` VALUES (2503, 3011, 16, NULL, 'flee', '逃跑', NULL,
 
 INSERT INTO `cet_reranked` VALUES (2504, 3013, 16, NULL, 'hardware', '五金器具', NULL, '计算机、软件与互联网', 'B2', 0, 0, 53.33, 'The store sells hardware such as nails and tools.', '这家商店出售钉子和工具等五金器具。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2505, 3022, 16, NULL, 'irrational', '不合理的', NULL, '难易、简繁与可能性', 'B2', 0, 0, 53.33, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2505, 3022, 16, NULL, 'irrational', '不合理的', NULL, '难易、简繁与可能性', 'B2', 0, 0, 53.33, 'His fear of math seems completely irrational.', '他对数学的恐惧似乎完全不合理的。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2506, 3029, 16, '★', 'magnify', '放大', NULL, '制造、破坏与物理改变', 'B2', 0, 0, 53.33, 'magnify the picture', '放大图片', '真题 2012英二·T2');
 
@@ -5054,7 +5054,7 @@ INSERT INTO `cet_reranked` VALUES (2512, 3057, 16, NULL, 'veteran', '老兵', NU
 
 INSERT INTO `cet_reranked` VALUES (2513, 2481, 27, NULL, 'dine', '进餐', NULL, '烹饪、厨房与餐饮行为', NULL, 0, 0, 53.32, 'The guests dined quietly in the hotel restaurant.', '客人们在酒店餐厅安静地进餐。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2514, 2483, 27, NULL, 'footprint', '足迹', NULL, '感官动作与感知', NULL, 0, 0, 53.32, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2514, 2483, 27, NULL, 'footprint', '足迹', NULL, '感官动作与感知', NULL, 0, 0, 53.32, 'The detective found a footprint near the door.', '侦探在门附近发现了一个足迹。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2515, 1959, 45, NULL, 'arrest', '逮捕', NULL, '犯罪、惩罚与监狱', 'B1', 0, 0, 53.29, 'make an arrest', '实施逮捕', '真题 2015英一·T2');
 
@@ -5136,7 +5136,7 @@ INSERT INTO `cet_reranked` VALUES (2553, 2011, 43, NULL, 'bore', '使厌烦、�
 
 INSERT INTO `cet_reranked` VALUES (2554, 2014, 43, NULL, 'compose', '组成、作曲、撰写', NULL, '整体、部分与组成', 'B1', 0, 0, 52.84, 'The committee is composed of ten senior researchers.', '该委员会由十位资深研究员组成。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2555, 2016, 43, NULL, 'endanger', '危及', NULL, '安全、危险与风险', 'B1', 0, 0, 52.84, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2555, 2016, 43, NULL, 'endanger', '危及', NULL, '安全、危险与风险', 'B1', 0, 0, 52.84, 'Pollution may endanger many species in the river.', '污染可能危及河中的许多物种。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2556, 2024, 43, NULL, 'plain', '平的、朴素的', NULL, '通用形容词(性质状态杂项)', 'B1', 0, 0, 52.84, 'The plain design of the device appeals to many users.', '该设备朴素的设计吸引了许多用户。', 'DeepSeek');
 
@@ -5164,13 +5164,13 @@ INSERT INTO `cet_reranked` VALUES (2567, 3081, 15, NULL, 'confess', '承认', NU
 
 INSERT INTO `cet_reranked` VALUES (2568, 3084, 15, '★', 'courtesy', '礼貌', 'cortesy', '优点、美德与正面评价', 'B2', 0, 0, 52.73, 'He greeted every guest with great courtesy.', '他非常礼貌地迎接每一位客人。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2569, 3087, 15, NULL, 'disapprove', '不赞成', NULL, '评价、判断与是非标准', 'B2', 0, 0, 52.73, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2569, 3087, 15, NULL, 'disapprove', '不赞成', NULL, '评价、判断与是非标准', 'B2', 0, 0, 52.73, 'My parents disapprove of my late-night gaming.', '我父母不赞成我熬夜打游戏。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2570, 3090, 15, NULL, 'disrupt', '干扰', NULL, '制造、破坏与物理改变', 'B2', 0, 0, 52.73, 'Digital technology may disrupt traditional business models.', '数字技术可能干扰传统的商业模式。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2571, 3091, 15, NULL, 'doom', '厄运、注定', NULL, '抽象概念与泛指名词(其他)', 'B2', 0, 0, 52.73, 'a sense of doom', '劫数的感觉( 在劫难逃的感觉)', '真题 2011英二·T2');
 
-INSERT INTO `cet_reranked` VALUES (2572, 3097, 15, NULL, 'enroll', '登记', NULL, '教学、学习与培训', 'B2', 0, 0, 52.73, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2572, 3097, 15, NULL, 'enroll', '登记', NULL, '教学、学习与培训', 'B2', 0, 0, 52.73, 'New students enroll at the school office.', '新生在学校办公室登记。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2573, 3103, 15, NULL, 'gear', '齿轮', NULL, '工具、器械与设备', 'B2', 0, 0, 52.73, 'gear production to demand', '使生产适应需求', '真题 2016英二·T1');
 
@@ -5222,7 +5222,7 @@ INSERT INTO `cet_reranked` VALUES (2596, 778, 189, NULL, 'wear', '穿着', NULL,
 
 INSERT INTO `cet_reranked` VALUES (2597, 2050, 41, NULL, 'absent', '不在场的、漫不经心的', NULL, '数量、程度与范围', 'B1', 0, 0, 52.38, 'Several key witnesses were absent from the hearing.', '几位关键证人没有出席听证会。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2598, 2058, 41, '★', 'ecosystem', '生态系统', NULL, '环境、生态与污染', 'B1', 0, 0, 52.38, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2598, 2058, 41, '★', 'ecosystem', '生态系统', NULL, '环境、生态与污染', 'B1', 0, 0, 52.38, 'Pollution can damage the entire ecosystem.', '污染会破坏整个生态系统。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2599, 2061, 41, NULL, 'forth', '向前、离开、产生、拿出', NULL, '副词(方式/时间/程度)', 'B1', 0, 0, 52.38, 'The new policy brought forth many economic benefits.', '新政策带来了许多经济效益。', 'DeepSeek');
 
@@ -5246,7 +5246,7 @@ INSERT INTO `cet_reranked` VALUES (2608, 786, 186, NULL, 'cold', '冷的', NULL,
 
 INSERT INTO `cet_reranked` VALUES (2609, 1136, 112, NULL, 'intelligent', '聪明的', NULL, '知识、学问与智慧', 'A2', 0, 0, 52.27, 'an intelligent computer', '( 计算机、程序等) 智能的', '真题 2007·T2');
 
-INSERT INTO `cet_reranked` VALUES (2610, 789, 185, NULL, 'math', '数学', NULL, '数学、数量与计算', 'A1', 0, 0, 52.26, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2610, 789, 185, NULL, 'math', '数学', NULL, '数学、数量与计算', 'A1', 0, 0, 52.26, 'Math is my favorite subject at school.', '数学是我在学校最喜欢的科目。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2611, 795, 184, NULL, 'meal', '饭', NULL, '食物、饮料与饮食', 'A1', 0, 0, 52.2, 'The family shares a meal every evening.', '这家人每天晚上一起吃饭。', 'DeepSeek');
 
@@ -5256,9 +5256,9 @@ INSERT INTO `cet_reranked` VALUES (2613, 2597, 24, NULL, 'distress', '忧虑、�
 
 INSERT INTO `cet_reranked` VALUES (2614, 2601, 24, NULL, 'fertile', '肥沃的', NULL, '农业、种植与畜牧', NULL, 0, 0, 52.19, 'The fertile soil supports intensive farming in this region.', '这片肥沃的土壤支撑着该地区的集约化农业。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2615, 2609, 24, '★', 'knight', '骑士', NULL, '人物身份与社会角色', NULL, 0, 0, 52.19, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2615, 2609, 24, '★', 'knight', '骑士', NULL, '人物身份与社会角色', NULL, 0, 0, 52.19, 'The brave knight rode a white horse.', '勇敢的骑士骑着一匹白马。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2616, 2610, 24, '★', 'longevity', '长寿', NULL, '生命阶段与生老病死', NULL, 0, 0, 52.19, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2616, 2610, 24, '★', 'longevity', '长寿', NULL, '生命阶段与生老病死', NULL, 0, 0, 52.19, 'Good habits contribute to longevity and health.', '良好的习惯有助于长寿和健康。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2617, 2611, 24, NULL, 'opt', '选择', NULL, '目的、计划与方法', NULL, 0, 0, 52.19, 'opt for a candidate', '选择候选人', '真题 2022英二·T2');
 
@@ -5400,7 +5400,7 @@ INSERT INTO `cet_reranked` VALUES (2685, 2146, 38, NULL, 'outstanding', '杰出�
 
 INSERT INTO `cet_reranked` VALUES (2686, 2151, 38, NULL, 'somehow', '以某种方式', NULL, '副词(方式/时间/程度)', 'B1', 0, 0, 51.64, 'make up for the lost time somehow', '以某种方式弥补失去的时间', '真题 2006·T1');
 
-INSERT INTO `cet_reranked` VALUES (2687, 2155, 38, NULL, 'wildlife', '野生动植物', NULL, '生物、动物与植物', 'B1', 0, 0, 51.64, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2687, 2155, 38, NULL, 'wildlife', '野生动植物', NULL, '生物、动物与植物', 'B1', 0, 0, 51.64, 'The wildlife in this forest is well protected.', '这片森林里的野生动植物得到了很好的保护。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2688, 1177, 105, NULL, 'secretary', '秘书', NULL, '职业与职位', 'A2', 0, 0, 51.63, 'Secretary of the Treasury', '财政部长', '真题 2020英一·T1');
 
@@ -5458,7 +5458,7 @@ INSERT INTO `cet_reranked` VALUES (2714, 3286, 13, NULL, 'spokesman', '发言人
 
 INSERT INTO `cet_reranked` VALUES (2715, 3291, 13, NULL, 'swing', '摇摆、秋千', NULL, '移动、运输与位置变化(通用动词)', 'B2', 0, 0, 51.39, 'Public opinion can swing sharply during an economic crisis.', '在经济危机期间，公众舆论可能会急剧摇摆。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2716, 3300, 13, NULL, 'wilderness', '荒野', NULL, '土地、地形与自然资源', 'B2', 0, 0, 51.39, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2716, 3300, 13, NULL, 'wilderness', '荒野', NULL, '土地、地形与自然资源', 'B2', 0, 0, 51.39, 'They got lost in the vast wilderness.', '他们在广阔的荒野中迷路了。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2717, 3302, 13, NULL, 'worship', '崇拜', NULL, '宗教、信仰与仪式', 'B2', 0, 0, 51.39, 'worship God', '崇拜上帝', '真题 2017英一·T2');
 
@@ -5470,9 +5470,9 @@ INSERT INTO `cet_reranked` VALUES (2720, 2162, 37, NULL, 'copyright', '版权', 
 
 INSERT INTO `cet_reranked` VALUES (2721, 2166, 37, NULL, 'fancy', '幻想、想象', NULL, '想象、创意与梦想', 'B1', 0, 0, 51.38, 'a fancy private school', '一所昂贵的私立学校', '真题 2014英二·T1');
 
-INSERT INTO `cet_reranked` VALUES (2722, 2167, 37, NULL, 'freshman', '新生、新手', NULL, '教育机构与设施', 'B1', 0, 0, 51.38, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2722, 2167, 37, NULL, 'freshman', '新生、新手', NULL, '教育机构与设施', 'B1', 0, 0, 51.38, 'The freshman feels nervous on his first day.', '这个新生在第一天感到很紧张。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2723, 2168, 37, NULL, 'furthermore', '而且', NULL, '副词(方式/时间/程度)', 'B1', 0, 0, 51.38, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2723, 2168, 37, NULL, 'furthermore', '而且', NULL, '副词(方式/时间/程度)', 'B1', 0, 0, 51.38, 'The library is quiet; furthermore, it has free Wi-Fi.', '图书馆很安静，而且还有免费无线网络。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2724, 2174, 37, NULL, 'rough', '粗糙的', NULL, '品质、性质与抽象状态', 'B1', 0, 0, 51.38, 'a rough estimate of the cost', '对成本的粗略的估计', '真题 2011英一·T3');
 
@@ -5482,7 +5482,7 @@ INSERT INTO `cet_reranked` VALUES (2726, 2181, 37, NULL, 'worthy', '有价值的
 
 INSERT INTO `cet_reranked` VALUES (2727, 2676, 22, NULL, 'cart', '手推车', NULL, '交通、运输与车辆', NULL, 0, 0, 51.35, 'The worker pushed a heavy cart across the factory floor.', '工人推着一辆沉重的手推车穿过工厂车间。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2728, 2677, 22, '★', 'casino', '赌场', NULL, '娱乐、游戏与休闲', NULL, 0, 0, 51.35, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2728, 2677, 22, '★', 'casino', '赌场', NULL, '娱乐、游戏与休闲', NULL, 0, 0, 51.35, 'They visited a casino during their trip to Las Vegas.', '他们在拉斯维加斯旅行时参观了一家赌场。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2729, 2688, 22, '★', 'hurricane', '飓风', NULL, '天气、气候与自然现象', NULL, 0, 0, 51.35, 'The hurricane destroyed many coastal towns last year.', '去年这场飓风摧毁了许多沿海城镇。', 'DeepSeek');
 
@@ -5508,13 +5508,13 @@ INSERT INTO `cet_reranked` VALUES (2739, 2203, 36, NULL, 'nap', '小睡', NULL, 
 
 INSERT INTO `cet_reranked` VALUES (2740, 2206, 36, NULL, 'precious', '宝贵的', NULL, '价格、价值与财富', 'B1', 0, 0, 51.11, 'Time is precious for every graduate student.', '时间对每位研究生来说都很宝贵。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2741, 2207, 36, '★', 'referee', '裁判', NULL, '体育、运动与竞赛', 'B1', 0, 0, 51.11, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2741, 2207, 36, '★', 'referee', '裁判', NULL, '体育、运动与竞赛', 'B1', 0, 0, 51.11, 'The referee blew his whistle to stop the game.', '裁判吹哨停止了比赛。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2742, 2213, 36, NULL, 'virus', '病毒', NULL, '健康、疾病与医疗', 'B1', 0, 0, 51.11, 'The virus spreads rapidly among unvaccinated populations.', '该病毒在未接种疫苗的人群中迅速传播。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2743, 4348, 4, NULL, 'frost', '霜', NULL, '天气、气候与自然现象', 'B1', 0, 1, 51.09, 'The early frost damaged the young crops.', '早霜冻坏了幼苗。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2744, 4372, 4, NULL, 'liter', '公升', NULL, '形状、尺寸与度量', 'A2', 1, 0, 51.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2744, 4372, 4, NULL, 'liter', '公升', NULL, '形状、尺寸与度量', 'A2', 1, 0, 51.09, 'She drinks two liters of water every day.', '她每天喝两公升水。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2745, 4394, 4, NULL, 'plural', '复数', NULL, '语言、文字与符号', 'A2', 1, 0, 51.09, 'The word data is often treated as a plural noun.', 'data一词常被当作复数名词。', 'DeepSeek');
 
@@ -5534,7 +5534,7 @@ INSERT INTO `cet_reranked` VALUES (2752, 4684, 2, '★', 'debut', '初次登场'
 
 INSERT INTO `cet_reranked` VALUES (2753, 4685, 2, '★', 'denounce', '谴责', NULL, '评价、判断与是非标准', NULL, 0, 1, 50.99, 'Critics denounced the policy as harmful to the economy.', '批评者谴责该政策对经济有害。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2754, 4689, 2, '★', 'dispense', '发放', NULL, '给予、获得与占有', NULL, 0, 1, 50.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2754, 4689, 2, '★', 'dispense', '发放', NULL, '给予、获得与占有', NULL, 0, 1, 50.99, 'The nurse will dispense free masks to students.', '护士会向学生免费发放口罩。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2755, 4699, 2, NULL, 'exterior', '外部', NULL, '空间、位置与距离', NULL, 0, 1, 50.99, 'The exterior of the building needs repair.', '这座建筑的外部需要修缮。', 'DeepSeek');
 
@@ -5542,9 +5542,9 @@ INSERT INTO `cet_reranked` VALUES (2756, 4700, 2, '★', 'fabricate', '制造', 
 
 INSERT INTO `cet_reranked` VALUES (2757, 4705, 2, NULL, 'goose', '鹅', NULL, '生物、动物与植物', NULL, 0, 1, 50.99, 'The goose swam across the quiet lake.', '那只鹅游过了平静的湖面。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2758, 4707, 2, '★', 'harass', '骚扰', NULL, '冲突、竞争与斗争', NULL, 0, 1, 50.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2758, 4707, 2, '★', 'harass', '骚扰', NULL, '冲突、竞争与斗争', NULL, 0, 1, 50.99, 'The bullies often harass younger students after school.', '那些恶霸放学后经常骚扰低年级学生。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2759, 4708, 2, '★', 'hibernate', '冬眠', NULL, '生物、动物与植物', NULL, 0, 1, 50.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2759, 4708, 2, '★', 'hibernate', '冬眠', NULL, '生物、动物与植物', NULL, 0, 1, 50.99, 'Bears hibernate in caves during the cold winter.', '熊在寒冷的冬天于洞穴中冬眠。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2760, 4711, 2, '★', 'hypocrisy', '伪善', NULL, '真伪、虚实与确定性', NULL, 0, 1, 50.99, 'Critics accused the company of hypocrisy in its green claims.', '批评者指责该公司在环保声明上伪善。', 'DeepSeek');
 
@@ -5568,11 +5568,11 @@ INSERT INTO `cet_reranked` VALUES (2769, 2713, 21, '★', 'dwell', '居住', NUL
 
 INSERT INTO `cet_reranked` VALUES (2770, 2725, 21, NULL, 'lord', '主', NULL, '人物身份与社会角色', NULL, 0, 0, 50.91, 'The lord ruled the land with absolute power.', '这位领主以绝对权力统治着这片土地。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2771, 2730, 21, NULL, 'ongoing', '进行中的', NULL, '开始、结束与持续', NULL, 0, 0, 50.91, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2771, 2730, 21, NULL, 'ongoing', '进行中的', NULL, '开始、结束与持续', NULL, 0, 0, 50.91, 'The ongoing project needs more student volunteers.', '这个进行中的项目需要更多学生志愿者。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2772, 2731, 21, NULL, 'pledge', '保证、誓言', NULL, '声称、承认、否认与承诺', NULL, 0, 0, 50.91, 'pledge to help the poor', '承诺帮助穷人', '真题 2012英一·T2');
 
-INSERT INTO `cet_reranked` VALUES (2773, 2749, 21, '★', 'wholesale', '批发', NULL, '贸易、市场与买卖', NULL, 0, 0, 50.91, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2773, 2749, 21, '★', 'wholesale', '批发', NULL, '贸易、市场与买卖', NULL, 0, 0, 50.91, 'The store buys fruit at wholesale prices.', '这家店以批发价购买水果。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2774, 867, 161, NULL, 'bird', '鸟', NULL, '生物、动物与植物', 'A1', 0, 0, 50.88, 'The bird builds a nest in the tall tree.', '这只鸟在高大的树上筑巢。', 'DeepSeek');
 
@@ -5594,7 +5594,7 @@ INSERT INTO `cet_reranked` VALUES (2782, 2239, 35, NULL, 'sequence', '顺序', N
 
 INSERT INTO `cet_reranked` VALUES (2783, 2244, 35, NULL, 'trigger', '触发', NULL, '原因、理由与根据', 'B1', 0, 0, 50.84, 'the clear trigger', '明确的诱因', '真题 2008·T1');
 
-INSERT INTO `cet_reranked` VALUES (2784, 2245, 35, NULL, 'yoga', '瑜伽', NULL, '体育、运动与竞赛', 'B1', 0, 0, 50.84, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2784, 2245, 35, NULL, 'yoga', '瑜伽', NULL, '体育、运动与竞赛', 'B1', 0, 0, 50.84, 'She practices yoga every morning before class.', '她每天早上上课前练瑜伽。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2785, 873, 160, NULL, 'magazine', '杂志', NULL, '新闻媒体与出版', 'A1', 0, 0, 50.81, 'She reads a science magazine every week.', '她每周读一本科学杂志。', 'DeepSeek');
 
@@ -5612,7 +5612,7 @@ INSERT INTO `cet_reranked` VALUES (2791, 1273, 96, NULL, 'steal', '偷', NULL, '
 
 INSERT INTO `cet_reranked` VALUES (2792, 1274, 96, NULL, 'thought', '思想、想法', NULL, '思考、推理与分析', 'A2', 0, 0, 50.75, 'contemplate the thought of war', '考虑接受战争的想法', '真题 2021英一·T3');
 
-INSERT INTO `cet_reranked` VALUES (2793, 3310, 12, NULL, 'backyard', '后院', NULL, '建筑、房屋与住所', 'B2', 0, 0, 50.65, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2793, 3310, 12, NULL, 'backyard', '后院', NULL, '建筑、房屋与住所', 'B2', 0, 0, 50.65, 'The children are playing football in the backyard.', '孩子们正在后院里踢足球。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2794, 3314, 12, NULL, 'bloom', '花', NULL, '生物、动物与植物', 'A2', 0, 1, 50.65, 'The garden blooms with colorful flowers in spring.', '春天花园里开满了五颜六色的花。', 'DeepSeek');
 
@@ -5632,7 +5632,7 @@ INSERT INTO `cet_reranked` VALUES (2801, 3333, 12, '★', 'erupt', '爆发', NUL
 
 INSERT INTO `cet_reranked` VALUES (2802, 3340, 12, NULL, 'glow', '光辉', NULL, '火、光与热', 'B2', 0, 0, 50.65, 'The glow of the sunset lit up the entire valley.', '落日的光辉照亮了整个山谷。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2803, 3350, 12, '★', 'jeopardize', '危及', NULL, '安全、危险与风险', 'B2', 0, 0, 50.65, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2803, 3350, 12, '★', 'jeopardize', '危及', NULL, '安全、危险与风险', 'B2', 0, 0, 50.65, 'Smoking can jeopardize your health.', '吸烟会危及你的健康。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2804, 3355, 12, '★', 'medieval', '中世纪的', 'mediaeval', '历史、传统与文化', 'B2', 0, 0, 50.65, 'Medieval universities laid the foundation for modern education.', '中世纪大学为现代教育奠定了基础。', 'DeepSeek');
 
@@ -5686,11 +5686,11 @@ INSERT INTO `cet_reranked` VALUES (2828, 897, 155, NULL, 'tree', '树、爬上�
 
 INSERT INTO `cet_reranked` VALUES (2829, 2756, 20, NULL, 'bachelor', '学士、单身汉', NULL, '人物身份与社会角色', NULL, 0, 0, 50.45, 'a Bachelor of Engineering', '工程学学士', '真题 2014英一·T2');
 
-INSERT INTO `cet_reranked` VALUES (2830, 2764, 20, NULL, 'chore', '家务', NULL, '房间、家具与家居用品', NULL, 0, 0, 50.45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2830, 2764, 20, NULL, 'chore', '家务', NULL, '房间、家具与家居用品', NULL, 0, 0, 50.45, 'I finish my chores before dinner every day.', '我每天晚饭前做完家务。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2831, 2765, 20, NULL, 'cling', '紧贴、坚持', NULL, '手部动作', NULL, 0, 0, 50.45, 'Many coastal communities still cling to traditional fishing methods.', '许多沿海社区仍然坚持传统的捕鱼方式。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2832, 2769, 20, NULL, 'cowboy', '牛仔', NULL, '职业与职位', NULL, 0, 0, 50.45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2832, 2769, 20, NULL, 'cowboy', '牛仔', NULL, '职业与职位', NULL, 0, 0, 50.45, 'The cowboy rides a horse across the field.', '牛仔骑着马穿过田野。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2833, 2771, 20, NULL, 'dairy', '乳制品', NULL, '农业、种植与畜牧', NULL, 0, 0, 50.45, 'a dairy farm', '一个生产乳品的农场( 乳牛场)', '真题 2019英二·T3');
 
@@ -5722,7 +5722,7 @@ INSERT INTO `cet_reranked` VALUES (2846, 1308, 92, NULL, 'partly', '部分地', 
 
 INSERT INTO `cet_reranked` VALUES (2847, 2281, 33, NULL, 'courage', '勇气', 'corage', '性格与品性', 'B1', 0, 0, 50.26, 'She showed great courage in facing the crisis.', '她在面对危机时表现出极大的勇气。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2848, 2283, 33, NULL, 'dolphin', '海豚', NULL, '生物、动物与植物', 'B1', 0, 0, 50.26, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2848, 2283, 33, NULL, 'dolphin', '海豚', NULL, '生物、动物与植物', 'B1', 0, 0, 50.26, 'The dolphin jumped high out of the water.', '海豚高高地跃出水面。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2849, 2284, 33, NULL, 'enrich', '丰富', NULL, '价格、价值与财富', 'B1', 0, 0, 50.26, 'enrich all our lives', '充实我们的生活', '真题 2011英一·T4');
 
@@ -5736,15 +5736,15 @@ INSERT INTO `cet_reranked` VALUES (2853, 1321, 90, NULL, 'favor', '喜欢、赞�
 
 INSERT INTO `cet_reranked` VALUES (2854, 1326, 90, NULL, 'throw', '扔', NULL, '手部动作', 'A2', 0, 0, 50.11, 'He threw the ball across the field.', '他把球扔过了场地。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2855, 5001, 0, '★', 'barometer', '晴雨表', NULL, '天气、气候与自然现象', 'B2', 0, 1, 50, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2855, 5001, 0, '★', 'barometer', '晴雨表', NULL, '天气、气候与自然现象', 'B2', 0, 1, 50, 'Grades are often a barometer of student effort.', '成绩往往是学生努力程度的晴雨表。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2856, 5047, 0, NULL, 'comma', '逗号', NULL, '语言、文字与符号', 'B1', 1, 0, 50, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2856, 5047, 0, NULL, 'comma', '逗号', NULL, '语言、文字与符号', 'B1', 1, 0, 50, 'Put a comma before the conjunction.', '在连词前加一个逗号。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2857, 5103, 0, NULL, 'goods', '货物', NULL, '贸易、市场与买卖', 'B1', 1, 0, 50, 'durable goods', '耐用的商品', '真题 2005·T1');
 
 INSERT INTO `cet_reranked` VALUES (2858, 5192, 0, NULL, 'physics', '物理学', NULL, '物理、化学与实验', 'B1', 1, 0, 50, 'Modern physics explains many natural phenomena.', '现代物理学解释了许多自然现象。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2859, 5235, 0, '★', 'strait', '海峡', NULL, '水、海洋与河流', 'B2', 0, 1, 50, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2859, 5235, 0, '★', 'strait', '海峡', NULL, '水、海洋与河流', 'B2', 0, 1, 50, 'The ship sailed through the narrow strait.', '船穿过了狭窄的海峡。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2860, 5257, 0, '★', 'vein', '静脉', NULL, '人体部位与生理机能', 'B1', 1, 0, 50, 'The surgeon carefully avoided the major vein during the operation.', '外科医生在手术中小心地避开了主静脉。', 'DeepSeek');
 
@@ -5762,7 +5762,7 @@ INSERT INTO `cet_reranked` VALUES (2866, 925, 147, NULL, 'movie', '电影', NULL
 
 INSERT INTO `cet_reranked` VALUES (2867, 2299, 32, NULL, 'behalf', '代表', NULL, '抽象概念与泛指名词(其他)', 'B1', 0, 0, 49.97, 'She accepted the award on behalf of the team.', '她代表团队接受了该奖项。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2868, 2300, 32, NULL, 'breakthrough', '突破', NULL, '变化、发展与趋势', 'B1', 0, 0, 49.97, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2868, 2300, 32, NULL, 'breakthrough', '突破', NULL, '变化、发展与趋势', 'B1', 0, 0, 49.97, 'Scientists made a major breakthrough in cancer research.', '科学家在癌症研究上取得了重大突破。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2869, 2302, 32, NULL, 'chat', '聊天', NULL, '交流、讨论与协商', 'B1', 0, 0, 49.97, 'Students often chat online about their research projects.', '学生们经常在网上聊他们的研究项目。', 'DeepSeek');
 
@@ -5894,7 +5894,7 @@ INSERT INTO `cet_reranked` VALUES (2932, 2925, 18, NULL, 'sociology', '社会学
 
 INSERT INTO `cet_reranked` VALUES (2933, 2927, 18, '★', 'surpass', '超越', NULL, '冲突、竞争与斗争', NULL, 0, 0, 49.44, 'surpass my expectations', '超过我的预料', '真题 2010英二·T1');
 
-INSERT INTO `cet_reranked` VALUES (2934, 2930, 18, '★', 'unprecedented', '前所未有的', NULL, '异同、相似与对比', NULL, 0, 0, 49.44, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2934, 2930, 18, '★', 'unprecedented', '前所未有的', NULL, '异同、相似与对比', NULL, 0, 0, 49.44, 'The campus festival drew unprecedented crowds this year.', '今年的校园节吸引了前所未有的人群。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2935, 2933, 18, '★', 'vocal', '声音的、声乐作品', NULL, '声音、喊叫与嗓音', NULL, 0, 0, 49.44, 'a vocal critic', '一位直言不讳的批评者', '真题 2017英一·T2');
 
@@ -5932,7 +5932,7 @@ INSERT INTO `cet_reranked` VALUES (2951, 997, 134, NULL, 'collect', '收集', NU
 
 INSERT INTO `cet_reranked` VALUES (2952, 2407, 29, NULL, 'click', '点击', NULL, '声音、喊叫与嗓音', 'B1', 0, 0, 49.01, 'click on the link', '点击链接', '真题 2013英一·T2');
 
-INSERT INTO `cet_reranked` VALUES (2953, 2410, 29, '★', 'debris', '碎片', NULL, '通用名词(具体物件杂项)', 'B1', 0, 0, 49.01, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2953, 2410, 29, '★', 'debris', '碎片', NULL, '通用名词(具体物件杂项)', 'B1', 0, 0, 49.01, 'The workers cleared the debris after the storm.', '暴风雨过后，工人们清理了碎片。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2954, 2411, 29, NULL, 'deed', '行为、事迹', NULL, '事件、事情与经历', 'B1', 0, 0, 49.01, 'fit the deeds with the words', '行为和语言一致( 言行一致)', '真题 2016英一·T3');
 
@@ -5962,7 +5962,7 @@ INSERT INTO `cet_reranked` VALUES (2966, 3511, 10, NULL, 'compatible', '兼容',
 
 INSERT INTO `cet_reranked` VALUES (2967, 3515, 10, NULL, 'costume', '服装', NULL, '外貌、服饰与打扮', 'B2', 0, 0, 48.98, 'Actors wore traditional costumes in the historical drama.', '演员们在这部历史剧中穿着传统服装。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2968, 3525, 10, '★', 'disregard', '不顾、忽视', NULL, '记忆、注意与心智感知', 'B2', 0, 0, 48.98, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2968, 3525, 10, '★', 'disregard', '不顾、忽视', NULL, '记忆、注意与心智感知', 'B2', 0, 0, 48.98, 'He disregarded the warning and went swimming alone.', '他不顾警告，独自去游泳了。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2969, 3533, 10, NULL, 'excursion', '远足', NULL, '旅行、旅游与行程', 'B2', 0, 0, 48.98, 'The students made an excursion to the nearby mountains.', '学生们到附近的山里远足。', 'DeepSeek');
 
@@ -5972,19 +5972,19 @@ INSERT INTO `cet_reranked` VALUES (2971, 3537, 10, NULL, 'eyebrow', '眉毛', NU
 
 INSERT INTO `cet_reranked` VALUES (2972, 3540, 10, NULL, 'fleet', '舰队', NULL, '军事、战争与武器', 'B2', 0, 0, 48.98, 'The fleet sailed across the Pacific Ocean last month.', '舰队上个月横渡了太平洋。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2973, 3546, 10, NULL, 'haunt', '不断困扰', NULL, '帮助、阻碍与影响', 'B2', 0, 0, 48.98, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2973, 3546, 10, NULL, 'haunt', '不断困扰', NULL, '帮助、阻碍与影响', 'B2', 0, 0, 48.98, 'Memories of the failure still haunt him.', '失败的记忆仍然不断困扰着他。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2974, 3547, 10, NULL, 'hell', '地狱', NULL, '宗教、信仰与仪式', 'B2', 0, 0, 48.98, 'The preacher warned that sinners would end up in hell.', '传教士警告说罪人最终会下地狱。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2975, 3549, 10, '★', 'incur', '招致', NULL, '通用动词(难以归类的行为)', 'B2', 0, 0, 48.98, 'incur the blame', '招来责备', '真题 2011英一·T1');
 
-INSERT INTO `cet_reranked` VALUES (2976, 3550, 10, NULL, 'inflate', '膨胀', NULL, '制造、破坏与物理改变', 'B2', 0, 0, 48.98, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2976, 3550, 10, NULL, 'inflate', '膨胀', NULL, '制造、破坏与物理改变', 'B2', 0, 0, 48.98, 'The balloon will inflate quickly in the sun.', '气球在阳光下会很快膨胀。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2977, 3559, 10, '★', 'merchandise', '商品', 'merchandize', '贸易、市场与买卖', 'B2', 0, 0, 48.98, 'The store sells a wide range of merchandise.', '这家商店出售各种各样的商品。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2978, 3560, 10, '★', 'mock', '嘲笑、模仿', NULL, '说、讲与口头表达', 'B2', 0, 0, 48.98, 'mock my accent', '嘲笑我的口音', '真题 2009·T4');
 
-INSERT INTO `cet_reranked` VALUES (2979, 3564, 10, '★', 'obsess', '着迷、困扰', NULL, '心理态度与欲望', 'B2', 0, 0, 48.98, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2979, 3564, 10, '★', 'obsess', '着迷、困扰', NULL, '心理态度与欲望', 'B2', 0, 0, 48.98, 'She obsesses over every detail of her project.', '她对自己项目的每个细节都很着迷。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2980, 3569, 10, NULL, 'outbreak', '爆发', NULL, '事件、事情与经历', 'B2', 0, 0, 48.98, 'The sudden outbreak of the disease alarmed the whole city.', '疾病的突然爆发使整个城市陷入恐慌。', 'DeepSeek');
 
@@ -6018,7 +6018,7 @@ INSERT INTO `cet_reranked` VALUES (2994, 2957, 17, NULL, 'frustrate', '挫败、
 
 INSERT INTO `cet_reranked` VALUES (2995, 2976, 17, NULL, 'ratio', '比率', NULL, '数学、数量与计算', NULL, 0, 0, 48.9, 'The ratio of students to teachers has increased.', '师生比率已经上升。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (2996, 2978, 17, '★', 'sanctuary', '保护区、避难所', NULL, '建筑、房屋与住所', NULL, 0, 0, 48.9, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (2996, 2978, 17, '★', 'sanctuary', '保护区、避难所', NULL, '建筑、房屋与住所', NULL, 0, 0, 48.9, 'The wildlife sanctuary protects many endangered birds.', '这个野生动物保护区保护着许多濒危鸟类。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (2997, 2980, 17, NULL, 'shortcoming', '缺点', NULL, '缺点、问题与负面评价', NULL, 0, 0, 48.9, 'Every method has its own shortcomings in practice.', '每种方法在实践中都有其自身的缺点。', 'DeepSeek');
 
@@ -6044,7 +6044,7 @@ INSERT INTO `cet_reranked` VALUES (3007, 1027, 130, NULL, 'noise', '噪音', 'no
 
 INSERT INTO `cet_reranked` VALUES (3008, 1427, 78, NULL, 'chapter', '章节', NULL, '书籍、文献与图书馆', 'A2', 0, 0, 48.69, 'The first chapter introduces the main research question.', '第一章介绍了主要的研究问题。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3009, 1436, 78, NULL, 'website', '网站', NULL, '计算机、软件与互联网', 'A2', 0, 0, 48.69, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3009, 1436, 78, NULL, 'website', '网站', NULL, '计算机、软件与互联网', 'A2', 0, 0, 48.69, 'The school website posts exam schedules every term.', '学校网站每学期发布考试安排。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3010, 1031, 129, NULL, 'gift', '礼物', NULL, '给予、获得与占有', 'A1', 0, 0, 48.68, 'a great gift for music', '音乐天赋', '真题 2005·T4');
 
@@ -6084,7 +6084,7 @@ INSERT INTO `cet_reranked` VALUES (3027, 1459, 76, NULL, 'usual', '通常的', N
 
 INSERT INTO `cet_reranked` VALUES (3028, 1061, 125, NULL, 'ticket', '票', NULL, '通用名词(具体物件杂项)', 'A1', 0, 0, 48.36, 'She bought a train ticket to Beijing yesterday.', '她昨天买了一张去北京的火车票。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3029, 3018, 16, '★', 'iceberg', '冰山', NULL, '水、海洋与河流', NULL, 0, 0, 48.33, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3029, 3018, 16, '★', 'iceberg', '冰山', NULL, '水、海洋与河流', NULL, 0, 0, 48.33, 'The ship struck a huge iceberg in the dark.', '那艘船在黑暗撞上了一座巨大的冰山。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3030, 3021, 16, '★', 'inertia', '惯性', NULL, '物理、化学与实验', NULL, 0, 0, 48.33, 'The inertia of the system slows its response to change.', '该系统的惯性减慢了它对变化的反应。', 'DeepSeek');
 
@@ -6092,7 +6092,7 @@ INSERT INTO `cet_reranked` VALUES (3031, 3026, 16, NULL, 'lens', '镜头', NULL,
 
 INSERT INTO `cet_reranked` VALUES (3032, 3030, 16, '★', 'metropolitan', '大都市的', NULL, '城市、乡村与社区', NULL, 0, 0, 48.33, 'Metropolitan areas often face severe housing shortages.', '大都市地区常常面临严重的住房短缺。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3033, 3031, 16, '★', 'mindset', '心态', NULL, '心理态度与欲望', NULL, 0, 0, 48.33, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3033, 3031, 16, '★', 'mindset', '心态', NULL, '心理态度与欲望', NULL, 0, 0, 48.33, 'A positive mindset helps students overcome daily challenges.', '积极的心态帮助学生克服日常挑战。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3034, 3043, 16, NULL, 'senate', '参议院', NULL, '政治、政府与制度', NULL, 0, 0, 48.33, 'a member of the Senate', '参议院的成员( 参议员)', '真题 2012英一·T2');
 
@@ -6124,7 +6124,7 @@ INSERT INTO `cet_reranked` VALUES (3047, 2505, 27, NULL, 'worthwhile', '值得�
 
 INSERT INTO `cet_reranked` VALUES (3048, 1462, 75, NULL, 'beauty', '美丽、美人', NULL, '颜色、外观与视觉特征', 'A2', 0, 0, 48.31, 'the beauty of the sunset', '日落之美', '真题 2010英二·T3');
 
-INSERT INTO `cet_reranked` VALUES (3049, 1466, 75, NULL, 'criticize', '批评', NULL, '评价、判断与是非标准', 'A2', 0, 0, 48.31, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3049, 1466, 75, NULL, 'criticize', '批评', NULL, '评价、判断与是非标准', 'A2', 0, 0, 48.31, 'The teacher criticized his careless mistakes in class.', '老师在课堂上批评了他粗心的错误。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3050, 1070, 123, NULL, 'dog', '狗', NULL, '生物、动物与植物', 'A1', 0, 0, 48.2, 'The dog barked loudly at the stranger.', '狗对着陌生人大声吠叫。', 'DeepSeek');
 
@@ -6150,7 +6150,7 @@ INSERT INTO `cet_reranked` VALUES (3060, 1083, 121, NULL, 'fly', '飞', NULL, '�
 
 INSERT INTO `cet_reranked` VALUES (3061, 3616, 9, NULL, 'ample', '充足的', NULL, '数量、程度与范围', 'B2', 0, 0, 48.03, 'The data provide ample evidence for the new theory.', '这些数据为新理论提供了充足的证据。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3062, 3621, 9, NULL, 'axe', '斧子、削减', NULL, '工具、器械与设备', 'B2', 0, 0, 48.03, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3062, 3621, 9, NULL, 'axe', '斧子、削减', NULL, '工具、器械与设备', 'B2', 0, 0, 48.03, 'The school decided to axe the music program.', '学校决定削减音乐课程。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3063, 3622, 9, NULL, 'badge', '徽章、象征', NULL, '通用名词(具体物件杂项)', 'B2', 0, 0, 48.03, 'A degree is often a badge of professional competence.', '学位往往是专业能力的象征。', 'DeepSeek');
 
@@ -6172,7 +6172,7 @@ INSERT INTO `cet_reranked` VALUES (3071, 3668, 9, '★', 'gasp', '喘气、喘�
 
 INSERT INTO `cet_reranked` VALUES (3072, 3672, 9, '★', 'hygiene', '卫生', NULL, '健康、疾病与医疗', 'B2', 0, 0, 48.03, 'personal hygiene', '个人卫生', '真题 2010英二·T3');
 
-INSERT INTO `cet_reranked` VALUES (3073, 3674, 9, '★', 'inborn', '天生的', NULL, '性格与品性', 'B2', 0, 0, 48.03, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3073, 3674, 9, '★', 'inborn', '天生的', NULL, '性格与品性', 'B2', 0, 0, 48.03, 'She has an inborn talent for music.', '她天生就有音乐天赋。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3074, 3676, 9, NULL, 'knot', '结', NULL, '制造、破坏与物理改变', 'B2', 0, 0, 48.03, 'He tied the rope in a tight knot.', '他把绳子打了一个紧紧的结。', 'DeepSeek');
 
@@ -6228,7 +6228,7 @@ INSERT INTO `cet_reranked` VALUES (3099, 3075, 15, '★', 'chamber', '室', NULL
 
 INSERT INTO `cet_reranked` VALUES (3100, 3077, 15, NULL, 'clarity', '清楚', NULL, '品质、性质与抽象状态', NULL, 0, 0, 47.73, 'The clarity of thought is important.', '思路清晰非常重要。', '真题 2015英二·T1');
 
-INSERT INTO `cet_reranked` VALUES (3101, 3079, 15, '★', 'conducive', '有益的', NULL, '优点、美德与正面评价', NULL, 0, 0, 47.73, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3101, 3079, 15, '★', 'conducive', '有益的', NULL, '优点、美德与正面评价', NULL, 0, 0, 47.73, 'Regular exercise is conducive to good health.', '经常锻炼有益于身体健康。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3102, 3080, 15, '★', 'confer', '商讨', NULL, '交流、讨论与协商', NULL, 0, 0, 47.73, 'confer a certificate', '授予证书', '真题 2007·T1');
 
@@ -6252,7 +6252,7 @@ INSERT INTO `cet_reranked` VALUES (3111, 3126, 15, NULL, 'sow', '播种、母猪
 
 INSERT INTO `cet_reranked` VALUES (3112, 3131, 15, '★', 'texture', '纹理', NULL, '整体、部分与组成', NULL, 0, 0, 47.73, 'The rough texture of the rock indicates its volcanic origin.', '岩石粗糙的纹理表明它源于火山。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3113, 3134, 15, '★', 'trillion', '万亿、兆', NULL, '数词、代词与限定词', NULL, 0, 0, 47.73, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3113, 3134, 15, '★', 'trillion', '万亿、兆', NULL, '数词、代词与限定词', NULL, 0, 0, 47.73, 'The universe is billions of trillions of miles wide.', '宇宙有数十万亿英里宽。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3114, 3135, 15, NULL, 'utmost', '极限、最大限度的', NULL, '数量、程度与范围', NULL, 0, 0, 47.73, 'That was the utmost they could do.', '那是他们能做的极限。', '真题 2019英一·T2');
 
@@ -6388,7 +6388,7 @@ INSERT INTO `cet_reranked` VALUES (3179, 3760, 8, NULL, 'conjunction', '结合',
 
 INSERT INTO `cet_reranked` VALUES (3180, 3763, 8, NULL, 'copper', '铜', NULL, '材料、原料与物质', 'B2', 0, 0, 46.97, 'a copper mine', '铜矿', '真题 2021英一·T3');
 
-INSERT INTO `cet_reranked` VALUES (3181, 3766, 8, '★', 'cozy', '相互勾结的、亲切友好的', NULL, '优点、美德与正面评价', 'B2', 0, 0, 46.97, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3181, 3766, 8, '★', 'cozy', '相互勾结的、亲切友好的', NULL, '优点、美德与正面评价', 'B2', 0, 0, 46.97, 'The two officials had a cozy relationship for years.', '这两名官员多年来关系勾结密切。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3182, 3768, 8, NULL, 'damn', '谴责、该死的', NULL, '评价、判断与是非标准', 'B2', 0, 0, 46.97, 'We had to write that damn paper.', '我们不得不写那篇该死的论文。', '真题 2006·T4');
 
@@ -6400,9 +6400,9 @@ INSERT INTO `cet_reranked` VALUES (3185, 3791, 8, '★', 'genre', '类型', NULL
 
 INSERT INTO `cet_reranked` VALUES (3186, 3805, 8, NULL, 'lease', '租约', NULL, '贸易、市场与买卖', 'B2', 0, 0, 46.97, 'The company signed a five-year lease for the office.', '公司为这间办公室签了一份五年的租约。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3187, 3807, 8, NULL, 'literal', '字面的、逐字的', NULL, '语言、文字与符号', 'B2', 0, 0, 46.97, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3187, 3807, 8, NULL, 'literal', '字面的、逐字的', NULL, '语言、文字与符号', 'B2', 0, 0, 46.97, 'Please give a literal translation of this sentence.', '请给出这句话的字面翻译。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3188, 3808, 8, NULL, 'massage', '按摩', NULL, '健康、疾病与医疗', 'B2', 0, 0, 46.97, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3188, 3808, 8, NULL, 'massage', '按摩', NULL, '健康、疾病与医疗', 'B2', 0, 0, 46.97, 'She gave me a gentle massage after the long run.', '长跑之后她给我做了轻柔的按摩。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3189, 3809, 8, NULL, 'mold', '模子、模型', 'mould', '制造、破坏与物理改变', 'B2', 0, 0, 46.97, 'The factory uses a steel mold to shape the plastic parts.', '工厂用钢制模具来塑造塑料零件。', 'DeepSeek');
 
@@ -6426,35 +6426,35 @@ INSERT INTO `cet_reranked` VALUES (3198, 3849, 8, '★', 'tropic', '热带', NUL
 
 INSERT INTO `cet_reranked` VALUES (3199, 3857, 8, NULL, 'ballot', '投票', NULL, '政治、政府与制度', 'B2', 0, 0, 46.97, 'Voters cast their ballots in the national election.', '选民在全国选举中投票。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3200, 4791, 1, '★', 'allude', '暗指', NULL, '声称、承认、否认与承诺', NULL, 0, 1, 46.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3200, 4791, 1, '★', 'allude', '暗指', NULL, '声称、承认、否认与承诺', NULL, 0, 1, 46.93, 'She alluded to the problem without naming it.', '她暗指了这个问题，但没有点名。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3201, 4795, 1, '★', 'annex', '兼并', NULL, '政治、政府与制度', NULL, 0, 1, 46.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3201, 4795, 1, '★', 'annex', '兼并', NULL, '政治、政府与制度', NULL, 0, 1, 46.93, 'The country tried to annex its neighbor\'s territory.', '该国试图兼并邻国的领土。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3202, 4801, 1, '★', 'astray', '迷路', NULL, '道路、路线与方向', NULL, 0, 1, 46.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3202, 4801, 1, '★', 'astray', '迷路', NULL, '道路、路线与方向', NULL, 0, 1, 46.93, 'The little dog went astray in the park.', '那只小狗在公园里迷路了。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3203, 4813, 1, NULL, 'bribe', '贿赂', NULL, '犯罪、惩罚与监狱', NULL, 0, 1, 46.93, 'bribe a judge', '向法官行贿', '真题 2016英一·T3');
 
-INSERT INTO `cet_reranked` VALUES (3204, 4815, 1, '★', 'brood', '一窝雏鸟、忧思', NULL, '生物、动物与植物', NULL, 0, 1, 46.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3204, 4815, 1, '★', 'brood', '一窝雏鸟、忧思', NULL, '生物、动物与植物', NULL, 0, 1, 46.93, 'The bird fed her brood every morning.', '这只鸟每天早晨喂它的一窝雏鸟。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3205, 4821, 1, '★', 'cavity', '窟、洞、腔', NULL, '形状、尺寸与度量', NULL, 0, 1, 46.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3205, 4821, 1, '★', 'cavity', '窟、洞、腔', NULL, '形状、尺寸与度量', NULL, 0, 1, 46.93, 'The dentist found a small cavity in my tooth.', '牙医在我的牙齿上发现了一个小洞。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3206, 4839, 1, '★', 'congregate', '聚集', NULL, '合作、分享与联合', NULL, 0, 1, 46.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3206, 4839, 1, '★', 'congregate', '聚集', NULL, '合作、分享与联合', NULL, 0, 1, 46.93, 'Students congregate in the library before exams.', '考试前学生们聚集在图书馆。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3207, 4850, 1, '★', 'detriment', '损害', NULL, '缺点、问题与负面评价', NULL, 0, 1, 46.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3207, 4850, 1, '★', 'detriment', '损害', NULL, '缺点、问题与负面评价', NULL, 0, 1, 46.93, 'Too much screen time is a detriment to your health.', '过多的屏幕时间对健康有害。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3208, 4897, 1, '★', 'malice', '恶意', NULL, '缺点、问题与负面评价', NULL, 0, 1, 46.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3208, 4897, 1, '★', 'malice', '恶意', NULL, '缺点、问题与负面评价', NULL, 0, 1, 46.93, 'She bore no malice toward her old rival.', '她对昔日的对手毫无恶意。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3209, 4911, 1, '★', 'negligent', '疏忽的', NULL, '缺点、问题与负面评价', NULL, 0, 1, 46.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3209, 4911, 1, '★', 'negligent', '疏忽的', NULL, '缺点、问题与负面评价', NULL, 0, 1, 46.93, 'The negligent driver ignored the red light.', '那个疏忽的司机闯了红灯。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3210, 4930, 1, '★', 'prop', '支撑、支柱', NULL, '通用名词(具体物件杂项)', NULL, 0, 1, 46.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3210, 4930, 1, '★', 'prop', '支撑、支柱', NULL, '通用名词(具体物件杂项)', NULL, 0, 1, 46.93, 'The farmer used a wooden prop to support the fence.', '农民用一根木支柱撑住了篱笆。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3211, 4934, 1, '★', 'reminiscent', '怀旧的、使人联想起', NULL, '记忆、注意与心智感知', NULL, 0, 1, 46.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3211, 4934, 1, '★', 'reminiscent', '怀旧的、使人联想起', NULL, '记忆、注意与心智感知', NULL, 0, 1, 46.93, 'The old song is reminiscent of my school days.', '这首老歌让我回想起学生时代。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3212, 4936, 1, '★', 'ruthless', '无情的', NULL, '性格与品性', NULL, 0, 1, 46.93, 'a ruthless war', '残酷的战争', '真题 2010英二·T3');
 
-INSERT INTO `cet_reranked` VALUES (3213, 4938, 1, '★', 'sarcasm', '讽刺', NULL, '说、讲与口头表达', NULL, 0, 1, 46.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3213, 4938, 1, '★', 'sarcasm', '讽刺', NULL, '说、讲与口头表达', NULL, 0, 1, 46.93, 'His sarcasm hurt her feelings deeply.', '他的讽刺深深伤害了她的感情。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3214, 4940, 1, '★', 'secular', '世俗的', NULL, '宗教、信仰与仪式', NULL, 0, 1, 46.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3214, 4940, 1, '★', 'secular', '世俗的', NULL, '宗教、信仰与仪式', NULL, 0, 1, 46.93, 'Modern society has become increasingly secular.', '现代社会已变得越来越世俗化。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3215, 4959, 1, NULL, 'trifle', '琐事、浪费', NULL, '数量、程度与范围', NULL, 0, 1, 46.93, 'We should not trifle with such important issues.', '我们不应把如此重要的问题当儿戏。', 'DeepSeek');
 
@@ -6518,13 +6518,13 @@ INSERT INTO `cet_reranked` VALUES (3244, 3234, 13, '★', 'entail', '意味着',
 
 INSERT INTO `cet_reranked` VALUES (3245, 3241, 13, NULL, 'gulf', '海湾', NULL, '水、海洋与河流', NULL, 0, 0, 46.39, 'the Gulf of Mexico', '墨西哥湾', '真题 2015英一·T1');
 
-INSERT INTO `cet_reranked` VALUES (3246, 3244, 13, '★', 'hardy', '坚强的、耐寒的', NULL, '性格与品性', NULL, 0, 0, 46.39, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3246, 3244, 13, '★', 'hardy', '坚强的、耐寒的', NULL, '性格与品性', NULL, 0, 0, 46.39, 'These hardy plants survive cold winters easily.', '这些耐寒的植物能轻松度过寒冬。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3247, 3249, 13, NULL, 'insure', '确保', NULL, '金钱、银行与金融', NULL, 0, 0, 46.39, 'insure peace around the world', '确保世界和平', '真题 2014英一·T1');
 
 INSERT INTO `cet_reranked` VALUES (3248, 3251, 13, '★', 'intricate', '复杂的', NULL, '难易、简繁与可能性', NULL, 0, 0, 46.39, 'intricate patterns', '错综复杂的图案', '真题 2007·T4');
 
-INSERT INTO `cet_reranked` VALUES (3249, 3269, 13, '★', 'premature', '过早的', NULL, '时间、日期与时期', NULL, 0, 0, 46.39, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3249, 3269, 13, '★', 'premature', '过早的', NULL, '时间、日期与时期', NULL, 0, 0, 46.39, 'The premature decision caused many problems.', '这个过早的决定造成了许多问题。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3250, 3275, 13, '★', 'reckless', '鲁莽的', NULL, '性格与品性', NULL, 0, 0, 46.39, 'the reckless driving', '鲁莽的驾驶( 危险驾驶)', '真题 2012英二·T4');
 
@@ -6568,7 +6568,7 @@ INSERT INTO `cet_reranked` VALUES (3269, 1668, 60, NULL, 'uniform', '统一的�
 
 INSERT INTO `cet_reranked` VALUES (3270, 1231, 99, NULL, 'club', '俱乐部', NULL, '娱乐、游戏与休闲', 'A1', 0, 0, 46.05, 'The local sports club offers free training to teenagers.', '当地体育俱乐部为青少年提供免费培训。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3271, 4786, 2, '★', 'wither', '凋谢', NULL, '生物、动物与植物', 'B1', 0, 1, 45.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3271, 4786, 2, '★', 'wither', '凋谢', NULL, '生物、动物与植物', 'B1', 0, 1, 45.99, 'The flowers in the garden wither without water.', '花园里的花没有水就会凋谢。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3272, 1251, 98, NULL, 'yes', '是', NULL, '副词(方式/时间/程度)', 'A1', 0, 0, 45.95, 'Yes, the data support our hypothesis.', '是的，这些数据支持我们的假设。', 'DeepSeek');
 
@@ -6610,7 +6610,7 @@ INSERT INTO `cet_reranked` VALUES (3290, 3880, 7, '★', 'console', '安慰、�
 
 INSERT INTO `cet_reranked` VALUES (3291, 3887, 7, '★', 'despise', '轻视', 'despize', '心理态度与欲望', 'B2', 0, 0, 45.79, 'Many people despise the poor for their poverty.', '许多人因贫穷而轻视穷人。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3292, 3889, 7, NULL, 'dime', '一角硬币', NULL, '金钱、银行与金融', 'B2', 0, 0, 45.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3292, 3889, 7, NULL, 'dime', '一角硬币', NULL, '金钱、银行与金融', 'B2', 0, 0, 45.79, 'She found a dime under the library desk.', '她在图书馆桌子下面发现了一枚一角硬币。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3293, 3895, 7, '★', 'dread', '恐惧', NULL, '情绪与情感', 'B2', 0, 0, 45.79, 'Many students dread the pressure of the entrance exam.', '许多学生害怕入学考试带来的压力。', 'DeepSeek');
 
@@ -6628,7 +6628,7 @@ INSERT INTO `cet_reranked` VALUES (3299, 3911, 7, NULL, 'grin', '咧嘴笑', NUL
 
 INSERT INTO `cet_reranked` VALUES (3300, 3912, 7, NULL, 'hammer', '锤', NULL, '工具、器械与设备', 'B2', 0, 0, 45.79, 'The judge hammered the gavel to restore order.', '法官敲击法槌以恢复秩序。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3301, 3913, 7, '★', 'handicraft', '手工艺品', NULL, '艺术、音乐与美术', 'B2', 0, 0, 45.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3301, 3913, 7, '★', 'handicraft', '手工艺品', NULL, '艺术、音乐与美术', 'B2', 0, 0, 45.79, 'She sells handmade handicrafts at the campus market.', '她在校园集市上卖手工艺品。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3302, 3915, 7, NULL, 'haste', '匆忙', NULL, '抽象概念与泛指名词(其他)', 'B2', 0, 0, 45.79, 'In her haste, she forgot to save the document.', '匆忙之中，她忘了保存文件。', 'DeepSeek');
 
@@ -6654,7 +6654,7 @@ INSERT INTO `cet_reranked` VALUES (3312, 3951, 7, '★', 'radiate', '辐射、�
 
 INSERT INTO `cet_reranked` VALUES (3313, 3952, 7, NULL, 'rag', '破布', NULL, '通用名词(具体物件杂项)', 'B2', 0, 0, 45.79, 'The old rag was used to clean the machine.', '那块旧破布被用来清洁机器。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3314, 3953, 7, '★', 'rattle', '嗒嗒声、使慌张', NULL, '声音、喊叫与嗓音', 'B2', 0, 0, 45.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3314, 3953, 7, '★', 'rattle', '嗒嗒声、使慌张', NULL, '声音、喊叫与嗓音', 'B2', 0, 0, 45.79, 'The strong wind rattled the windows all night.', '大风整夜把窗户吹得嗒嗒作响。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3315, 3957, 7, NULL, 'rip', '撕裂、裂缝', NULL, '制造、破坏与物理改变', 'B2', 0, 0, 45.79, 'The storm ripped a huge hole in the roof.', '暴风雨在屋顶上撕开了一个大洞。', 'DeepSeek');
 
@@ -6668,7 +6668,7 @@ INSERT INTO `cet_reranked` VALUES (3319, 3973, 7, NULL, 'startle', '吃惊', NUL
 
 INSERT INTO `cet_reranked` VALUES (3320, 3975, 7, NULL, 'swift', '迅速的、雨燕', NULL, '通用形容词(性质状态杂项)', 'B2', 0, 0, 45.79, 'The swift spread of the virus alarmed the government.', '病毒的迅速传播使政府感到恐慌。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3321, 3976, 7, '★', 'synonym', '同义词、近义词', NULL, '语言、文字与符号', 'B2', 0, 0, 45.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3321, 3976, 7, '★', 'synonym', '同义词、近义词', NULL, '语言、文字与符号', 'B2', 0, 0, 45.79, 'The teacher asked us to find a synonym for this word.', '老师让我们为这个词找一个同义词。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3322, 1694, 58, NULL, 'injure', '使受伤、损害', NULL, '健康、疾病与医疗', 'A2', 0, 0, 45.78, 'Poor safety measures can injure workers in factories.', '糟糕的安全措施会使工厂工人受伤。', 'DeepSeek');
 
@@ -6676,7 +6676,7 @@ INSERT INTO `cet_reranked` VALUES (3323, 1699, 58, NULL, 'remind', '提醒', NUL
 
 INSERT INTO `cet_reranked` VALUES (3324, 1262, 96, NULL, 'afraid', '害怕的', NULL, '情绪与情感', 'A1', 0, 0, 45.75, 'Many students are afraid of failing the entrance exam.', '许多学生害怕入学考试不及格。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3325, 1269, 96, NULL, 'photo', '照片', NULL, '颜色、外观与视觉特征', 'A1', 0, 0, 45.75, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3325, 1269, 96, NULL, 'photo', '照片', NULL, '颜色、外观与视觉特征', 'A1', 0, 0, 45.75, 'She showed me a photo of her family.', '她给我看了一张她的全家福照片。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3326, 1270, 96, NULL, 'quarter', '四分之一、季度', NULL, '数学、数量与计算', 'A1', 0, 0, 45.75, 'three quarters', '四分之三', '真题 2021英二·T2');
 
@@ -6688,17 +6688,17 @@ INSERT INTO `cet_reranked` VALUES (3329, 3331, 12, NULL, 'elder', '年长的、�
 
 INSERT INTO `cet_reranked` VALUES (3330, 3336, 12, NULL, 'forge', '伪造、建立', NULL, '制造、破坏与物理改变', NULL, 0, 0, 45.65, 'forge a sword', '锻造一把剑', '真题 2016英二·T1');
 
-INSERT INTO `cet_reranked` VALUES (3331, 3353, 12, NULL, 'livelihood', '生计', NULL, '工作、就业与职业生涯', NULL, 0, 0, 45.65, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3331, 3353, 12, NULL, 'livelihood', '生计', NULL, '工作、就业与职业生涯', NULL, 0, 0, 45.65, 'Farming is the main livelihood for many rural families.', '务农是许多农村家庭的主要生计。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3332, 3354, 12, NULL, 'mammal', '哺乳动物', NULL, '生物、动物与植物', NULL, 0, 0, 45.65, 'The whale is the largest mammal on Earth.', '鲸鱼是地球上最大的哺乳动物。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3333, 3357, 12, '★', 'milestone', '里程碑', NULL, '时间、日期与时期', NULL, 0, 0, 45.65, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3333, 3357, 12, '★', 'milestone', '里程碑', NULL, '时间、日期与时期', NULL, 0, 0, 45.65, 'Graduation is an important milestone in every student\'s life.', '毕业是每个学生人生中的重要里程碑。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3334, 3359, 12, '★', 'multitude', '大量、多数', NULL, '数量、程度与范围', NULL, 0, 0, 45.65, 'A multitude of studies confirm the trend.', '大量研究证实了这一趋势。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3335, 3361, 12, '★', 'offset', '抵消', NULL, '稳定、平衡与常态', NULL, 0, 0, 45.65, 'The gains offset the losses.', '得到抵消了失去。', '真题 2018英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (3336, 3362, 12, '★', 'operative', '有效的', NULL, '真伪、虚实与确定性', NULL, 0, 0, 45.65, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3336, 3362, 12, '★', 'operative', '有效的', NULL, '真伪、虚实与确定性', NULL, 0, 0, 45.65, 'The new campus rule is now operative.', '新的校园规定现在已生效。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3337, 3380, 12, '★', 'slump', '暴跌', NULL, '变化、发展与趋势', NULL, 0, 0, 45.65, 'the economic slump', '经济衰退', '真题 2010英二·T1');
 
@@ -6772,7 +6772,7 @@ INSERT INTO `cet_reranked` VALUES (3371, 1314, 91, NULL, 'island', '岛', NULL, 
 
 INSERT INTO `cet_reranked` VALUES (3372, 1327, 90, NULL, 'toy', '玩具', NULL, '娱乐、游戏与休闲', 'A1', 0, 0, 45.11, 'The child played happily with a new toy.', '孩子高兴地玩着一个新玩具。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3373, 1773, 54, NULL, 'businessman', '商人', NULL, '职业与职位', 'A2', 0, 0, 45.07, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3373, 1773, 54, NULL, 'businessman', '商人', NULL, '职业与职位', 'A2', 0, 0, 45.07, 'The businessman donated books to our school library.', '这位商人向我们学校图书馆捐赠了书籍。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3374, 1774, 54, NULL, 'chairman', '主席', NULL, '职业与职位', 'A2', 0, 0, 45.07, 'the chairman of the company', '公司董事长', '真题 2011英一·T2');
 
@@ -6780,49 +6780,49 @@ INSERT INTO `cet_reranked` VALUES (3375, 1783, 54, NULL, 'instant', '时刻、�
 
 INSERT INTO `cet_reranked` VALUES (3376, 1798, 54, NULL, 'trap', '困住', NULL, '安全、危险与风险', 'A2', 0, 0, 45.07, 'trap the killer', '抓捕凶手', '真题 2006·T3');
 
-INSERT INTO `cet_reranked` VALUES (3377, 5006, 0, '★', 'besiege', '围攻', NULL, '军事、战争与武器', NULL, 0, 1, 45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3377, 5006, 0, '★', 'besiege', '围攻', NULL, '军事、战争与武器', NULL, 0, 1, 45, 'The enemy army besieged the ancient city for months.', '敌军围攻这座古城数月之久。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3378, 5012, 0, '★', 'bouquet', '花束', NULL, '通用名词(具体物件杂项)', NULL, 0, 1, 45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3378, 5012, 0, '★', 'bouquet', '花束', NULL, '通用名词(具体物件杂项)', NULL, 0, 1, 45, 'She gave me a beautiful bouquet on my birthday.', '她在我生日时送了我一束美丽的花。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3379, 5013, 0, '★', 'bout', '一场、回合', NULL, '体育、运动与竞赛', NULL, 0, 1, 45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3379, 5013, 0, '★', 'bout', '一场、回合', NULL, '体育、运动与竞赛', NULL, 0, 1, 45, 'He won the boxing bout easily.', '他轻松赢得了那场拳击比赛。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3380, 5024, 0, '★', 'buffer', '缓冲', NULL, '工具、器械与设备', NULL, 0, 1, 45, 'Savings can buffer families against unexpected financial shocks.', '储蓄可以缓冲家庭受到的意外财务冲击。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3381, 5037, 0, '★', 'clench', '握紧', NULL, '手部动作', NULL, 0, 1, 45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3381, 5037, 0, '★', 'clench', '握紧', NULL, '手部动作', NULL, 0, 1, 45, 'She clenched her fists before the speech.', '演讲前她握紧了拳头。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3382, 5051, 0, '★', 'corpse', '尸体', NULL, '生命阶段与生老病死', NULL, 0, 1, 45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3382, 5051, 0, '★', 'corpse', '尸体', NULL, '生命阶段与生老病死', NULL, 0, 1, 45, 'The police found a corpse near the river.', '警方在河边发现了一具尸体。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3383, 5075, 0, '★', 'distill', '蒸馏', NULL, '物理、化学与实验', NULL, 0, 1, 45, 'Scientists distil seawater to obtain pure drinking water.', '科学家蒸馏海水以获得纯净的饮用水。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3384, 5087, 0, '★', 'faction', '内讧、小集团', NULL, '社会、群体与公共事务', NULL, 0, 1, 45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3384, 5087, 0, '★', 'faction', '内讧、小集团', NULL, '社会、群体与公共事务', NULL, 0, 1, 45, 'The party split into two rival factions.', '该党分裂成了两个对立的小集团。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3385, 5092, 0, '★', 'forfeit', '丧失', NULL, '给予、获得与占有', NULL, 0, 1, 45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3385, 5092, 0, '★', 'forfeit', '丧失', NULL, '给予、获得与占有', NULL, 0, 1, 45, 'He had to forfeit his deposit for breaking the rules.', '他因违反规定而不得不丧失押金。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3386, 5118, 0, '★', 'hysterical', '歇斯底里的', NULL, '情绪与情感', NULL, 0, 1, 45, 'The hysterical reaction to the minor error surprised everyone.', '对这个小错误的歇斯底里反应让所有人都感到惊讶。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3387, 5127, 0, '★', 'interrogate', '审问、质问', NULL, '问答、请求、命令与建议', NULL, 0, 1, 45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3387, 5127, 0, '★', 'interrogate', '审问、质问', NULL, '问答、请求、命令与建议', NULL, 0, 1, 45, 'The police will interrogate the suspect tonight.', '警方今晚将审问嫌疑人。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3388, 5145, 0, '★', 'locomotive', '机车', NULL, '交通、运输与车辆', NULL, 0, 1, 45, 'The old locomotive pulled a long train across the plain.', '那台旧机车拉着长长的列车穿过平原。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3389, 5157, 0, '★', 'meticulous', '一丝不苟的', NULL, '优点、美德与正面评价', NULL, 0, 1, 45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3389, 5157, 0, '★', 'meticulous', '一丝不苟的', NULL, '优点、美德与正面评价', NULL, 0, 1, 45, 'She is meticulous about her lab reports.', '她对实验报告一丝不苟。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3390, 5159, 0, '★', 'midwife', '助产士', NULL, '职业与职位', NULL, 0, 1, 45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3390, 5159, 0, '★', 'midwife', '助产士', NULL, '职业与职位', NULL, 0, 1, 45, 'The midwife helped the young mother during childbirth.', '助产士在分娩时帮助了这位年轻母亲。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3391, 5186, 0, '★', 'parasite', '寄生虫', NULL, '生物、动物与植物', NULL, 0, 1, 45, 'The parasite feeds on nutrients inside its host.', '这种寄生虫以宿主内部的营养为食。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3392, 5191, 0, '★', 'persecute', '迫害', NULL, '犯罪、惩罚与监狱', NULL, 0, 1, 45, 'Religious minorities were persecuted for their beliefs in some countries.', '在一些国家，宗教少数群体因信仰而受到迫害。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3393, 5195, 0, '★', 'plumbing', '管道装置', NULL, '工具、器械与设备', NULL, 0, 1, 45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3393, 5195, 0, '★', 'plumbing', '管道装置', NULL, '工具、器械与设备', NULL, 0, 1, 45, 'The old building\'s plumbing needs urgent repairs.', '这栋老楼的管道装置急需维修。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3394, 5202, 0, '★', 'quiver', '颤抖', NULL, '走、跑、跳与身体移动', NULL, 0, 1, 45, 'Her voice quivered with fear during the interview.', '面试时她的声音因恐惧而颤抖。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3395, 5236, 0, '★', 'stray', '偏离、迷路', NULL, '移动、运输与位置变化(通用动词)', NULL, 0, 1, 45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3395, 5236, 0, '★', 'stray', '偏离、迷路', NULL, '移动、运输与位置变化(通用动词)', NULL, 0, 1, 45, 'The lost dog strayed far from home.', '那只走失的狗偏离家很远。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3396, 5238, 0, '★', 'tact', '得体', NULL, '性格与品性', NULL, 0, 1, 45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3396, 5238, 0, '★', 'tact', '得体', NULL, '性格与品性', NULL, 0, 1, 45, 'She handled the awkward situation with great tact.', '她非常得体地处理了那个尴尬的局面。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3397, 5246, 0, '★', 'topple', '推翻', NULL, '领导、权力与服从', NULL, 0, 1, 45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3397, 5246, 0, '★', 'topple', '推翻', NULL, '领导、权力与服从', NULL, 0, 1, 45, 'The protest helped topple the corrupt government.', '抗议活动帮助推翻了腐败的政府。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3398, 5248, 0, '★', 'tranquil', '宁静的', NULL, '通用形容词(性质状态杂项)', NULL, 0, 1, 45, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3398, 5248, 0, '★', 'tranquil', '宁静的', NULL, '通用形容词(性质状态杂项)', NULL, 0, 1, 45, 'The lake looks tranquil in the early morning.', '清晨的湖面显得很宁静。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3399, 5269, 0, '★', 'wicked', '邪恶的', NULL, '缺点、问题与负面评价', NULL, 0, 1, 45, 'The wicked plan was exposed by journalists.', '这个邪恶的计划被记者曝光了。', 'DeepSeek');
 
@@ -6838,11 +6838,11 @@ INSERT INTO `cet_reranked` VALUES (3404, 2835, 19, NULL, 'county', '县', NULL, 
 
 INSERT INTO `cet_reranked` VALUES (3405, 2837, 19, NULL, 'curve', '曲线', NULL, '形状、尺寸与度量', 'B1', 0, 0, 44.96, 'the growth curve', '生长曲线', '真题 2011英一·T2');
 
-INSERT INTO `cet_reranked` VALUES (3406, 2840, 19, '★', 'devastate', '毁坏', NULL, '制造、破坏与物理改变', 'B1', 0, 0, 44.96, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3406, 2840, 19, '★', 'devastate', '毁坏', NULL, '制造、破坏与物理改变', 'B1', 0, 0, 44.96, 'The storm devastated the small coastal town.', '这场风暴摧毁了那个沿海小镇。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3407, 2844, 19, NULL, 'drunk', '醉酒', NULL, '食物、饮料与饮食', 'B1', 0, 0, 44.96, 'The drunk driver caused a serious accident last night.', '那名醉酒司机昨晚造成了一起严重事故。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3408, 2848, 19, NULL, 'gym', '健身房', NULL, '体育、运动与竞赛', 'B1', 0, 0, 44.96, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3408, 2848, 19, NULL, 'gym', '健身房', NULL, '体育、运动与竞赛', 'B1', 0, 0, 44.96, 'She goes to the gym every morning.', '她每天早上都去健身房。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3409, 2852, 19, NULL, 'magnificent', '宏伟的', NULL, '优点、美德与正面评价', 'B1', 0, 0, 44.96, 'a magnificent building', '宏伟的建筑', '真题 2015英一·T1');
 
@@ -6878,19 +6878,19 @@ INSERT INTO `cet_reranked` VALUES (3424, 3424, 11, '★', 'evaporate', '蒸发',
 
 INSERT INTO `cet_reranked` VALUES (3425, 3434, 11, '★', 'impart', '传授', NULL, '给予、获得与占有', NULL, 0, 0, 44.85, 'Teachers impart knowledge and skills to their students.', '教师向学生传授知识与技能。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3426, 3435, 11, NULL, 'installment', '分期付款', NULL, '金钱、银行与金融', NULL, 0, 0, 44.85, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3426, 3435, 11, NULL, 'installment', '分期付款', NULL, '金钱、银行与金融', NULL, 0, 0, 44.85, 'She paid for the laptop in monthly installments.', '她按月分期付款买了这台笔记本电脑。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3427, 3436, 11, '★', 'intimidate', '恐吓、威胁', NULL, '冲突、竞争与斗争', NULL, 0, 0, 44.85, 'intimidate the witness', '恐吓目击证人', '真题 2017英二·T1');
 
-INSERT INTO `cet_reranked` VALUES (3428, 3441, 11, NULL, 'makeup', '化妆品', NULL, '外貌、服饰与打扮', NULL, 0, 0, 44.85, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3428, 3441, 11, NULL, 'makeup', '化妆品', NULL, '外貌、服饰与打扮', NULL, 0, 0, 44.85, 'She wears light makeup to class every day.', '她每天化淡妆去上课。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3429, 3442, 11, NULL, 'meantime', '同时', NULL, '时间、日期与时期', NULL, 0, 0, 44.85, 'in the meantime', '同时', '真题 2023英一·T3');
 
-INSERT INTO `cet_reranked` VALUES (3430, 3446, 11, NULL, 'ninth', '第九', NULL, '数词、代词与限定词', NULL, 0, 0, 44.85, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3430, 3446, 11, NULL, 'ninth', '第九', NULL, '数词、代词与限定词', NULL, 0, 0, 44.85, 'She sits in the ninth row of the classroom.', '她坐在教室的第九排。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3431, 3448, 11, NULL, 'omit', '省略', NULL, '写、读与书面表达', NULL, 0, 0, 44.85, 'Editors often omit details that seem unimportant to readers.', '编辑常常省略对读者来说似乎不重要的细节。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3432, 3450, 11, NULL, 'payroll', '工资单', NULL, '金钱、银行与金融', NULL, 0, 0, 44.85, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3432, 3450, 11, NULL, 'payroll', '工资单', NULL, '金钱、银行与金融', NULL, 0, 0, 44.85, 'The manager checked the payroll before the holiday.', '经理在假期前核对了工资单。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3433, 3451, 11, '★', 'perpetual', '永久的', NULL, '稳定、平衡与常态', NULL, 0, 0, 44.85, 'the perpetual noise of traffic', '持续不断的交通噪声', '真题 2006·T4');
 
@@ -6904,7 +6904,7 @@ INSERT INTO `cet_reranked` VALUES (3437, 3469, 11, '★', 'scrape', '擦伤、�
 
 INSERT INTO `cet_reranked` VALUES (3438, 3470, 11, '★', 'shark', '鲨鱼', NULL, '生物、动物与植物', NULL, 0, 0, 44.85, 'a big shark', '一条大鲨鱼', '真题 2006·T3');
 
-INSERT INTO `cet_reranked` VALUES (3439, 3476, 11, '★', 'tenure', '任期、终身职位', NULL, '工作、就业与职业生涯', NULL, 0, 0, 44.85, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3439, 3476, 11, '★', 'tenure', '任期、终身职位', NULL, '工作、就业与职业生涯', NULL, 0, 0, 44.85, 'She earned tenure after years of hard work.', '她经过多年努力获得了终身职位。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3440, 3480, 11, NULL, 'timber', '木材', NULL, '材料、原料与物质', NULL, 0, 0, 44.85, 'The country exports timber to many foreign markets.', '该国向许多海外市场出口木材。', 'DeepSeek');
 
@@ -6968,15 +6968,15 @@ INSERT INTO `cet_reranked` VALUES (3469, 4042, 6, NULL, 'heap', '堆', NULL, '�
 
 INSERT INTO `cet_reranked` VALUES (3470, 4045, 6, NULL, 'hollow', '空的、洞', NULL, '空间、位置与距离', 'B2', 0, 0, 44.46, 'The hollow trunk sheltered small animals from the rain.', '空心的树干为小动物们遮雨。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3471, 4048, 6, '★', 'imprison', '监禁', NULL, '犯罪、惩罚与监狱', 'B2', 0, 0, 44.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3471, 4048, 6, '★', 'imprison', '监禁', NULL, '犯罪、惩罚与监狱', 'B2', 0, 0, 44.46, 'The judge decided to imprison the thief for two years.', '法官决定将小偷监禁两年。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3472, 4084, 6, '★', 'pudding', '布丁', NULL, '食物、饮料与饮食', 'B2', 0, 0, 44.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3472, 4084, 6, '★', 'pudding', '布丁', NULL, '食物、饮料与饮食', 'B2', 0, 0, 44.46, 'She made chocolate pudding for dessert.', '她做了巧克力布丁当甜点。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3473, 4088, 6, '★', 'rape', '强奸', NULL, '犯罪、惩罚与监狱', 'B2', 0, 0, 44.46, 'The law punishes those who commit rape severely.', '法律严惩实施强奸者。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3474, 4090, 6, NULL, 'relay', '继电器、接力', NULL, '通讯、邮政与联络', 'B2', 0, 0, 44.46, 'The relay failed, so the entire system shut down.', '继电器发生故障，导致整个系统关闭。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3475, 4091, 6, '★', 'relic', '遗迹', NULL, '历史、传统与文化', 'B2', 0, 0, 44.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3475, 4091, 6, '★', 'relic', '遗迹', NULL, '历史、传统与文化', 'B2', 0, 0, 44.46, 'The old temple is a relic of ancient times.', '这座古庙是古代的遗迹。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3476, 4093, 6, '★', 'ridge', '脊', NULL, '土地、地形与自然资源', 'B2', 0, 0, 44.46, 'A narrow ridge runs along the top of the mountain.', '一道狭窄的山脊沿着山顶延伸。', 'DeepSeek');
 
@@ -6998,7 +6998,7 @@ INSERT INTO `cet_reranked` VALUES (3484, 4121, 6, NULL, 'torture', '拷问', NUL
 
 INSERT INTO `cet_reranked` VALUES (3485, 4125, 6, '★', 'venue', '审判地、犯罪地点', NULL, '法律、法规与司法', 'B2', 0, 0, 44.46, 'The venue of the crime was a quiet suburban street.', '犯罪地点是一条安静的郊区街道。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3486, 4129, 6, '★', 'vow', '发誓', NULL, '声称、承认、否认与承诺', 'B2', 0, 0, 44.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3486, 4129, 6, '★', 'vow', '发誓', NULL, '声称、承认、否认与承诺', 'B2', 0, 0, 44.46, 'They vowed to stay friends after graduation.', '他们发誓毕业后仍做朋友。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3487, 4130, 6, NULL, 'waist', '腰', NULL, '人体部位与生理机能', 'B2', 0, 0, 44.46, 'a small waist', '细腰', '真题 2016英一·T1');
 
@@ -7054,7 +7054,7 @@ INSERT INTO `cet_reranked` VALUES (3512, 3493, 10, NULL, 'apparatus', '装置', 
 
 INSERT INTO `cet_reranked` VALUES (3513, 3497, 10, NULL, 'blouse', '女衬衫', NULL, '外貌、服饰与打扮', NULL, 0, 0, 43.98, 'She wore a white blouse to the interview.', '她穿了一件白衬衫去面试。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3514, 3499, 10, NULL, 'buck', '钱', NULL, '金钱、银行与金融', NULL, 0, 0, 43.98, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3514, 3499, 10, NULL, 'buck', '钱', NULL, '金钱、银行与金融', NULL, 0, 0, 43.98, 'He saved some bucks for a new laptop.', '他攒了些钱买新笔记本电脑。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3515, 3503, 10, NULL, 'cargo', '货物', NULL, '交通、运输与车辆', NULL, 0, 0, 43.98, 'The ship carries cargo across the ocean.', '这艘船载着货物穿越海洋。', 'DeepSeek');
 
@@ -7066,13 +7066,13 @@ INSERT INTO `cet_reranked` VALUES (3518, 3513, 10, '★', 'constituent', '成分
 
 INSERT INTO `cet_reranked` VALUES (3519, 3516, 10, NULL, 'courtyard', '院子', 'cortyard', '建筑、房屋与住所', NULL, 0, 0, 43.98, 'Children played happily in the sunny courtyard.', '孩子们在阳光明媚的院子里快乐地玩耍。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3520, 3519, 10, '★', 'cuisine', '烹饪', NULL, '烹饪、厨房与餐饮行为', NULL, 0, 0, 43.98, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3520, 3519, 10, '★', 'cuisine', '烹饪', NULL, '烹饪、厨房与餐饮行为', NULL, 0, 0, 43.98, 'The local cuisine attracts many curious students.', '当地烹饪吸引了许多好奇的学生。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3521, 3521, 10, '★', 'deploy', '部署', NULL, '军事、战争与武器', NULL, 0, 0, 43.98, 'deploy new weapons systems', '部署新的武器系统', '真题 2019英一·T3');
 
 INSERT INTO `cet_reranked` VALUES (3522, 3522, 10, '★', 'designate', '指定', NULL, '管理、组织与职场行为', NULL, 0, 0, 43.98, 'designate him as the spokesperson', '指定他为发言人', '真题 2016英二·T1');
 
-INSERT INTO `cet_reranked` VALUES (3523, 3524, 10, NULL, 'digit', '数字', NULL, '数学、数量与计算', NULL, 0, 0, 43.98, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3523, 3524, 10, NULL, 'digit', '数字', NULL, '数学、数量与计算', NULL, 0, 0, 43.98, 'Please write the answer as a single digit.', '请把答案写成一个单独的数字。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3524, 3526, 10, '★', 'dome', '圆屋顶', NULL, '建筑、房屋与住所', NULL, 0, 0, 43.98, 'The old library has a glass dome.', '这座古老的图书馆有一个玻璃圆屋顶。', 'DeepSeek');
 
@@ -7090,17 +7090,17 @@ INSERT INTO `cet_reranked` VALUES (3530, 3548, 10, '★', 'heroin', '海洛因',
 
 INSERT INTO `cet_reranked` VALUES (3531, 3552, 10, NULL, 'invalid', '无效的', NULL, '健康、疾病与医疗', NULL, 0, 0, 43.98, 'an invalid marriage', '无法律效力的婚姻', '真题 2012英一·T2');
 
-INSERT INTO `cet_reranked` VALUES (3532, 3554, 10, '★', 'landmark', '地标、里程碑', NULL, '建筑、房屋与住所', NULL, 0, 0, 43.98, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3532, 3554, 10, '★', 'landmark', '地标、里程碑', NULL, '建筑、房屋与住所', NULL, 0, 0, 43.98, 'The old tower is a famous landmark in our city.', '这座古塔是我们城市著名的地标。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3533, 3555, 10, NULL, 'layoff', '临时解雇、操作停止', NULL, '工作、就业与职业生涯', NULL, 0, 0, 43.98, 'The company announced a layoff of two hundred workers.', '公司宣布临时解雇两百名工人。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3534, 3556, 10, '★', 'livestock', '牲畜', NULL, '农业、种植与畜牧', NULL, 0, 0, 43.98, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3534, 3556, 10, '★', 'livestock', '牲畜', NULL, '农业、种植与畜牧', NULL, 0, 0, 43.98, 'The farmer raises livestock on his small farm.', '这位农民在他的小农场里饲养牲畜。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3535, 3558, 10, '★', 'lounge', '休息室', NULL, '房间、家具与家居用品', NULL, 0, 0, 43.98, 'the cocktail lounge', '提供鸡尾酒的休息室( 酒店的酒吧间)', '真题 2006·T2');
 
-INSERT INTO `cet_reranked` VALUES (3536, 3562, 10, '★', 'morale', '士气', NULL, '心理态度与欲望', NULL, 0, 0, 43.98, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3536, 3562, 10, '★', 'morale', '士气', NULL, '心理态度与欲望', NULL, 0, 0, 43.98, 'The coach\'s speech raised the team\'s morale.', '教练的讲话提升了队伍的士气。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3537, 3570, 10, '★', 'overstate', '夸张', NULL, '说、讲与口头表达', NULL, 0, 0, 43.98, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3537, 3570, 10, '★', 'overstate', '夸张', NULL, '说、讲与口头表达', NULL, 0, 0, 43.98, 'Don\'t overstate the difficulty of this exam.', '不要夸大这次考试的难度。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3538, 3571, 10, NULL, 'pastime', '消遣', NULL, '娱乐、游戏与休闲', NULL, 0, 0, 43.98, 'Reading remains a popular pastime among many students.', '阅读仍是许多学生喜爱的消遣。', 'DeepSeek');
 
@@ -7120,7 +7120,7 @@ INSERT INTO `cet_reranked` VALUES (3545, 3598, 10, NULL, 'sway', '影响、摇�
 
 INSERT INTO `cet_reranked` VALUES (3546, 3603, 10, NULL, 'tractor', '牵引车', NULL, '交通、运输与车辆', NULL, 0, 0, 43.98, 'The tractor pulled the heavy trailer across the field.', '牵引车拉着沉重的拖车穿过田野。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3547, 3605, 10, '★', 'treasury', '财政部', NULL, '政治、政府与制度', NULL, 0, 0, 43.98, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3547, 3605, 10, '★', 'treasury', '财政部', NULL, '政治、政府与制度', NULL, 0, 0, 43.98, 'The treasury announced new funding for public schools.', '财政部宣布为公立学校提供新资金。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3548, 3608, 10, '★', 'void', '空白、无效的、空虚', NULL, '通用形容词(性质状态杂项)', NULL, 0, 0, 43.98, 'The contract became void after the deadline passed.', '截止日期过后，合同便失效了。', 'DeepSeek');
 
@@ -7142,7 +7142,7 @@ INSERT INTO `cet_reranked` VALUES (3556, 2956, 17, NULL, 'forgive', '原谅', NU
 
 INSERT INTO `cet_reranked` VALUES (3557, 2958, 17, NULL, 'glimpse', '瞥见', NULL, '感官动作与感知', 'B1', 0, 0, 43.9, 'a fleeting glimpse of the river', '匆匆瞥了一眼那条河', '真题 2021英二·T4');
 
-INSERT INTO `cet_reranked` VALUES (3558, 2960, 17, NULL, 'jail', '监狱', NULL, '犯罪、惩罚与监狱', 'B1', 0, 0, 43.9, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3558, 2960, 17, NULL, 'jail', '监狱', NULL, '犯罪、惩罚与监狱', 'B1', 0, 0, 43.9, 'The thief was sent to jail for stealing.', '那个小偷因偷窃被送进了监狱。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3559, 2963, 17, NULL, 'league', '联盟', NULL, '合作、分享与联合', 'B1', 0, 0, 43.9, 'Several nations formed a league to protect shared resources.', '几个国家结成联盟以保护共享资源。', 'DeepSeek');
 
@@ -7156,7 +7156,7 @@ INSERT INTO `cet_reranked` VALUES (3563, 2986, 17, NULL, 'tablet', '平板电脑
 
 INSERT INTO `cet_reranked` VALUES (3564, 2989, 17, NULL, 'tent', '帐篷', NULL, '建筑、房屋与住所', 'B1', 0, 0, 43.9, 'The researchers set up a tent near the river.', '研究人员在河边搭起了一个帐篷。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3565, 2992, 17, '★', 'turtle', '龟', NULL, '生物、动物与植物', 'B1', 0, 0, 43.9, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3565, 2992, 17, '★', 'turtle', '龟', NULL, '生物、动物与植物', 'B1', 0, 0, 43.9, 'The turtle slowly crossed the busy road.', '那只龟慢慢地爬过了繁忙的马路。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3566, 1425, 79, NULL, 'tomorrow', '明天、来日', NULL, '时间、日期与时期', 'A1', 0, 0, 43.82, 'The conference will begin tomorrow morning at nine.', '会议将于明天上午九点开始。', 'DeepSeek');
 
@@ -7216,7 +7216,7 @@ INSERT INTO `cet_reranked` VALUES (3593, 2004, 44, NULL, 'sudden', '突然的', 
 
 INSERT INTO `cet_reranked` VALUES (3594, 1492, 73, NULL, 'strict', '严格的', NULL, '品质、性质与抽象状态', 'A1', 0, 0, 43.04, 'strict discipline', '严格的纪律', '真题 2021英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (3595, 3613, 9, NULL, 'accountable', '负有责任的', NULL, '评价、判断与是非标准', NULL, 0, 0, 43.03, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3595, 3613, 9, NULL, 'accountable', '负有责任的', NULL, '评价、判断与是非标准', NULL, 0, 0, 43.03, 'Every student is accountable for his own choices.', '每个学生都要为自己的选择负责。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3596, 3617, 9, '★', 'anecdote', '轶事', NULL, '文学、戏剧与影视', NULL, 0, 0, 43.03, 'personal anecdotes', '个人轶事( 个人经历)', '真题 2010英二·T2');
 
@@ -7226,11 +7226,11 @@ INSERT INTO `cet_reranked` VALUES (3598, 3623, 9, NULL, 'banquet', '宴会', NUL
 
 INSERT INTO `cet_reranked` VALUES (3599, 3626, 9, '★', 'bleak', '萧瑟的、无希望的', NULL, '缺点、问题与负面评价', NULL, 0, 0, 43.03, 'a bleak prospect', '暗淡的前景', '真题 2021英一·T2');
 
-INSERT INTO `cet_reranked` VALUES (3600, 3627, 9, '★', 'brew', '酿造', NULL, '烹饪、厨房与餐饮行为', NULL, 0, 0, 43.03, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3600, 3627, 9, '★', 'brew', '酿造', NULL, '烹饪、厨房与餐饮行为', NULL, 0, 0, 43.03, 'My grandfather brews beer in his garage.', '我爷爷在车库里酿造啤酒。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3601, 3634, 9, '★', 'civic', '公民的', NULL, '社会、群体与公共事务', NULL, 0, 0, 43.03, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3601, 3634, 9, '★', 'civic', '公民的', NULL, '社会、群体与公共事务', NULL, 0, 0, 43.03, 'Civic duty matters to every student.', '公民义务对每个学生都很重要。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3602, 3635, 9, '★', 'cliche', '陈腔滥调', NULL, '语言、文字与符号', NULL, 0, 0, 43.03, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3602, 3635, 9, '★', 'cliche', '陈腔滥调', NULL, '语言、文字与符号', NULL, 0, 0, 43.03, 'His speech was full of cliches about hard work.', '他的演讲满是关于努力奋斗的陈腔滥调。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3603, 3639, 9, '★', 'concise', '简明的', 'concize', '难易、简繁与可能性', NULL, 0, 0, 43.03, 'The report offers a concise summary of the findings.', '这份报告对研究结果作了简明的总结。', 'DeepSeek');
 
@@ -7238,9 +7238,9 @@ INSERT INTO `cet_reranked` VALUES (3604, 3644, 9, '★', 'custody', '监护、�
 
 INSERT INTO `cet_reranked` VALUES (3605, 3649, 9, '★', 'dividend', '被除数、股息', NULL, '金钱、银行与金融', NULL, 0, 0, 43.03, 'The company paid a generous dividend to its shareholders.', '公司向股东支付了丰厚的股息。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3606, 3651, 9, '★', 'dole', '失业救济金', NULL, '金钱、银行与金融', NULL, 0, 0, 43.03, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3606, 3651, 9, '★', 'dole', '失业救济金', NULL, '金钱、银行与金融', NULL, 0, 0, 43.03, 'He lives on the dole after losing his job.', '失业后他靠救济金生活。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3607, 3653, 9, '★', 'dub', '称为、配音', NULL, '声称、承认、否认与承诺', NULL, 0, 0, 43.03, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3607, 3653, 9, '★', 'dub', '称为、配音', NULL, '声称、承认、否认与承诺', NULL, 0, 0, 43.03, 'The movie was dubbed into Chinese.', '这部电影被配成了中文。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3608, 3655, 9, '★', 'elicit', '引出', NULL, '帮助、阻碍与影响', NULL, 0, 0, 43.03, 'The survey elicited strong responses from young consumers.', '这项调查引出了年轻消费者的强烈反应。', 'DeepSeek');
 
@@ -7268,13 +7268,13 @@ INSERT INTO `cet_reranked` VALUES (3619, 3692, 9, '★', 'pamphlet', '小册子'
 
 INSERT INTO `cet_reranked` VALUES (3620, 3695, 9, '★', 'perish', '毁灭', NULL, '生命阶段与生老病死', NULL, 0, 0, 43.03, 'Many ancient languages perished without written records.', '许多古代语言因没有文字记录而消亡。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3621, 3697, 9, NULL, 'proficient', '熟练的', NULL, '优点、美德与正面评价', NULL, 0, 0, 43.03, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3621, 3697, 9, NULL, 'proficient', '熟练的', NULL, '优点、美德与正面评价', NULL, 0, 0, 43.03, 'She is proficient in three foreign languages.', '她熟练掌握三门外语。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3622, 3700, 9, '★', 'rectify', '改正', NULL, '制造、破坏与物理改变', NULL, 0, 0, 43.03, 'rectify a fault', '改正错误', '真题 2014英二·T4');
 
 INSERT INTO `cet_reranked` VALUES (3623, 3701, 9, '★', 'reign', '统治', NULL, '领导、权力与服从', NULL, 0, 0, 43.03, 'under the reign of the King', '在国王的统治下', '真题 2015英一·T1');
 
-INSERT INTO `cet_reranked` VALUES (3624, 3702, 9, NULL, 'ridicule', '嘲笑', NULL, '缺点、问题与负面评价', NULL, 0, 0, 43.03, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3624, 3702, 9, NULL, 'ridicule', '嘲笑', NULL, '缺点、问题与负面评价', NULL, 0, 0, 43.03, 'His classmates ridiculed his new haircut.', '同学们嘲笑他的新发型。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3625, 3708, 9, '★', 'solidarity', '团结', NULL, '合作、分享与联合', NULL, 0, 0, 43.03, 'Workers showed strong solidarity during the strike.', '工人们在罢工期间表现出坚定的团结。', 'DeepSeek');
 
@@ -7290,21 +7290,21 @@ INSERT INTO `cet_reranked` VALUES (3630, 3724, 9, '★', 'uphold', '维护', NUL
 
 INSERT INTO `cet_reranked` VALUES (3631, 3727, 9, '★', 'verge', '边缘', NULL, '空间、位置与距离', NULL, 0, 0, 43.03, 'the verge of a desert', '沙漠的边缘', '真题 2020英一·T1');
 
-INSERT INTO `cet_reranked` VALUES (3632, 3729, 9, NULL, 'ware', '制品', NULL, '通用名词(具体物件杂项)', NULL, 0, 0, 43.03, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3632, 3729, 9, NULL, 'ware', '制品', NULL, '通用名词(具体物件杂项)', NULL, 0, 0, 43.03, 'The shop sells handmade ceramic ware.', '这家店出售手工陶瓷制品。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3633, 4138, 5, NULL, 'ash', '灰', NULL, '火、光与热', 'B2', 0, 0, 42.92, 'The volcano covered the town with ash.', '火山灰覆盖了这座小镇。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3634, 4146, 5, '★', 'blink', '眨眼', NULL, '人体部位与生理机能', 'B2', 0, 0, 42.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3634, 4146, 5, '★', 'blink', '眨眼', NULL, '人体部位与生理机能', 'B2', 0, 0, 42.92, 'She blinked twice before answering the question.', '她回答问题前眨了两次眼。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3635, 4151, 5, NULL, 'chimney', '烟囱', NULL, '建筑、房屋与住所', 'B2', 0, 0, 42.92, 'Smoke rose slowly from the old factory chimney.', '烟雾从旧工厂的烟囱中缓缓升起。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3636, 4158, 5, NULL, 'cornerstone', '基石', NULL, '建筑、房屋与住所', 'B2', 0, 0, 42.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3636, 4158, 5, NULL, 'cornerstone', '基石', NULL, '建筑、房屋与住所', 'B2', 0, 0, 42.92, 'Trust is the cornerstone of any friendship.', '信任是任何友谊的基石。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3637, 4160, 5, NULL, 'crab', '蟹', NULL, '生物、动物与植物', 'B2', 0, 0, 42.92, 'The crab moves sideways along the sandy shore.', '螃蟹沿着沙滩横着爬行。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3638, 4169, 5, NULL, 'curl', '卷曲', NULL, '制造、破坏与物理改变', 'B2', 0, 0, 42.92, 'Her hair began to curl in the humid air.', '她的头发在潮湿的空气中开始卷曲。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3639, 4174, 5, NULL, 'diplomat', '外交官', NULL, '外交、国际关系与条约', 'B2', 0, 0, 42.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3639, 4174, 5, NULL, 'diplomat', '外交官', NULL, '外交、国际关系与条约', 'B2', 0, 0, 42.92, 'The diplomat spoke calmly at the meeting.', '这位外交官在会上发言时很冷静。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3640, 4184, 5, '★', 'evacuate', '疏散', NULL, '移动、运输与位置变化(通用动词)', 'B2', 0, 0, 42.92, 'Officials decided to evacuate residents before the storm arrived.', '官员们决定在暴风雨来临前疏散居民。', 'DeepSeek');
 
@@ -7312,7 +7312,7 @@ INSERT INTO `cet_reranked` VALUES (3641, 4185, 5, '★', 'fabulous', '极好的'
 
 INSERT INTO `cet_reranked` VALUES (3642, 4192, 5, NULL, 'germ', '细菌、胚芽', NULL, '生物、动物与植物', 'B2', 0, 0, 42.92, 'The germ spreads quickly in crowded public places.', '细菌在拥挤的公共场所传播得很快。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3643, 4196, 5, NULL, 'hospitable', '好客的', NULL, '性格与品性', 'B2', 0, 0, 42.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3643, 4196, 5, NULL, 'hospitable', '好客的', NULL, '性格与品性', 'B2', 0, 0, 42.92, 'The hospitable host welcomed us warmly.', '好客的主人热情地欢迎了我们。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3644, 4203, 5, NULL, 'inspect', '检查', NULL, '感官动作与感知', 'B2', 0, 0, 42.92, 'Experts inspect the data before drawing any conclusions.', '专家在得出结论前会检查数据。', 'DeepSeek');
 
@@ -7326,7 +7326,7 @@ INSERT INTO `cet_reranked` VALUES (3648, 4222, 5, '★', 'outrage', '愤怒', NU
 
 INSERT INTO `cet_reranked` VALUES (3649, 4223, 5, NULL, 'overcoat', '大衣', NULL, '外貌、服饰与打扮', 'B2', 0, 0, 42.92, 'He wore a heavy overcoat in the cold winter.', '他在寒冷的冬天穿着一件厚重的大衣。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3650, 4228, 5, '★', 'patriot', '爱国者', NULL, '人物身份与社会角色', 'B2', 0, 0, 42.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3650, 4228, 5, '★', 'patriot', '爱国者', NULL, '人物身份与社会角色', 'B2', 0, 0, 42.92, 'The old patriot proudly defended his country\'s honor.', '这位老爱国者自豪地捍卫了国家的荣誉。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3651, 4246, 5, NULL, 'screw', '螺丝、螺钉', NULL, '工具、器械与设备', 'B2', 0, 0, 42.92, 'He tightened the loose screw with a small screwdriver.', '他用一把小螺丝刀拧紧了松动的螺钉。', 'DeepSeek');
 
@@ -7338,13 +7338,13 @@ INSERT INTO `cet_reranked` VALUES (3654, 4255, 5, '★', 'stern', '船尾、严�
 
 INSERT INTO `cet_reranked` VALUES (3655, 4256, 5, NULL, 'stiff', '硬的', NULL, '品质、性质与抽象状态', 'B2', 0, 0, 42.92, 'The new mattress is too stiff for comfortable sleep.', '新床垫太硬，睡起来不舒服。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3656, 4258, 5, '★', 'superintendent', '负责人', NULL, '职业与职位', 'B2', 0, 0, 42.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3656, 4258, 5, '★', 'superintendent', '负责人', NULL, '职业与职位', 'B2', 0, 0, 42.92, 'The superintendent manages the entire school building.', '负责人管理整栋学校大楼。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3657, 4261, 5, '★', 'tease', '取笑', NULL, '说、讲与口头表达', 'B2', 0, 0, 42.92, 'The students often tease him about his accent.', '同学们经常取笑他的口音。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3658, 4264, 5, NULL, 'tray', '盘', NULL, '房间、家具与家居用品', 'B2', 0, 0, 42.92, 'She placed the cups on a tray.', '她把杯子放在一个托盘上。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3659, 4265, 5, '★', 'trek', '长途跋涉', NULL, '旅行、旅游与行程', 'B2', 0, 0, 42.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3659, 4265, 5, '★', 'trek', '长途跋涉', NULL, '旅行、旅游与行程', 'B2', 0, 0, 42.92, 'We trekked through the forest for three days.', '我们在森林里长途跋涉了三天。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3660, 4267, 5, '★', 'tug', '拖船、拖', NULL, '手部动作', 'B2', 0, 0, 42.92, 'A small tug pulled the ship into the harbor.', '一艘小拖船把船拖进了港口。', 'DeepSeek');
 
@@ -7356,7 +7356,7 @@ INSERT INTO `cet_reranked` VALUES (3663, 4275, 5, NULL, 'whistle', '口哨、汽
 
 INSERT INTO `cet_reranked` VALUES (3664, 4276, 5, NULL, 'wolf', '狼', NULL, '生物、动物与植物', 'B2', 0, 0, 42.92, 'The wolf population has declined sharply in this region.', '该地区的狼群数量急剧下降。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3665, 4279, 5, '★', 'yearn', '渴望', NULL, '心理态度与欲望', 'B2', 0, 0, 42.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3665, 4279, 5, '★', 'yearn', '渴望', NULL, '心理态度与欲望', 'B2', 0, 0, 42.92, 'Many students yearn for a chance to study abroad.', '许多学生渴望有机会出国留学。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3666, 4281, 5, NULL, 'bounce', '反弹', NULL, '移动、运输与位置变化(通用动词)', 'B2', 0, 0, 42.92, 'The ball bounced twice before reaching the player.', '球在到达球员之前弹了两次。', 'DeepSeek');
 
@@ -7416,7 +7416,7 @@ INSERT INTO `cet_reranked` VALUES (3693, 2037, 42, NULL, 'impress', '留下印�
 
 INSERT INTO `cet_reranked` VALUES (3694, 2043, 42, NULL, 'ring', '响起', NULL, '外貌、服饰与打扮', 'A2', 0, 0, 42.61, 'The phone rang loudly during the lecture.', '讲座期间电话铃声大作。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3695, 2048, 42, NULL, 'uncertain', '不确定的', NULL, '真伪、虚实与确定性', 'A2', 0, 0, 42.61, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3695, 2048, 42, NULL, 'uncertain', '不确定的', NULL, '真伪、虚实与确定性', 'A2', 0, 0, 42.61, 'The exam date remains uncertain for now.', '考试日期目前仍不确定。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3696, 1535, 69, NULL, 'excellent', '优秀的', NULL, '优点、美德与正面评价', 'A1', 0, 0, 42.48, 'The team delivered excellent results in the experiment.', '该团队在实验中取得了优异的成绩。', 'DeepSeek');
 
@@ -7446,7 +7446,7 @@ INSERT INTO `cet_reranked` VALUES (3708, 2083, 40, NULL, 'gallery', '画廊、�
 
 INSERT INTO `cet_reranked` VALUES (3709, 2084, 40, NULL, 'globe', '球体、地球', NULL, '天文、地理与宇宙', 'A2', 0, 0, 42.14, 'This species is found across the entire globe.', '该物种遍布整个地球。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3710, 2090, 40, NULL, 'meter', '米', NULL, '形状、尺寸与度量', 'A2', 0, 0, 42.14, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3710, 2090, 40, NULL, 'meter', '米', NULL, '形状、尺寸与度量', 'A2', 0, 0, 42.14, 'The room is five meters long.', '这个房间有五米长。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3711, 2101, 40, NULL, 'somewhere', '在某处', NULL, '副词(方式/时间/程度)', 'A2', 0, 0, 42.14, 'The missing data may be stored somewhere in the archive.', '缺失的数据可能存储在档案库的某处。', 'DeepSeek');
 
@@ -7464,7 +7464,7 @@ INSERT INTO `cet_reranked` VALUES (3717, 3187, 14, NULL, 'mud', '泥', NULL, '�
 
 INSERT INTO `cet_reranked` VALUES (3718, 3191, 14, NULL, 'pronoun', '代词', NULL, '语言、文字与符号', 'B1', 0, 0, 42.08, 'The pronoun refers clearly to the previous noun.', '这个代词清晰地指代前面的名词。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3719, 3199, 14, NULL, 'shrimp', '虾', NULL, '生物、动物与植物', 'B1', 0, 0, 42.08, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3719, 3199, 14, NULL, 'shrimp', '虾', NULL, '生物、动物与植物', 'B1', 0, 0, 42.08, 'We caught a tiny shrimp in the net.', '我们在网里抓到一只小虾。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3720, 3730, 8, '★', 'abrupt', '突然的、陡峭的', NULL, '通用形容词(性质状态杂项)', NULL, 0, 0, 41.97, 'The abrupt change in policy surprised many investors.', '政策的突然变化令许多投资者感到意外。', 'DeepSeek');
 
@@ -7484,7 +7484,7 @@ INSERT INTO `cet_reranked` VALUES (3727, 3773, 8, '★', 'discrepancy', '差异'
 
 INSERT INTO `cet_reranked` VALUES (3728, 3774, 8, NULL, 'disgust', '厌恶', NULL, '情绪与情感', NULL, 0, 0, 41.97, 'The public expressed disgust at the corrupt officials.', '公众对腐败官员表示厌恶。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3729, 3775, 8, '★', 'dispatch', '派遣', NULL, '移动、运输与位置变化(通用动词)', NULL, 0, 0, 41.97, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3729, 3775, 8, '★', 'dispatch', '派遣', NULL, '移动、运输与位置变化(通用动词)', NULL, 0, 0, 41.97, 'The school will dispatch a bus to pick us up.', '学校将派遣一辆公交车来接我们。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3730, 3777, 8, '★', 'doctrine', '学说、教义', NULL, '信念、观点与哲学思想', NULL, 0, 0, 41.97, 'the development of Christian doctrine', '基督教教义的发展', '真题 2015英一·T4');
 
@@ -7494,7 +7494,7 @@ INSERT INTO `cet_reranked` VALUES (3732, 3784, 8, '★', 'endow', '赋予', NULL
 
 INSERT INTO `cet_reranked` VALUES (3733, 3787, 8, '★', 'feeble', '虚弱的', NULL, '健康、疾病与医疗', NULL, 0, 0, 41.97, 'feeble relations', '脆弱的关系', '真题 2007·T4');
 
-INSERT INTO `cet_reranked` VALUES (3734, 3788, 8, NULL, 'fingerprint', '指纹', NULL, '人体部位与生理机能', NULL, 0, 0, 41.97, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3734, 3788, 8, NULL, 'fingerprint', '指纹', NULL, '人体部位与生理机能', NULL, 0, 0, 41.97, 'The police found a fingerprint on the glass.', '警方在玻璃上发现了一枚指纹。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3735, 3789, 8, '★', 'flush', '冲洗', NULL, '人体部位与生理机能', NULL, 0, 0, 41.97, 'The nurse flushed the wound with clean water.', '护士用清水冲洗了伤口。', 'DeepSeek');
 
@@ -7506,7 +7506,7 @@ INSERT INTO `cet_reranked` VALUES (3738, 3793, 8, NULL, 'glue', '胶水', NULL, 
 
 INSERT INTO `cet_reranked` VALUES (3739, 3794, 8, NULL, 'goodbye', '再见', NULL, '说、讲与口头表达', NULL, 0, 0, 41.97, 'She waved goodbye and left the office quietly.', '她挥手道别，悄然离开了办公室。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3740, 3795, 8, '★', 'greed', '贪婪', NULL, '心理态度与欲望', NULL, 0, 0, 41.97, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3740, 3795, 8, '★', 'greed', '贪婪', NULL, '心理态度与欲望', NULL, 0, 0, 41.97, 'His greed for money ruined their friendship.', '他对金钱的贪婪毁掉了他们的友谊。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3741, 3796, 8, '★', 'groan', '呻吟', NULL, '声音、喊叫与嗓音', NULL, 0, 0, 41.97, 'The injured worker groaned in pain on the floor.', '受伤的工人躺在地板上痛苦地呻吟。', 'DeepSeek');
 
@@ -7514,7 +7514,7 @@ INSERT INTO `cet_reranked` VALUES (3742, 3799, 8, '★', 'ignite', '点燃', NUL
 
 INSERT INTO `cet_reranked` VALUES (3743, 3811, 8, NULL, 'notify', '通知', NULL, '说、讲与口头表达', NULL, 0, 0, 41.97, 'Please notify us of any changes in your address.', '如果地址有变，请通知我们。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3744, 3813, 8, '★', 'optic', '光学的', NULL, '火、光与热', NULL, 0, 0, 41.97, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3744, 3813, 8, '★', 'optic', '光学的', NULL, '火、光与热', NULL, 0, 0, 41.97, 'The optic fiber cable carries data very fast.', '光纤电缆传输数据非常快。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3745, 3817, 8, NULL, 'paperback', '平装书', NULL, '书籍、文献与图书馆', NULL, 0, 0, 41.97, 'The paperback edition costs much less than the hardcover.', '平装版比精装版便宜得多。', 'DeepSeek');
 
@@ -7528,7 +7528,7 @@ INSERT INTO `cet_reranked` VALUES (3749, 3823, 8, NULL, 'raid', '袭击', NULL, 
 
 INSERT INTO `cet_reranked` VALUES (3750, 3826, 8, '★', 'rehearse', '排演、预演', NULL, '文学、戏剧与影视', NULL, 0, 0, 41.97, 'The team rehearsed the presentation before the conference.', '团队在会议前预演了报告。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3751, 3828, 8, NULL, 'reunite', '重聚', NULL, '家庭与亲属关系', NULL, 0, 0, 41.97, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3751, 3828, 8, NULL, 'reunite', '重聚', NULL, '家庭与亲属关系', NULL, 0, 0, 41.97, 'The family will reunite during the spring festival.', '这家人将在春节期间重聚。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3752, 3832, 8, '★', 'savage', '野蛮人、凶猛的', NULL, '性格与品性', NULL, 0, 0, 41.97, 'The savage attack shocked the entire local community.', '这场凶猛的袭击震惊了整个当地社区。', 'DeepSeek');
 
@@ -7538,9 +7538,9 @@ INSERT INTO `cet_reranked` VALUES (3754, 3837, 8, '★', 'sober', '清醒', NULL
 
 INSERT INTO `cet_reranked` VALUES (3755, 3847, 8, '★', 'transcend', '超越', NULL, '通用动词(难以归类的行为)', NULL, 0, 0, 41.97, 'Great art can transcend cultural and national boundaries.', '伟大的艺术能够超越文化和国家的界限。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3756, 3854, 8, NULL, 'vendor', '小贩', NULL, '贸易、市场与买卖', NULL, 0, 0, 41.97, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3756, 3854, 8, NULL, 'vendor', '小贩', NULL, '贸易、市场与买卖', NULL, 0, 0, 41.97, 'A street vendor sells fresh fruit every morning.', '一个小贩每天早上卖新鲜水果。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3757, 4818, 1, NULL, 'calf', '小牛、小腿', NULL, '生物、动物与植物', 'B1', 0, 1, 41.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3757, 4818, 1, NULL, 'calf', '小牛、小腿', NULL, '生物、动物与植物', 'B1', 0, 1, 41.93, 'The calf follows its mother across the field.', '小牛跟着母牛穿过田野。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3758, 4967, 1, NULL, 'wax', '蜡', NULL, '材料、原料与物质', 'B1', 0, 1, 41.93, 'The museum preserves ancient wax figures in a cool room.', '博物馆将古代蜡像保存在阴凉的房间里。', 'DeepSeek');
 
@@ -7622,7 +7622,7 @@ INSERT INTO `cet_reranked` VALUES (3796, 4296, 4, '★', 'barn', '谷仓', NULL,
 
 INSERT INTO `cet_reranked` VALUES (3797, 4297, 4, '★', 'barren', '贫瘠的', NULL, '土地、地形与自然资源', 'B2', 0, 0, 41.09, 'Decades of overgrazing left the land barren and useless.', '几十年的过度放牧使这片土地变得贫瘠无用。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3798, 4302, 4, NULL, 'biotechnology', '生物技术', NULL, '科学、技术与发明', 'B2', 0, 0, 41.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3798, 4302, 4, NULL, 'biotechnology', '生物技术', NULL, '科学、技术与发明', 'B2', 0, 0, 41.09, 'Biotechnology is changing modern medicine rapidly.', '生物技术正在迅速改变现代医学。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3799, 4308, 4, '★', 'bruise', '擦伤、挫伤', 'bruize', '健康、疾病与医疗', 'B2', 0, 0, 41.09, 'bruise her feelings', '伤害她的感情', '真题 2010英一·T4');
 
@@ -7632,13 +7632,13 @@ INSERT INTO `cet_reranked` VALUES (3801, 4321, 4, '★', 'compassion', '同情',
 
 INSERT INTO `cet_reranked` VALUES (3802, 4328, 4, NULL, 'deer', '鹿', NULL, '生物、动物与植物', 'B2', 0, 0, 41.09, 'Deer often graze near the edge of the forest.', '鹿常在森林边缘吃草。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3803, 4329, 4, '★', 'delicacy', '佳肴', NULL, '食物、饮料与饮食', 'B2', 0, 0, 41.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3803, 4329, 4, '★', 'delicacy', '佳肴', NULL, '食物、饮料与饮食', 'B2', 0, 0, 41.09, 'The restaurant serves a local delicacy every weekend.', '这家餐厅每个周末都供应一道当地佳肴。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3804, 4334, 4, NULL, 'dock', '码头', NULL, '交通、运输与车辆', 'B2', 0, 0, 41.09, 'The ship arrived at the dock before dawn.', '船在黎明前抵达了码头。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3805, 4339, 4, '★', 'eloquent', '雄辩的', NULL, '说、讲与口头表达', 'B2', 0, 0, 41.09, 'Her eloquent speech convinced the entire audience.', '她雄辩的演讲说服了全场观众。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3806, 4352, 4, '★', 'gleam', '微光、闪光', NULL, '火、光与热', 'B2', 0, 0, 41.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3806, 4352, 4, '★', 'gleam', '微光、闪光', NULL, '火、光与热', 'B2', 0, 0, 41.09, 'A gleam of light came through the window.', '一缕微光从窗户透了进来。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3807, 4353, 4, '★', 'grim', '可怕的、冷酷的', NULL, '缺点、问题与负面评价', 'B2', 0, 0, 41.09, 'The report paints a grim picture of the economy.', '这份报告描绘了经济可怕的景象。', 'DeepSeek');
 
@@ -7660,7 +7660,7 @@ INSERT INTO `cet_reranked` VALUES (3815, 4393, 4, '★', 'plumber', '管道工',
 
 INSERT INTO `cet_reranked` VALUES (3816, 4395, 4, '★', 'porch', '门廊', NULL, '建筑、房屋与住所', 'B2', 0, 0, 41.09, 'They sat on the porch and talked for hours.', '他们坐在门廊上聊了几个小时。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3817, 4396, 4, '★', 'potent', '强效的', NULL, '通用形容词(性质状态杂项)', 'B2', 0, 0, 41.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3817, 4396, 4, '★', 'potent', '强效的', NULL, '通用形容词(性质状态杂项)', 'B2', 0, 0, 41.09, 'This medicine is potent against the virus.', '这种药对抗病毒很有效。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3818, 4401, 4, '★', 'rash', '疹子、轻率的', NULL, '性格与品性', 'B2', 0, 0, 41.09, 'The rash spread quickly across his arms.', '疹子迅速蔓延到他的双臂上。', 'DeepSeek');
 
@@ -7672,9 +7672,9 @@ INSERT INTO `cet_reranked` VALUES (3821, 4439, 4, NULL, 'trolley', '手推车', 
 
 INSERT INTO `cet_reranked` VALUES (3822, 4440, 4, NULL, 'trunk', '树干', NULL, '通用名词(具体物件杂项)', 'B2', 0, 0, 41.09, 'The trunk of the old tree cracked in the storm.', '那棵老树的树干在暴风雨中裂开了。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3823, 4441, 4, NULL, 'underwear', '内衣', NULL, '外貌、服饰与打扮', 'B2', 0, 0, 41.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3823, 4441, 4, NULL, 'underwear', '内衣', NULL, '外貌、服饰与打扮', 'B2', 0, 0, 41.09, 'She packed clean underwear for the trip.', '她为旅行打包了干净的内衣。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3824, 4450, 4, '★', 'yacht', '游艇', NULL, '交通、运输与车辆', 'B2', 0, 0, 41.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3824, 4450, 4, '★', 'yacht', '游艇', NULL, '交通、运输与车辆', 'B2', 0, 0, 41.09, 'They rented a yacht for the summer holiday.', '他们租了一艘游艇过暑假。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3825, 4451, 4, '★', 'yawn', '呵欠', NULL, '人体部位与生理机能', 'B2', 0, 0, 41.09, 'He gave a loud yawn during the lecture.', '他在听讲座时大声打了个呵欠。', 'DeepSeek');
 
@@ -7688,7 +7688,7 @@ INSERT INTO `cet_reranked` VALUES (3829, 2220, 35, NULL, 'blow', '吹', NULL, '�
 
 INSERT INTO `cet_reranked` VALUES (3830, 2222, 35, NULL, 'creature', '生物', NULL, '生物、动物与植物', 'A2', 0, 0, 40.84, 'precious creatures', '珍贵的动物', '真题 2005·T1');
 
-INSERT INTO `cet_reranked` VALUES (3831, 2226, 35, NULL, 'disagree', '不同意', NULL, '评价、判断与是非标准', 'A2', 0, 0, 40.84, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3831, 2226, 35, NULL, 'disagree', '不同意', NULL, '评价、判断与是非标准', 'A2', 0, 0, 40.84, 'I disagree with your plan for the weekend.', '我不同意你的周末计划。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3832, 2228, 35, NULL, 'gate', '门', NULL, '建筑、房屋与住所', 'A2', 0, 0, 40.84, 'The gate to the garden was left open.', '通往花园的门开着。', 'DeepSeek');
 
@@ -7700,7 +7700,7 @@ INSERT INTO `cet_reranked` VALUES (3835, 2241, 35, NULL, 'smooth', '光滑的、
 
 INSERT INTO `cet_reranked` VALUES (3836, 3860, 7, '★', 'aftermath', '后果', NULL, '成功、失败与结果', NULL, 0, 0, 40.79, 'the aftermath of war', '战争的后果', '真题 2016英二·T4');
 
-INSERT INTO `cet_reranked` VALUES (3837, 3862, 7, '★', 'aristocrat', '贵族', NULL, '人物身份与社会角色', NULL, 0, 0, 40.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3837, 3862, 7, '★', 'aristocrat', '贵族', NULL, '人物身份与社会角色', NULL, 0, 0, 40.79, 'The old aristocrat donated his library to the school.', '那位老贵族把他的藏书捐给了学校。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3838, 3863, 7, '★', 'ascend', '上升', NULL, '移动、运输与位置变化(通用动词)', NULL, 0, 0, 40.79, 'The balloon ascended slowly into the clear sky.', '气球缓缓升入晴朗的天空。', 'DeepSeek');
 
@@ -7708,29 +7708,29 @@ INSERT INTO `cet_reranked` VALUES (3839, 3864, 7, '★', 'ascertain', '确定', 
 
 INSERT INTO `cet_reranked` VALUES (3840, 3867, 7, NULL, 'banner', '旗帜', NULL, '通用名词(具体物件杂项)', NULL, 0, 0, 40.79, 'The protesters carried a large banner through the streets.', '抗议者举着一面大旗帜穿过街道。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3841, 3874, 7, '★', 'buffalo', '水牛', NULL, '生物、动物与植物', NULL, 0, 0, 40.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3841, 3874, 7, '★', 'buffalo', '水牛', NULL, '生物、动物与植物', NULL, 0, 0, 40.79, 'The buffalo drinks water by the river.', '水牛在河边喝水。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3842, 3878, 7, NULL, 'condense', '凝结、浓缩', NULL, '制造、破坏与物理改变', NULL, 0, 0, 40.79, 'Water vapor condenses into droplets when the air cools.', '空气冷却时，水蒸气凝结成小水滴。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3843, 3879, 7, '★', 'consecutive', '连续的', NULL, '顺序、频率与次序', NULL, 0, 0, 40.79, 'The team won three consecutive games last season.', '该队上赛季连续赢了三场比赛。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3844, 3882, 7, '★', 'crunch', '嘎吱作响、关键时刻', NULL, '声音、喊叫与嗓音', NULL, 0, 0, 40.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3844, 3882, 7, '★', 'crunch', '嘎吱作响、关键时刻', NULL, '声音、喊叫与嗓音', NULL, 0, 0, 40.79, 'The snow crunched loudly under our boots.', '雪在我们的靴子下嘎吱作响。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3845, 3886, 7, '★', 'depot', '仓库、车站', NULL, '交通、运输与车辆', NULL, 0, 0, 40.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3845, 3886, 7, '★', 'depot', '仓库、车站', NULL, '交通、运输与车辆', NULL, 0, 0, 40.79, 'The bus depot is near our campus.', '公交车站就在我们校园附近。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3846, 3891, 7, '★', 'directory', '目录', NULL, '通讯、邮政与联络', NULL, 0, 0, 40.79, 'The report lists all files in the directory.', '报告列出了该目录中的所有文件。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3847, 3892, 7, NULL, 'disintegrate', '瓦解、崩溃', NULL, '制造、破坏与物理改变', NULL, 0, 0, 40.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3847, 3892, 7, NULL, 'disintegrate', '瓦解、崩溃', NULL, '制造、破坏与物理改变', NULL, 0, 0, 40.79, 'The old empire began to disintegrate from within.', '这个古老的帝国开始从内部瓦解。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3848, 3900, 7, NULL, 'famine', '饥荒', NULL, '安全、危险与风险', NULL, 0, 0, 40.79, 'The war caused a severe famine across the region.', '战争在该地区引发了严重的饥荒。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3849, 3903, 7, NULL, 'fireman', '消防队员', NULL, '职业与职位', NULL, 0, 0, 40.79, 'The fireman rescued two children from the burning building.', '消防队员从燃烧的大楼中救出了两个孩子。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3850, 3908, 7, '★', 'frantic', '疯狂的', NULL, '情绪与情感', NULL, 0, 0, 40.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3850, 3908, 7, '★', 'frantic', '疯狂的', NULL, '情绪与情感', NULL, 0, 0, 40.79, 'She made a frantic search for her lost keys.', '她疯狂地寻找丢失的钥匙。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3851, 3909, 7, NULL, 'furnace', '炉子', NULL, '工具、器械与设备', NULL, 0, 0, 40.79, 'The furnace heats the entire building in winter.', '冬天，炉子为整栋楼供暖。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3852, 3916, 7, NULL, 'hectare', '公顷', NULL, '形状、尺寸与度量', NULL, 0, 0, 40.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3852, 3916, 7, NULL, 'hectare', '公顷', NULL, '形状、尺寸与度量', NULL, 0, 0, 40.79, 'The farm covers about ten hectares of land.', '这个农场占地约十公顷。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3853, 3917, 7, '★', 'homogeneous', '同类的', NULL, '异同、相似与对比', NULL, 0, 0, 40.79, 'The samples were surprisingly homogeneous in size and shape.', '这些样本在大小和形状上惊人地同类。', 'DeepSeek');
 
@@ -7748,13 +7748,13 @@ INSERT INTO `cet_reranked` VALUES (3859, 3928, 7, NULL, 'memorandum', '备忘录
 
 INSERT INTO `cet_reranked` VALUES (3860, 3932, 7, '★', 'moan', '呻吟、抱怨', NULL, '声音、喊叫与嗓音', NULL, 0, 0, 40.79, 'moan about his work', '抱怨他的工作', '真题 2010英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (3861, 3933, 7, '★', 'monarchy', '君主政体', NULL, '政治、政府与制度', NULL, 0, 0, 40.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3861, 3933, 7, '★', 'monarchy', '君主政体', NULL, '政治、政府与制度', NULL, 0, 0, 40.79, 'The country abolished its monarchy last century.', '这个国家在上个世纪废除了君主政体。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3862, 3934, 7, NULL, 'mop', '拖把', NULL, '房间、家具与家居用品', NULL, 0, 0, 40.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3862, 3934, 7, NULL, 'mop', '拖把', NULL, '房间、家具与家居用品', NULL, 0, 0, 40.79, 'She used a mop to clean the kitchen floor.', '她用拖把清洁厨房地板。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3863, 3941, 7, NULL, 'panda', '熊猫', NULL, '生物、动物与植物', NULL, 0, 0, 40.79, 'The panda is a symbol of wildlife conservation.', '熊猫是野生动物保护的象征。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3864, 3943, 7, NULL, 'pessimism', '悲观', NULL, '心理态度与欲望', NULL, 0, 0, 40.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3864, 3943, 7, NULL, 'pessimism', '悲观', NULL, '心理态度与欲望', NULL, 0, 0, 40.79, 'His pessimism about the exam made everyone nervous.', '他对考试的悲观态度让大家都很紧张。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3865, 3945, 7, '★', 'poke', '戳、刺', NULL, '手部动作', NULL, 0, 0, 40.79, 'She used a stick to poke the fire.', '她用一根棍子拨弄火堆。', 'DeepSeek');
 
@@ -7776,9 +7776,9 @@ INSERT INTO `cet_reranked` VALUES (3873, 3968, 7, '★', 'snatch', '抢夺、抓
 
 INSERT INTO `cet_reranked` VALUES (3874, 3977, 7, NULL, 'textile', '纺织品', NULL, '材料、原料与物质', NULL, 0, 0, 40.79, 'a textile designer', '纺织品设计师', '真题 2013英二·T1');
 
-INSERT INTO `cet_reranked` VALUES (3875, 3980, 7, '★', 'ultra', '超', NULL, '数量、程度与范围', NULL, 0, 0, 40.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3875, 3980, 7, '★', 'ultra', '超', NULL, '数量、程度与范围', NULL, 0, 0, 40.79, 'This ultra thin laptop fits easily in my bag.', '这台超薄笔记本电脑很容易放进我的包里。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3876, 3982, 7, '★', 'unveil', '公布', NULL, '声称、承认、否认与承诺', NULL, 0, 0, 40.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3876, 3982, 7, '★', 'unveil', '公布', NULL, '声称、承认、否认与承诺', NULL, 0, 0, 40.79, 'The school will unveil its new plan tomorrow.', '学校明天将公布新计划。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3877, 3984, 7, NULL, 'vacuum', '真空', NULL, '物理、化学与实验', NULL, 0, 0, 40.79, 'vacuum-packed foods', '真空包装的食品', '真题 2010英一·T4');
 
@@ -7876,7 +7876,7 @@ INSERT INTO `cet_reranked` VALUES (3923, 3426, 11, NULL, 'ferry', '渡船', NULL
 
 INSERT INTO `cet_reranked` VALUES (3924, 3427, 11, NULL, 'flavor', '风味', 'flavour', '食物、饮料与饮食', 'B1', 0, 0, 39.85, 'The local flavor of the dish attracts many tourists.', '这道菜的地方风味吸引了许多游客。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3925, 3437, 11, NULL, 'irregular', '不规则的', NULL, '难易、简繁与可能性', 'B1', 0, 0, 39.85, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3925, 3437, 11, NULL, 'irregular', '不规则的', NULL, '难易、简繁与可能性', 'B1', 0, 0, 39.85, 'His heartbeat became irregular after the long run.', '长跑之后，他的心跳变得不规律了。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3926, 3440, 11, NULL, 'lamb', '羔羊', NULL, '生物、动物与植物', 'B1', 0, 0, 39.85, 'The farmer raised a lamb for the winter market.', '农民养了一只羔羊，准备冬季上市。', 'DeepSeek');
 
@@ -7886,7 +7886,7 @@ INSERT INTO `cet_reranked` VALUES (3928, 3456, 11, NULL, 'port', '港口', NULL,
 
 INSERT INTO `cet_reranked` VALUES (3929, 3458, 11, NULL, 'pregnant', '怀孕的', NULL, '生命阶段与生老病死', 'B1', 0, 0, 39.85, 'a pregnant mother', '一个怀孕的妈妈', '真题 2011英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (3930, 3464, 11, NULL, 'runway', '跑道', NULL, '交通、运输与车辆', 'B1', 0, 0, 39.85, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3930, 3464, 11, NULL, 'runway', '跑道', NULL, '交通、运输与车辆', 'B1', 0, 0, 39.85, 'The plane is waiting on the runway.', '飞机正在跑道上等待。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3931, 3466, 11, NULL, 'sand', '沙', NULL, '土地、地形与自然资源', 'B1', 0, 0, 39.85, 'The children played happily in the warm sand.', '孩子们在温暖的沙子里快乐地玩耍。', 'DeepSeek');
 
@@ -7906,7 +7906,7 @@ INSERT INTO `cet_reranked` VALUES (3938, 2329, 31, NULL, 'adventure', '冒险', 
 
 INSERT INTO `cet_reranked` VALUES (3939, 1831, 51, NULL, 'angry', '生气的', NULL, '情绪与情感', 'A1', 0, 0, 39.51, 'Many residents are angry about the sudden rise in rent.', '许多居民对租金突然上涨感到生气。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3940, 3992, 6, '★', 'autobiography', '自传', NULL, '书籍、文献与图书馆', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3940, 3992, 6, '★', 'autobiography', '自传', NULL, '书籍、文献与图书馆', NULL, 0, 0, 39.46, 'She published her autobiography last year.', '她去年出版了她的自传。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3941, 3993, 6, NULL, 'avert', '避免', NULL, '帮助、阻碍与影响', NULL, 0, 0, 39.46, 'Quick action can avert a serious economic crisis.', '迅速行动可以避免一场严重的经济危机。', 'DeepSeek');
 
@@ -7916,23 +7916,23 @@ INSERT INTO `cet_reranked` VALUES (3943, 4000, 6, NULL, 'briefcase', '公文包'
 
 INSERT INTO `cet_reranked` VALUES (3944, 4002, 6, NULL, 'brutal', '野蛮的', NULL, '缺点、问题与负面评价', NULL, 0, 0, 39.46, 'The brutal treatment of workers sparked widespread public outrage.', '对工人的野蛮对待引发了广泛的公众愤怒。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3945, 4008, 6, '★', 'chapel', '小礼拜堂', NULL, '宗教、信仰与仪式', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3945, 4008, 6, '★', 'chapel', '小礼拜堂', NULL, '宗教、信仰与仪式', NULL, 0, 0, 39.46, 'The old chapel stands beside the library.', '那座古老的小礼拜堂坐落在图书馆旁边。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3946, 4009, 6, '★', 'chronicle', '记录', NULL, '历史、传统与文化', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3946, 4009, 6, '★', 'chronicle', '记录', NULL, '历史、传统与文化', NULL, 0, 0, 39.46, 'The diary chronicles her daily life in college.', '这本日记记录了她的大学生活。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3947, 4010, 6, NULL, 'cigar', '雪茄烟', NULL, '通用名词(具体物件杂项)', NULL, 0, 0, 39.46, 'He relaxed on the porch, smoking a fine cigar.', '他在门廊上放松，抽着一支上好的雪茄。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3948, 4016, 6, '★', 'convene', '召集', NULL, '合作、分享与联合', NULL, 0, 0, 39.46, 'The committee will convene a meeting to discuss the budget.', '委员会将召集会议讨论预算。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3949, 4018, 6, '★', 'cram', '塞满', NULL, '制造、破坏与物理改变', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3949, 4018, 6, '★', 'cram', '塞满', NULL, '制造、破坏与物理改变', NULL, 0, 0, 39.46, 'She crammed all her books into one bag.', '她把所有的书都塞进了一个包里。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3950, 4021, 6, '★', 'diesel', '柴油、柴油机', NULL, '能源、燃料与电力', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3950, 4021, 6, '★', 'diesel', '柴油、柴油机', NULL, '能源、燃料与电力', NULL, 0, 0, 39.46, 'The truck runs on diesel fuel.', '这辆卡车使用柴油。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3951, 4023, 6, '★', 'discern', '辨别', NULL, '感官动作与感知', NULL, 0, 0, 39.46, 'discern the size and shape', '看出尺码与形状', '真题 2012英二·T4');
 
-INSERT INTO `cet_reranked` VALUES (3952, 4028, 6, '★', 'enact', '实行、扮演', NULL, '法律、法规与司法', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3952, 4028, 6, '★', 'enact', '实行、扮演', NULL, '法律、法规与司法', NULL, 0, 0, 39.46, 'The school will enact a new policy next month.', '学校下个月将实行一项新政策。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3953, 4030, 6, '★', 'equate', '等同', NULL, '异同、相似与对比', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3953, 4030, 6, '★', 'equate', '等同', NULL, '异同、相似与对比', NULL, 0, 0, 39.46, 'People often equate success with money.', '人们常把成功等同于金钱。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3954, 4033, 6, NULL, 'expend', '花费', NULL, '金钱、银行与金融', NULL, 0, 0, 39.46, 'Governments expend huge sums on public education.', '政府在公共教育上花费巨额资金。', 'DeepSeek');
 
@@ -7940,11 +7940,11 @@ INSERT INTO `cet_reranked` VALUES (3955, 4036, 6, '★', 'frown', '皱眉', NULL
 
 INSERT INTO `cet_reranked` VALUES (3956, 4037, 6, '★', 'futile', '无用的', NULL, '缺点、问题与负面评价', NULL, 0, 0, 39.46, 'Efforts to reverse the trend proved futile.', '扭转这一趋势的努力被证明是徒劳的。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3957, 4041, 6, NULL, 'haze', '薄雾', NULL, '天气、气候与自然现象', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3957, 4041, 6, NULL, 'haze', '薄雾', NULL, '天气、气候与自然现象', NULL, 0, 0, 39.46, 'A light haze covered the campus this morning.', '今天早晨，一层薄雾笼罩着校园。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3958, 4043, 6, '★', 'heave', '起伏、举、扔', NULL, '手部动作', NULL, 0, 0, 39.46, 'The ship heaved violently in the stormy sea.', '船在暴风雨的海面上剧烈起伏。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3959, 4046, 6, NULL, 'homeland', '祖国', NULL, '国家、民族与地区', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3959, 4046, 6, NULL, 'homeland', '祖国', NULL, '国家、民族与地区', NULL, 0, 0, 39.46, 'He returned to his homeland after years abroad.', '他在国外多年后回到了祖国。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3960, 4049, 6, NULL, 'inland', '内陆', NULL, '国家、民族与地区', NULL, 0, 0, 39.46, 'Inland regions often lack access to major ports.', '内陆地区往往难以利用主要港口。', 'DeepSeek');
 
@@ -7954,7 +7954,7 @@ INSERT INTO `cet_reranked` VALUES (3962, 4052, 6, NULL, 'invaluable', '无价的
 
 INSERT INTO `cet_reranked` VALUES (3963, 4053, 6, '★', 'inventory', '详细目录、清点', NULL, '贸易、市场与买卖', NULL, 0, 0, 39.46, 'inventory control', '库存管理', '真题 2013英一·T1');
 
-INSERT INTO `cet_reranked` VALUES (3964, 4055, 6, NULL, 'jetlag', '倒时差', NULL, '天气、气候与自然现象', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3964, 4055, 6, NULL, 'jetlag', '倒时差', NULL, '天气、气候与自然现象', NULL, 0, 0, 39.46, 'Jetlag makes me sleepy during morning classes.', '倒时差让我上午上课时昏昏欲睡。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3965, 4058, 6, '★', 'latitude', '纬度', NULL, '天文、地理与宇宙', NULL, 0, 0, 39.46, 'The latitude of this city affects its climate greatly.', '这座城市的纬度对其气候影响很大。', 'DeepSeek');
 
@@ -7962,11 +7962,11 @@ INSERT INTO `cet_reranked` VALUES (3966, 4059, 6, '★', 'layman', '门外汉', 
 
 INSERT INTO `cet_reranked` VALUES (3967, 4060, 6, NULL, 'liquor', '酒', NULL, '食物、饮料与饮食', NULL, 0, 0, 39.46, 'The sale of liquor is strictly regulated by law.', '酒类销售受到法律的严格管制。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3968, 4062, 6, '★', 'maritime', '海的', NULL, '水、海洋与河流', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3968, 4062, 6, '★', 'maritime', '海的', NULL, '水、海洋与河流', NULL, 0, 0, 39.46, 'The maritime climate keeps the island cool in summer.', '海洋性气候使这个岛屿在夏天保持凉爽。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3969, 4064, 6, NULL, 'metro', '地铁', NULL, '交通、运输与车辆', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3969, 4064, 6, NULL, 'metro', '地铁', NULL, '交通、运输与车辆', NULL, 0, 0, 39.46, 'She takes the metro to school every morning.', '她每天早上坐地铁去学校。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3970, 4065, 6, '★', 'mobilize', '动员', NULL, '军事、战争与武器', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3970, 4065, 6, '★', 'mobilize', '动员', NULL, '军事、战争与武器', NULL, 0, 0, 39.46, 'The teacher mobilized students to clean the campus.', '老师动员学生打扫校园。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3971, 4066, 6, NULL, 'motel', '汽车旅馆', NULL, '建筑、房屋与住所', NULL, 0, 0, 39.46, 'choose a motel', '选择一家汽车旅馆', '真题 2022英二·T3');
 
@@ -7974,11 +7974,11 @@ INSERT INTO `cet_reranked` VALUES (3972, 4067, 6, '★', 'mute', '沉默的、�
 
 INSERT INTO `cet_reranked` VALUES (3973, 4070, 6, NULL, 'odor', '气味', 'odour', '感官动作与感知', NULL, 0, 0, 39.46, 'The chemical plant released a strong odor into the air.', '化工厂向空气中排放了一股强烈的气味。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3974, 4073, 6, '★', 'ordeal', '磨难', NULL, '事件、事情与经历', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3974, 4073, 6, '★', 'ordeal', '磨难', NULL, '事件、事情与经历', NULL, 0, 0, 39.46, 'The long exam was a real ordeal for students.', '这场漫长的考试对学生来说真是一场磨难。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3975, 4074, 6, '★', 'pact', '协定', NULL, '外交、国际关系与条约', NULL, 0, 0, 39.46, 'The two nations signed a pact to reduce emissions.', '两国签署了一项减少排放的协定。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3976, 4076, 6, NULL, 'peril', '危险', NULL, '安全、危险与风险', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3976, 4076, 6, NULL, 'peril', '危险', NULL, '安全、危险与风险', NULL, 0, 0, 39.46, 'The icy road poses a real peril to drivers.', '结冰的路面对司机构成真正的危险。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3977, 4077, 6, NULL, 'persevere', '坚持', NULL, '意志、决心与习惯', NULL, 0, 0, 39.46, 'Successful researchers persevere despite repeated experimental failures.', '成功的研究者尽管屡遭实验失败仍坚持不懈。', 'DeepSeek');
 
@@ -7986,11 +7986,11 @@ INSERT INTO `cet_reranked` VALUES (3978, 4079, 6, NULL, 'plough', '犁', 'plow',
 
 INSERT INTO `cet_reranked` VALUES (3979, 4081, 6, NULL, 'preface', '前言', NULL, '书籍、文献与图书馆', NULL, 0, 0, 39.46, 'a fine preface', '一篇精彩的前言', '真题 2005·T2');
 
-INSERT INTO `cet_reranked` VALUES (3980, 4087, 6, '★', 'ranch', '牧场', NULL, '农业、种植与畜牧', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3980, 4087, 6, '★', 'ranch', '牧场', NULL, '农业、种植与畜牧', NULL, 0, 0, 39.46, 'My uncle runs a large ranch in Texas.', '我叔叔在德克萨斯经营一个大牧场。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3981, 4092, 6, NULL, 'reside', '居住', NULL, '建筑、房屋与住所', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3981, 4092, 6, NULL, 'reside', '居住', NULL, '建筑、房屋与住所', NULL, 0, 0, 39.46, 'Many students reside on campus during the semester.', '许多学生学期期间住在校内。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3982, 4094, 6, '★', 'rigor', '严格、严密', NULL, '品质、性质与抽象状态', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3982, 4094, 6, '★', 'rigor', '严格、严密', NULL, '品质、性质与抽象状态', NULL, 0, 0, 39.46, 'The rigor of the experiment impressed all the students.', '实验的严密性给所有学生留下了深刻印象。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3983, 4096, 6, '★', 'rust', '生锈', NULL, '制造、破坏与物理改变', NULL, 0, 0, 39.46, 'Salt water can make iron tools rust quickly.', '盐水会使铁制工具迅速生锈。', 'DeepSeek');
 
@@ -8000,7 +8000,7 @@ INSERT INTO `cet_reranked` VALUES (3985, 4103, 6, '★', 'slum', '贫民窟', NU
 
 INSERT INTO `cet_reranked` VALUES (3986, 4107, 6, NULL, 'stale', '陈腐的、不新鲜的', NULL, '缺点、问题与负面评价', NULL, 0, 0, 39.46, 'The debate relies on stale ideas and outdated data.', '这场辩论依赖陈腐的观念和过时的数据。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3987, 4109, 6, '★', 'stark', '鲜明的、完全', NULL, '通用形容词(性质状态杂项)', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3987, 4109, 6, '★', 'stark', '鲜明的、完全', NULL, '通用形容词(性质状态杂项)', NULL, 0, 0, 39.46, 'The report shows a stark difference between the two groups.', '报告显示两组之间存在鲜明的差异。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3988, 4110, 6, '★', 'steward', '管家、管理', NULL, '职业与职位', NULL, 0, 0, 39.46, 'the chief steward', '主要负责人', '真题 2005·T2');
 
@@ -8008,13 +8008,13 @@ INSERT INTO `cet_reranked` VALUES (3989, 4114, 6, '★', 'submerge', '潜入水�
 
 INSERT INTO `cet_reranked` VALUES (3990, 4115, 6, '★', 'suite', '套房', NULL, '房间、家具与家居用品', NULL, 0, 0, 39.46, 'travel with a suite of eleven', '带着11 名随从一起旅行', '真题 2007·T4');
 
-INSERT INTO `cet_reranked` VALUES (3991, 4118, 6, NULL, 'swipe', '滑动、猛打', NULL, '手部动作', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3991, 4118, 6, NULL, 'swipe', '滑动、猛打', NULL, '手部动作', NULL, 0, 0, 39.46, 'She swiped her card to enter the library.', '她刷卡进入图书馆。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3992, 4119, 6, '★', 'tilt', '倾斜', NULL, '移动、运输与位置变化(通用动词)', NULL, 0, 0, 39.46, 'The tower began to tilt slowly to the left.', '这座塔开始慢慢向左倾斜。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3993, 4122, 6, NULL, 'trademark', '商标', NULL, '贸易、市场与买卖', NULL, 0, 0, 39.46, 'The company registered its trademark in several countries.', '该公司在多个国家注册了商标。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (3994, 4123, 6, '★', 'trickle', '细流', NULL, '水、海洋与河流', NULL, 0, 0, 39.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (3994, 4123, 6, '★', 'trickle', '细流', NULL, '水、海洋与河流', NULL, 0, 0, 39.46, 'A trickle of water ran down the rock.', '一股细流顺着岩石流下。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (3995, 4127, 6, NULL, 'veto', '否决', NULL, '声称、承认、否认与承诺', NULL, 0, 0, 39.46, 'The president may veto the new tax bill.', '总统可能会否决这项新税收法案。', 'DeepSeek');
 
@@ -8036,7 +8036,7 @@ INSERT INTO `cet_reranked` VALUES (4003, 1878, 49, NULL, 'horse', '马', NULL, '
 
 INSERT INTO `cet_reranked` VALUES (4004, 1882, 49, NULL, 'pool', '池塘', NULL, '水、海洋与河流', 'A1', 0, 0, 39.12, 'The pool in the garden attracts many birds.', '花园里的池塘吸引了许多鸟。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4005, 2415, 29, NULL, 'grandchild', '孙子、孙女', NULL, '家庭与亲属关系', 'A2', 0, 0, 39.01, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4005, 2415, 29, NULL, 'grandchild', '孙子、孙女', NULL, '家庭与亲属关系', 'A2', 0, 0, 39.01, 'She visits her grandchild every weekend.', '她每个周末都去看望她的孙子。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4006, 2431, 29, NULL, 'somebody', '某人', NULL, '数词、代词与限定词', 'A2', 0, 0, 39.01, 'Somebody must take responsibility for the serious mistake.', '必须有人为这个严重错误承担责任。', 'DeepSeek');
 
@@ -8070,7 +8070,7 @@ INSERT INTO `cet_reranked` VALUES (4020, 3567, 10, NULL, 'orchestra', '管弦乐
 
 INSERT INTO `cet_reranked` VALUES (4021, 3574, 10, '★', 'pottery', '陶器', NULL, '材料、原料与物质', 'B1', 0, 0, 38.98, 'Ancient pottery reveals the daily life of early farmers.', '古代陶器揭示了早期农民的日常生活。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4022, 3576, 10, NULL, 'quake', '颤抖', NULL, '走、跑、跳与身体移动', 'B1', 0, 0, 38.98, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4022, 3576, 10, NULL, 'quake', '颤抖', NULL, '走、跑、跳与身体移动', 'B1', 0, 0, 38.98, 'She began to quake with fear.', '她开始害怕得发抖。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4023, 3587, 10, NULL, 'southeast', '东南', NULL, '道路、路线与方向', 'B1', 0, 0, 38.98, 'The southeast region has seen rapid economic growth.', '东南地区经济增长迅速。', 'DeepSeek');
 
@@ -8096,27 +8096,27 @@ INSERT INTO `cet_reranked` VALUES (4033, 1906, 48, NULL, 'soccer', '足球', NUL
 
 INSERT INTO `cet_reranked` VALUES (4034, 1908, 48, NULL, 'taxi', '出租车', NULL, '交通、运输与车辆', 'A1', 0, 0, 38.92, 'The taxi arrived promptly at the station.', '出租车准时到达了车站。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4035, 4459, 3, '★', 'animate', '有生命的、使有生气', NULL, '生物、动物与植物', 'B2', 0, 0, 38.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4035, 4459, 3, '★', 'animate', '有生命的、使有生气', NULL, '生物、动物与植物', 'B2', 0, 0, 38.86, 'The teacher\'s stories animate the quiet classroom.', '老师的故事让安静的教室充满生气。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4036, 4462, 3, '★', 'arch', '拱', NULL, '建筑、房屋与住所', 'B2', 0, 0, 38.86, 'The bridge features a stone arch.', '这座桥有一个石拱。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4037, 4464, 3, NULL, 'backup', '后备', NULL, '帮助、阻碍与影响', 'B2', 0, 0, 38.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4037, 4464, 3, NULL, 'backup', '后备', NULL, '帮助、阻碍与影响', 'B2', 0, 0, 38.86, 'Always keep a backup plan for your project.', '始终为你的项目保留一个后备计划。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4038, 4470, 3, '★', 'benevolent', '仁慈的', NULL, '优点、美德与正面评价', 'B2', 0, 0, 38.86, 'The benevolent policy improved workers\' lives.', '这项仁慈的政策改善了工人的生活。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4039, 4471, 3, NULL, 'berry', '浆果', NULL, '生物、动物与植物', 'B2', 0, 0, 38.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4039, 4471, 3, NULL, 'berry', '浆果', NULL, '生物、动物与植物', 'B2', 0, 0, 38.86, 'The bird ate a red berry from the tree.', '那只鸟从树上吃了一颗红色浆果。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4040, 4474, 3, '★', 'blush', '脸红', NULL, '情绪与情感', 'B2', 0, 0, 38.86, 'She blushed when the teacher praised her in class.', '老师在课堂上表扬她时，她脸红了。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4041, 4486, 3, '★', 'commemorate', '纪念', NULL, '记忆、注意与心智感知', 'B2', 0, 0, 38.86, 'The museum was built to commemorate the famous scientist.', '这座博物馆是为纪念这位著名科学家而建的。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4042, 4493, 3, NULL, 'desktop', '桌面', NULL, '计算机、软件与互联网', 'B2', 0, 0, 38.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4042, 4493, 3, NULL, 'desktop', '桌面', NULL, '计算机、软件与互联网', 'B2', 0, 0, 38.86, 'My desktop is covered with books and notes.', '我的桌面上堆满了书和笔记。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4043, 4499, 3, NULL, 'dumb', '愚蠢的', NULL, '声音、喊叫与嗓音', 'B2', 0, 0, 38.86, 'a pretty dumb thing', '一件很愚蠢的事', '真题 2011英一·T4');
 
 INSERT INTO `cet_reranked` VALUES (4044, 4507, 3, '★', 'exquisite', '精致的', NULL, '优点、美德与正面评价', 'B2', 0, 0, 38.86, 'The museum displays exquisite ancient jewelry from Asia.', '博物馆展出了来自亚洲的精致古代珠宝。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4045, 4511, 3, '★', 'flutter', '飘动、颤动', NULL, '移动、运输与位置变化(通用动词)', 'B2', 0, 0, 38.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4045, 4511, 3, '★', 'flutter', '飘动、颤动', NULL, '移动、运输与位置变化(通用动词)', 'B2', 0, 0, 38.86, 'The flag flutters gently in the morning breeze.', '旗帜在晨风中轻轻飘动。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4046, 4527, 3, '★', 'herb', '药草', NULL, '生物、动物与植物', 'B2', 0, 0, 38.86, 'Ancient healers often used this herb to treat fevers.', '古代医者常用这种药草治疗发热。', 'DeepSeek');
 
@@ -8126,11 +8126,11 @@ INSERT INTO `cet_reranked` VALUES (4048, 4532, 3, '★', 'icon', '偶像、图�
 
 INSERT INTO `cet_reranked` VALUES (4049, 4539, 3, '★', 'liner', '班轮', NULL, '交通、运输与车辆', 'B2', 0, 0, 38.86, 'The liner carries thousands of containers across the ocean.', '这艘班轮载着数千个集装箱横渡大洋。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4050, 4541, 3, '★', 'mansion', '大厦', NULL, '建筑、房屋与住所', 'B2', 0, 0, 38.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4050, 4541, 3, '★', 'mansion', '大厦', NULL, '建筑、房屋与住所', 'B2', 0, 0, 38.86, 'The old mansion stands near our campus.', '那座古老的大厦矗立在我们校园附近。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4051, 4544, 3, '★', 'massacre', '大屠杀', NULL, '犯罪、惩罚与监狱', 'B2', 0, 0, 38.86, 'the massacre of innocents', '对无辜者的屠杀( 滥杀无辜)', '真题 2006·T4');
 
-INSERT INTO `cet_reranked` VALUES (4052, 4547, 3, NULL, 'mechanize', '使机械化', NULL, '工业、制造与工厂', 'B2', 0, 0, 38.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4052, 4547, 3, NULL, 'mechanize', '使机械化', NULL, '工业、制造与工厂', 'B2', 0, 0, 38.86, 'The factory mechanized its assembly line last year.', '这家工厂去年使装配线机械化了。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4053, 4548, 3, '★', 'melody', '旋律', NULL, '艺术、音乐与美术', 'B2', 0, 0, 38.86, 'The melody of the song stayed in my mind.', '这首歌的旋律一直留在我的脑海里。', 'DeepSeek');
 
@@ -8152,7 +8152,7 @@ INSERT INTO `cet_reranked` VALUES (4061, 4574, 3, NULL, 'pirate', '海盗', NULL
 
 INSERT INTO `cet_reranked` VALUES (4062, 4587, 3, NULL, 'rib', '肋骨', NULL, '人体部位与生理机能', 'B2', 0, 0, 38.86, 'The impact fractured two ribs on his left side.', '撞击导致他左侧两根肋骨骨折。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4063, 4590, 3, '★', 'sanitation', '卫生设备', NULL, '健康、疾病与医疗', 'B2', 0, 0, 38.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4063, 4590, 3, '★', 'sanitation', '卫生设备', NULL, '健康、疾病与医疗', 'B2', 0, 0, 38.86, 'The school improved its sanitation last year.', '学校去年改善了卫生设备。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4064, 4592, 3, NULL, 'scar', '疤痕', NULL, '健康、疾病与医疗', 'B2', 0, 0, 38.86, 'The scar on his arm gradually faded.', '他手臂上的疤痕逐渐消退了。', 'DeepSeek');
 
@@ -8160,13 +8160,13 @@ INSERT INTO `cet_reranked` VALUES (4065, 4596, 3, '★', 'slam', '满贯', NULL,
 
 INSERT INTO `cet_reranked` VALUES (4066, 4598, 3, '★', 'solo', '独奏', NULL, '艺术、音乐与美术', 'B2', 0, 0, 38.86, 'She performed a solo on the piano at the concert.', '她在音乐会上表演了一段钢琴独奏。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4067, 4603, 3, '★', 'strangle', '勒死', NULL, '犯罪、惩罚与监狱', 'B2', 0, 0, 38.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4067, 4603, 3, '★', 'strangle', '勒死', NULL, '犯罪、惩罚与监狱', 'B2', 0, 0, 38.86, 'The killer tried to strangle his victim.', '凶手试图勒死他的受害者。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4068, 4606, 3, '★', 'tan', '棕褐色、晒黑', NULL, '颜色、外观与视觉特征', 'B2', 0, 0, 38.86, 'His skin turned tan after a summer at the beach.', '在海滩度过一个夏天后，他的皮肤晒成了棕褐色。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4069, 4612, 3, '★', 'trophy', '奖杯、战利品', NULL, '体育、运动与竞赛', 'B2', 0, 0, 38.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4069, 4612, 3, '★', 'trophy', '奖杯、战利品', NULL, '体育、运动与竞赛', 'B2', 0, 0, 38.86, 'She proudly displayed her trophy on the shelf.', '她自豪地把奖杯摆在架子上。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4070, 4617, 3, NULL, 'vigor', '活力', NULL, '品质、性质与抽象状态', 'B2', 0, 0, 38.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4070, 4617, 3, NULL, 'vigor', '活力', NULL, '品质、性质与抽象状态', 'B2', 0, 0, 38.86, 'Morning exercise fills students with energy and vigor.', '晨练让学生充满能量与活力。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4071, 4622, 3, NULL, 'waterproof', '防水材料', NULL, '通用形容词(性质状态杂项)', 'B2', 0, 0, 38.86, 'The jacket is made of waterproof.', '这件夹克由防水材料制成。', 'DeepSeek');
 
@@ -8208,7 +8208,7 @@ INSERT INTO `cet_reranked` VALUES (4089, 2005, 44, NULL, 'tooth', '牙齿', NULL
 
 INSERT INTO `cet_reranked` VALUES (4090, 2007, 44, NULL, 'yesterday', '昨天', NULL, '时间、日期与时期', 'A1', 0, 0, 38.07, 'The report released yesterday highlights rising economic risks.', '昨天发布的报告强调了不断上升的经济风险。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4091, 3625, 9, '★', 'bishop', '主教', NULL, '宗教、信仰与仪式', 'B1', 0, 0, 38.03, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4091, 3625, 9, '★', 'bishop', '主教', NULL, '宗教、信仰与仪式', 'B1', 0, 0, 38.03, 'The bishop visited our school yesterday.', '主教昨天参观了我们学校。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4092, 3630, 9, NULL, 'bump', '碰撞、肿块', NULL, '移动、运输与位置变化(通用动词)', 'B1', 0, 0, 38.03, 'The car bumped into a tree and stopped.', '汽车撞到一棵树上停了下来。', 'DeepSeek');
 
@@ -8232,9 +8232,9 @@ INSERT INTO `cet_reranked` VALUES (4101, 3699, 9, NULL, 'purse', '钱包', NULL,
 
 INSERT INTO `cet_reranked` VALUES (4102, 3704, 9, '★', 'sacred', '神圣的', NULL, '宗教、信仰与仪式', 'B1', 0, 0, 38.03, 'a sacred temple', '一座神圣的庙宇( 神殿)', '真题 2016英二·T1');
 
-INSERT INTO `cet_reranked` VALUES (4103, 3709, 9, NULL, 'souvenir', '纪念品', NULL, '贸易、市场与买卖', 'B1', 0, 0, 38.03, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4103, 3709, 9, NULL, 'souvenir', '纪念品', NULL, '贸易、市场与买卖', 'B1', 0, 0, 38.03, 'She bought a souvenir for her parents.', '她给父母买了一件纪念品。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4104, 3716, 9, NULL, 'teller', '出纳员', NULL, '职业与职位', 'B1', 0, 0, 38.03, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4104, 3716, 9, NULL, 'teller', '出纳员', NULL, '职业与职位', 'B1', 0, 0, 38.03, 'The bank teller counted the cash carefully.', '银行出纳员仔细地数了现金。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4105, 3719, 9, NULL, 'tick', '滴答声、蜱虫、一会儿、打勾', NULL, '声音、喊叫与嗓音', 'B1', 0, 0, 38.03, 'The clock\'s tick echoed through the silent laboratory.', '时钟的滴答声在寂静的实验室里回荡。', 'DeepSeek');
 
@@ -8244,11 +8244,11 @@ INSERT INTO `cet_reranked` VALUES (4107, 2547, 26, NULL, 'wine', '酒', NULL, '�
 
 INSERT INTO `cet_reranked` VALUES (4108, 4133, 5, '★', 'abide', '遵守', NULL, '领导、权力与服从', NULL, 0, 0, 37.92, 'All members must abide by the new rules.', '所有成员都必须遵守新规定。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4109, 4134, 5, NULL, 'ace', '王牌、（网球）发球得分', NULL, '体育、运动与竞赛', NULL, 0, 0, 37.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4109, 4134, 5, NULL, 'ace', '王牌、（网球）发球得分', NULL, '体育、运动与竞赛', NULL, 0, 0, 37.92, 'He served an ace to win the match.', '他发球直接得分，赢得了比赛。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4110, 4139, 5, NULL, 'ashore', '上岸', NULL, '副词(方式/时间/程度)', NULL, 0, 0, 37.92, 'The rescued sailors finally came ashore after the storm.', '获救的水手们在风暴过后终于上岸了。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4111, 4140, 5, '★', 'assortment', '什锦', NULL, '整体、部分与组成', NULL, 0, 0, 37.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4111, 4140, 5, '★', 'assortment', '什锦', NULL, '整体、部分与组成', NULL, 0, 0, 37.92, 'The gift box contains an assortment of chocolates.', '这个礼盒里装有什锦巧克力。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4112, 4142, 5, NULL, 'bail', '保释', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 37.92, 'The judge refused to grant bail to the suspect.', '法官拒绝批准该嫌疑人的保释。', 'DeepSeek');
 
@@ -8256,11 +8256,11 @@ INSERT INTO `cet_reranked` VALUES (4113, 4147, 5, '★', 'bolster', '支持', NU
 
 INSERT INTO `cet_reranked` VALUES (4114, 4149, 5, NULL, 'cement', '水泥', NULL, '材料、原料与物质', NULL, 0, 0, 37.92, 'cement relations between the two nations', '巩固两国的关系', '真题 2014英一·T3');
 
-INSERT INTO `cet_reranked` VALUES (4115, 4152, 5, NULL, 'cholesterol', '胆固醇', NULL, '材料、原料与物质', NULL, 0, 0, 37.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4115, 4152, 5, NULL, 'cholesterol', '胆固醇', NULL, '材料、原料与物质', NULL, 0, 0, 37.92, 'High cholesterol can harm your heart.', '高胆固醇会损害你的心脏。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4116, 4153, 5, NULL, 'claw', '爪', NULL, '生物、动物与植物', NULL, 0, 0, 37.92, 'The eagle caught its prey with sharp claws.', '老鹰用锋利的爪子抓住了猎物。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4117, 4159, 5, NULL, 'cosmos', '宇宙', NULL, '天文、地理与宇宙', NULL, 0, 0, 37.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4117, 4159, 5, NULL, 'cosmos', '宇宙', NULL, '天文、地理与宇宙', NULL, 0, 0, 37.92, 'Scientists study the cosmos with powerful telescopes.', '科学家用强大的望远镜研究宇宙。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4118, 4161, 5, NULL, 'crane', '起重机', NULL, '工具、器械与设备', NULL, 0, 0, 37.92, 'The crane lifted the heavy steel beams easily.', '起重机轻松地吊起了沉重的钢梁。', 'DeepSeek');
 
@@ -8268,31 +8268,31 @@ INSERT INTO `cet_reranked` VALUES (4119, 4164, 5, '★', 'crust', '外壳', NULL
 
 INSERT INTO `cet_reranked` VALUES (4120, 4166, 5, '★', 'culminate', '达到高潮、结束', NULL, '开始、结束与持续', NULL, 0, 0, 37.92, 'The campaign culminated in a decisive victory.', '这场运动以决定性胜利告终。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4121, 4167, 5, '★', 'cult', '邪教、狂热崇拜', NULL, '宗教、信仰与仪式', NULL, 0, 0, 37.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4121, 4167, 5, '★', 'cult', '邪教、狂热崇拜', NULL, '宗教、信仰与仪式', NULL, 0, 0, 37.92, 'The cult attracted many young followers online.', '这个邪教在网上吸引了许多年轻信徒。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4122, 4171, 5, '★', 'derail', '脱轨、阻碍', NULL, '交通、运输与车辆', NULL, 0, 0, 37.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4122, 4171, 5, '★', 'derail', '脱轨、阻碍', NULL, '交通、运输与车辆', NULL, 0, 0, 37.92, 'Heavy snow derailed the morning train schedule.', '大雪打乱了早班列车的时刻表。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4123, 4172, 5, '★', 'deter', '阻止', NULL, '帮助、阻碍与影响', NULL, 0, 0, 37.92, 'Strict laws can deter illegal logging in forests.', '严格的法律能阻止森林中的非法伐木行为。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4124, 4175, 5, '★', 'dismantle', '拆除', NULL, '制造、破坏与物理改变', NULL, 0, 0, 37.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4124, 4175, 5, '★', 'dismantle', '拆除', NULL, '制造、破坏与物理改变', NULL, 0, 0, 37.92, 'Workers dismantled the old library building last week.', '工人们上周拆除了旧的图书馆大楼。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4125, 4177, 5, '★', 'dissent', '异议', NULL, '信念、观点与哲学思想', NULL, 0, 0, 37.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4125, 4177, 5, '★', 'dissent', '异议', NULL, '信念、观点与哲学思想', NULL, 0, 0, 37.92, 'Several students expressed dissent during the class meeting.', '几名学生在上课讨论时表达了异议。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4126, 4178, 5, NULL, 'ditch', '沟渠、抛弃', NULL, '土地、地形与自然资源', NULL, 0, 0, 37.92, 'ditch an old TV set', '丢弃一台旧电视机', '真题 2016英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (4127, 4179, 5, NULL, 'eighth', '第八', NULL, '数词、代词与限定词', NULL, 0, 0, 37.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4127, 4179, 5, NULL, 'eighth', '第八', NULL, '数词、代词与限定词', NULL, 0, 0, 37.92, 'She finished eighth in the school race.', '她在学校比赛中获得第八名。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4128, 4180, 5, '★', 'enlist', '入伍、征募', NULL, '军事、战争与武器', NULL, 0, 0, 37.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4128, 4180, 5, '★', 'enlist', '入伍、征募', NULL, '军事、战争与武器', NULL, 0, 0, 37.92, 'Many young men enlisted in the army last year.', '去年许多年轻人参军入伍。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4129, 4181, 5, '★', 'epic', '史诗', NULL, '文学、戏剧与影视', NULL, 0, 0, 37.92, 'The ancient epic describes a hero\'s long journey home.', '这部古代史诗描述了一位英雄漫长的归乡之旅。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4130, 4182, 5, '★', 'eradicate', '根除', NULL, '制造、破坏与物理改变', NULL, 0, 0, 37.92, 'Governments struggle to eradicate poverty in remote areas.', '政府难以根除偏远地区的贫困。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4131, 4183, 5, NULL, 'err', '犯错', NULL, '评价、判断与是非标准', NULL, 0, 0, 37.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4131, 4183, 5, NULL, 'err', '犯错', NULL, '评价、判断与是非标准', NULL, 0, 0, 37.92, 'Even experts can err in their judgments.', '即使是专家也可能在判断上犯错。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4132, 4191, 5, '★', 'fury', '愤怒', NULL, '情绪与情感', NULL, 0, 0, 37.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4132, 4191, 5, '★', 'fury', '愤怒', NULL, '情绪与情感', NULL, 0, 0, 37.92, 'Her face turned red with fury.', '她的脸因愤怒而变红。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4133, 4194, 5, '★', 'hectic', '繁忙的', NULL, '通用形容词(性质状态杂项)', NULL, 0, 0, 37.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4133, 4194, 5, '★', 'hectic', '繁忙的', NULL, '通用形容词(性质状态杂项)', NULL, 0, 0, 37.92, 'Our campus life is hectic before exams.', '考试前我们的校园生活很繁忙。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4134, 4195, 5, NULL, 'heir', '继承人', NULL, '家庭与亲属关系', NULL, 0, 0, 37.92, 'The sole heir inherited the family\'s vast estate.', '唯一的继承人继承了家族的巨额财产。', 'DeepSeek');
 
@@ -8320,7 +8320,7 @@ INSERT INTO `cet_reranked` VALUES (4145, 4216, 5, '★', 'missionary', '传教�
 
 INSERT INTO `cet_reranked` VALUES (4146, 4218, 5, NULL, 'moist', '潮湿的', NULL, '天气、气候与自然现象', NULL, 0, 0, 37.92, 'The soil remains moist after heavy rain.', '大雨过后，土壤依然潮湿。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4147, 4224, 5, NULL, 'overdue', '过期的、迟到的', NULL, '时间、日期与时期', NULL, 0, 0, 37.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4147, 4224, 5, NULL, 'overdue', '过期的、迟到的', NULL, '时间、日期与时期', NULL, 0, 0, 37.92, 'My library books are two weeks overdue.', '我从图书馆借的书逾期两周了。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4148, 4225, 5, '★', 'overflow', '溢出', NULL, '移动、运输与位置变化(通用动词)', NULL, 0, 0, 37.92, 'The river overflowed its banks after heavy rain.', '暴雨后河水溢出了河岸。', 'DeepSeek');
 
@@ -8334,9 +8334,9 @@ INSERT INTO `cet_reranked` VALUES (4152, 4236, 5, '★', 'propaganda', '宣传',
 
 INSERT INTO `cet_reranked` VALUES (4153, 4237, 5, '★', 'prototype', '原型', NULL, '科学、技术与发明', NULL, 0, 0, 37.92, 'Engineers tested the prototype before mass production began.', '工程师在批量生产前测试了该原型。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4154, 4240, 5, '★', 'relentless', '不间断的', NULL, '开始、结束与持续', NULL, 0, 0, 37.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4154, 4240, 5, '★', 'relentless', '不间断的', NULL, '开始、结束与持续', NULL, 0, 0, 37.92, 'The relentless rain lasted all day long.', '这场不间断的雨下了一整天。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4155, 4243, 5, '★', 'rig', '操纵、钻塔', NULL, '工具、器械与设备', NULL, 0, 0, 37.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4155, 4243, 5, '★', 'rig', '操纵、钻塔', NULL, '工具、器械与设备', NULL, 0, 0, 37.92, 'They tried to rig the final exam results.', '他们试图操纵期末考试的成绩。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4156, 4244, 5, NULL, 'rouse', '唤醒、激起', NULL, '帮助、阻碍与影响', NULL, 0, 0, 37.92, 'rouse suspicions', '使怀疑活跃( 起疑心)', '真题 2022英二·T4');
 
@@ -8344,7 +8344,7 @@ INSERT INTO `cet_reranked` VALUES (4157, 4245, 5, '★', 'satire', '讽刺', NUL
 
 INSERT INTO `cet_reranked` VALUES (4158, 4251, 5, NULL, 'spit', '吐出、吐口水', NULL, '人体部位与生理机能', NULL, 0, 0, 37.92, 'The injured player spat blood onto the field.', '受伤的球员把血吐在了球场上。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4159, 4252, 5, '★', 'spotlight', '聚光灯、用聚光灯照、引人注目', NULL, '火、光与热', NULL, 0, 0, 37.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4159, 4252, 5, '★', 'spotlight', '聚光灯、用聚光灯照、引人注目', NULL, '火、光与热', NULL, 0, 0, 37.92, 'The spotlight lit up the stage during the show.', '演出时聚光灯照亮了舞台。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4160, 4253, 5, '★', 'stalk', '茎', NULL, '生物、动物与植物', NULL, 0, 0, 37.92, 'stalk with confidence', '自信地昂首阔步地走着', '真题 2014英二·T2');
 
@@ -8358,13 +8358,13 @@ INSERT INTO `cet_reranked` VALUES (4164, 4266, 5, '★', 'tuck', '卷起、藏�
 
 INSERT INTO `cet_reranked` VALUES (4165, 4271, 5, NULL, 'vocation', '职业', NULL, '工作、就业与职业生涯', NULL, 0, 0, 37.92, 'Teaching is often seen as a noble vocation.', '教学常被视为一份崇高的职业。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4166, 4277, 5, '★', 'wrestle', '摔跤、斗争', NULL, '体育、运动与竞赛', NULL, 0, 0, 37.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4166, 4277, 5, '★', 'wrestle', '摔跤、斗争', NULL, '体育、运动与竞赛', NULL, 0, 0, 37.92, 'The two boys wrestle on the grass after school.', '放学后两个男孩在草地上摔跤。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4167, 4280, 5, '★', 'zeal', '热情', NULL, '情绪与情感', NULL, 0, 0, 37.92, 'his zeal for teaching', '他对教学工作的热情', '真题 2014英一·T1');
 
 INSERT INTO `cet_reranked` VALUES (4168, 2013, 43, NULL, 'cloud', '云', NULL, '天气、气候与自然现象', 'A1', 0, 0, 37.84, 'cloud their reputations', '给他们的声誉蒙上阴影( 破坏他们的名声)', '真题 2011英一·T2');
 
-INSERT INTO `cet_reranked` VALUES (4169, 2021, 43, NULL, 'mom', '妈妈', NULL, '家庭与亲属关系', 'A1', 0, 0, 37.84, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4169, 2021, 43, NULL, 'mom', '妈妈', NULL, '家庭与亲属关系', 'A1', 0, 0, 37.84, 'My mom makes breakfast for us every morning.', '我妈妈每天早上给我们做早餐。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4170, 2029, 43, NULL, 'tiger', '老虎', NULL, '生物、动物与植物', 'A1', 0, 0, 37.84, 'The tiger is a powerful predator in Asian forests.', '老虎是亚洲森林中强大的捕食者。', 'DeepSeek');
 
@@ -8372,7 +8372,7 @@ INSERT INTO `cet_reranked` VALUES (4171, 2042, 42, NULL, 'rice', '稻、大米',
 
 INSERT INTO `cet_reranked` VALUES (4172, 2565, 25, NULL, 'indoor', '室内的', NULL, '空间、位置与距离', 'A2', 0, 0, 37.58, 'Indoor air quality affects office workers\' health.', '室内空气质量影响上班族的健康。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4173, 2578, 25, NULL, 'sunlight', '阳光', NULL, '火、光与热', 'A2', 0, 0, 37.58, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4173, 2578, 25, NULL, 'sunlight', '阳光', NULL, '火、光与热', 'A2', 0, 0, 37.58, 'Sunlight helps plants grow strong and healthy.', '阳光帮助植物茁壮健康地生长。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4174, 2053, 41, NULL, 'chicken', '小鸡', NULL, '生物、动物与植物', 'A1', 0, 0, 37.38, 'The chicken hatched from its egg this morning.', '这只小鸡今天早上破壳而出。', 'DeepSeek');
 
@@ -8398,7 +8398,7 @@ INSERT INTO `cet_reranked` VALUES (4184, 3745, 8, NULL, 'basement', '地下室',
 
 INSERT INTO `cet_reranked` VALUES (4185, 3749, 8, NULL, 'bless', '保佑', NULL, '宗教、信仰与仪式', 'B1', 0, 0, 36.97, 'May fortune bless those who work hard.', '愿幸运保佑那些努力工作的人。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4186, 3751, 8, '★', 'bust', '半身像、胸部', NULL, '艺术、音乐与美术', 'B1', 0, 0, 36.97, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4186, 3751, 8, '★', 'bust', '半身像、胸部', NULL, '艺术、音乐与美术', 'B1', 0, 0, 36.97, 'The museum displays a marble bust of the poet.', '博物馆展出了一尊诗人的大理石半身像。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4187, 3767, 8, NULL, 'cushion', '垫子', NULL, '房间、家具与家居用品', 'B1', 0, 0, 36.97, 'The soft cushion makes the old chair more comfortable.', '柔软的垫子使这把旧椅子更舒适。', 'DeepSeek');
 
@@ -8432,7 +8432,7 @@ INSERT INTO `cet_reranked` VALUES (4201, 3850, 8, '★', 'trumpet', '喇叭、�
 
 INSERT INTO `cet_reranked` VALUES (4202, 3852, 8, NULL, 'unite', '联合、结合', NULL, '合作、分享与联合', 'B1', 0, 0, 36.97, 'unite theory and practice', '使理论与实践相统一', '真题 2011英二·T3');
 
-INSERT INTO `cet_reranked` VALUES (4203, 3853, 8, NULL, 'upload', '上传', NULL, '计算机、软件与互联网', 'B1', 0, 0, 36.97, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4203, 3853, 8, NULL, 'upload', '上传', NULL, '计算机、软件与互联网', 'B1', 0, 0, 36.97, 'Please upload your essay before Friday.', '请在周五前上传你的论文。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4204, 2110, 39, NULL, 'ear', '耳朵', NULL, '人体部位与生理机能', 'A1', 0, 0, 36.89, 'The sound reached my ear from across the room.', '声音从房间对面传到我的耳朵里。', 'DeepSeek');
 
@@ -8468,23 +8468,23 @@ INSERT INTO `cet_reranked` VALUES (4219, 2204, 36, NULL, 'nose', '鼻子', NULL,
 
 INSERT INTO `cet_reranked` VALUES (4220, 2210, 36, NULL, 'shirt', '衬衫', NULL, '外貌、服饰与打扮', 'A1', 0, 0, 36.11, 'He wore a clean white shirt to the interview.', '他穿了一件干净的白衬衫去面试。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4221, 4284, 4, '★', 'airborne', '空中的、空气传播的', NULL, '天气、气候与自然现象', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4221, 4284, 4, '★', 'airborne', '空中的、空气传播的', NULL, '天气、气候与自然现象', NULL, 0, 0, 36.09, 'The airborne pollen makes her sneeze every spring.', '空气中传播的花粉让她每年春天都打喷嚏。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4222, 4285, 4, '★', 'akin', '类似的', NULL, '异同、相似与对比', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4222, 4285, 4, '★', 'akin', '类似的', NULL, '异同、相似与对比', NULL, 0, 0, 36.09, 'Her approach is akin to mine.', '她的方法和我类似。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4223, 4286, 4, '★', 'ale', '麦芽酒', NULL, '食物、饮料与饮食', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4223, 4286, 4, '★', 'ale', '麦芽酒', NULL, '食物、饮料与饮食', NULL, 0, 0, 36.09, 'The old pub serves traditional ale.', '那家老酒馆供应传统的麦芽酒。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4224, 4288, 4, '★', 'amend', '修正', NULL, '变化、发展与趋势', NULL, 0, 0, 36.09, 'Lawmakers voted to amend the outdated regulation.', '立法者投票修正了这项过时的法规。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4225, 4289, 4, NULL, 'anew', '重新', NULL, '变化、发展与趋势', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4225, 4289, 4, NULL, 'anew', '重新', NULL, '变化、发展与趋势', NULL, 0, 0, 36.09, 'She started her study plan anew.', '她重新开始了她的学习计划。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4226, 4292, 4, '★', 'arc', '弧', NULL, '形状、尺寸与度量', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4226, 4292, 4, '★', 'arc', '弧', NULL, '形状、尺寸与度量', NULL, 0, 0, 36.09, 'The rainbow formed a perfect arc in the sky.', '彩虹在天空中形成一道完美的弧。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4227, 4294, 4, NULL, 'atop', '在顶上', NULL, '空间、位置与距离', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4227, 4294, 4, NULL, 'atop', '在顶上', NULL, '空间、位置与距离', NULL, 0, 0, 36.09, 'A small flag flies atop the school building.', '一面小旗飘扬在学校建筑的顶上。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4228, 4301, 4, '★', 'bilateral', '双边的', NULL, '外交、国际关系与条约', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4228, 4301, 4, '★', 'bilateral', '双边的', NULL, '外交、国际关系与条约', NULL, 0, 0, 36.09, 'The two schools signed a bilateral agreement.', '这两所学校签署了一项双边协议。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4229, 4303, 4, NULL, 'blond', '金发的', NULL, '颜色、外观与视觉特征', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4229, 4303, 4, NULL, 'blond', '金发的', NULL, '颜色、外观与视觉特征', NULL, 0, 0, 36.09, 'The blond boy sits near the window.', '那个金发男孩坐在窗边。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4230, 4304, 4, '★', 'blunt', '钝的、直率的', NULL, '性格与品性', NULL, 0, 0, 36.09, 'Age hadn\'t blunted his passion.', '年龄没有减弱他的激情。', '真题 2011英二·T4');
 
@@ -8504,27 +8504,27 @@ INSERT INTO `cet_reranked` VALUES (4237, 4319, 4, '★', 'compartment', '间隔�
 
 INSERT INTO `cet_reranked` VALUES (4238, 4320, 4, NULL, 'compass', '指南针', NULL, '工具、器械与设备', NULL, 0, 0, 36.09, 'Early sailors used a compass to navigate the open sea.', '早期水手用指南针在开阔海域航行。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4239, 4322, 4, '★', 'conspire', '密谋', NULL, '冲突、竞争与斗争', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4239, 4322, 4, '★', 'conspire', '密谋', NULL, '冲突、竞争与斗争', NULL, 0, 0, 36.09, 'Two students conspired to cheat on the exam.', '两名学生密谋在考试中作弊。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4240, 4323, 4, '★', 'cosmetic', '美容的、表面的', NULL, '外貌、服饰与打扮', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4240, 4323, 4, '★', 'cosmetic', '美容的、表面的', NULL, '外貌、服饰与打扮', NULL, 0, 0, 36.09, 'The cosmetic industry is growing quickly.', '美容行业发展迅速。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4241, 4324, 4, '★', 'counteract', '对抗、抵制', NULL, '帮助、阻碍与影响', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4241, 4324, 4, '★', 'counteract', '对抗、抵制', NULL, '帮助、阻碍与影响', NULL, 0, 0, 36.09, 'Regular exercise can counteract the effects of stress.', '规律运动能对抗压力的影响。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4242, 4325, 4, '★', 'crouch', '蹲伏、蜷缩', NULL, '走、跑、跳与身体移动', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4242, 4325, 4, '★', 'crouch', '蹲伏、蜷缩', NULL, '走、跑、跳与身体移动', NULL, 0, 0, 36.09, 'The cat crouched under the table quietly.', '猫静静地蹲伏在桌子下面。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4243, 4330, 4, '★', 'detain', '扣留', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 36.09, 'Police may detain suspects for questioning.', '警方可以扣留嫌疑人进行讯问。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4244, 4331, 4, '★', 'deviate', '偏离', NULL, '道路、路线与方向', NULL, 0, 0, 36.09, 'The results deviate from the original hypothesis.', '结果偏离了最初的假设。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4245, 4338, 4, '★', 'electoral', '选举的', NULL, '政治、政府与制度', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4245, 4338, 4, '★', 'electoral', '选举的', NULL, '政治、政府与制度', NULL, 0, 0, 36.09, 'The electoral system needs reform.', '选举制度需要改革。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4246, 4341, 4, '★', 'ensue', '继而发生', NULL, '变化、发展与趋势', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4246, 4341, 4, '★', 'ensue', '继而发生', NULL, '变化、发展与趋势', NULL, 0, 0, 36.09, 'A heated debate ensued after the meeting.', '会议结束后，一场激烈的争论随之发生。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4247, 4342, 4, '★', 'epoch', '时代', NULL, '时间、日期与时期', NULL, 0, 0, 36.09, 'The digital epoch has transformed how we communicate.', '数字时代改变了我们的交流方式。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4248, 4344, 4, '★', 'fling', '投掷', NULL, '手部动作', NULL, 0, 0, 36.09, 'The boy flung the ball across the field.', '男孩把球掷过场地。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4249, 4346, 4, '★', 'foe', '敌人', NULL, '冲突、竞争与斗争', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4249, 4346, 4, '★', 'foe', '敌人', NULL, '冲突、竞争与斗争', NULL, 0, 0, 36.09, 'He treated every foe with respect.', '他尊重每一个敌人。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4250, 4350, 4, NULL, 'geometry', '几何', NULL, '数学、数量与计算', NULL, 0, 0, 36.09, 'the knowledge of geometry', '几何学的知识', '真题 2018英二·T1');
 
@@ -8534,7 +8534,7 @@ INSERT INTO `cet_reranked` VALUES (4252, 4354, 4, NULL, 'grocer', '杂货店', N
 
 INSERT INTO `cet_reranked` VALUES (4253, 4355, 4, '★', 'grope', '探索', NULL, '手部动作', NULL, 0, 0, 36.09, 'Researchers grope for new ways to explain the data.', '研究人员探索新的方法来解释这些数据。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4254, 4356, 4, '★', 'havoc', '破坏', NULL, '制造、破坏与物理改变', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4254, 4356, 4, '★', 'havoc', '破坏', NULL, '制造、破坏与物理改变', NULL, 0, 0, 36.09, 'The storm caused terrible havoc in the small town.', '暴风雨在这个小镇造成了严重的破坏。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4255, 4357, 4, NULL, 'heading', '标题', NULL, '写、读与书面表达', NULL, 0, 0, 36.09, 'head for the destination', '朝终点行进', '真题 2023英一·T3');
 
@@ -8544,13 +8544,13 @@ INSERT INTO `cet_reranked` VALUES (4257, 4359, 4, '★', 'hinge', '铰链', NULL
 
 INSERT INTO `cet_reranked` VALUES (4258, 4361, 4, '★', 'hostage', '人质', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 36.09, 'the release of the hostages', '人质的释放', '真题 2011英一·T2');
 
-INSERT INTO `cet_reranked` VALUES (4259, 4363, 4, NULL, 'intangible', '无形的', NULL, '品质、性质与抽象状态', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4259, 4363, 4, NULL, 'intangible', '无形的', NULL, '品质、性质与抽象状态', NULL, 0, 0, 36.09, 'Trust is an intangible asset in any friendship.', '信任是任何友谊中无形的财富。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4260, 4364, 4, '★', 'intermittent', '断断续续的', NULL, '顺序、频率与次序', NULL, 0, 0, 36.09, 'Intermittent rainfall slowed the construction of the new bridge.', '断断续续的降雨拖慢了新桥的施工进度。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4261, 4374, 4, NULL, 'lunar', '月亮的', NULL, '天文、地理与宇宙', NULL, 0, 0, 36.09, 'The lunar surface is covered with dust.', '月球表面覆盖着尘埃。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4262, 4375, 4, '★', 'malpractice', '失职', NULL, '法律、法规与司法', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4262, 4375, 4, '★', 'malpractice', '失职', NULL, '法律、法规与司法', NULL, 0, 0, 36.09, 'The doctor was accused of malpractice.', '这名医生被指控失职。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4263, 4376, 4, '★', 'meadow', '草地', NULL, '土地、地形与自然资源', NULL, 0, 0, 36.09, 'a fertile meadow', '一片肥沃的草地', '真题 2016英一·T2');
 
@@ -8564,7 +8564,7 @@ INSERT INTO `cet_reranked` VALUES (4267, 4397, 4, '★', 'pretext', '借口', NU
 
 INSERT INTO `cet_reranked` VALUES (4268, 4398, 4, '★', 'psychiatry', '精神病学', NULL, '健康、疾病与医疗', NULL, 0, 0, 36.09, 'the professor of psychiatry', '精神病学方面的教授', '真题 2018英二·T4');
 
-INSERT INTO `cet_reranked` VALUES (4269, 4403, 4, NULL, 'refreshment', '茶点、恢复', NULL, '食物、饮料与饮食', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4269, 4403, 4, NULL, 'refreshment', '茶点、恢复', NULL, '食物、饮料与饮食', NULL, 0, 0, 36.09, 'The students enjoyed some refreshments after the long lecture.', '学生们在漫长的讲座后享用了些茶点。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4270, 4404, 4, '★', 'remnant', '残余', NULL, '整体、部分与组成', NULL, 0, 0, 36.09, 'The remnants of the old policy still affect the economy.', '旧政策的残余仍影响着经济。', 'DeepSeek');
 
@@ -8580,7 +8580,7 @@ INSERT INTO `cet_reranked` VALUES (4275, 4418, 4, '★', 'shove', '推', NULL, '
 
 INSERT INTO `cet_reranked` VALUES (4276, 4419, 4, NULL, 'sideways', '侧身地、斜向一边的', NULL, '副词(方式/时间/程度)', NULL, 0, 0, 36.09, 'The robot moved sideways to avoid the obstacle.', '机器人侧身移动以避开障碍物。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4277, 4420, 4, '★', 'sinister', '邪恶的', NULL, '缺点、问题与负面评价', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4277, 4420, 4, '★', 'sinister', '邪恶的', NULL, '缺点、问题与负面评价', NULL, 0, 0, 36.09, 'The sinister plan was hidden from everyone.', '这个邪恶的计划对所有人保密。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4278, 4421, 4, NULL, 'sip', '抿一口', NULL, '烹饪、厨房与餐饮行为', NULL, 0, 0, 36.09, 'sip at coffee', '小口地喝咖啡', '真题 2010英二·T3');
 
@@ -8588,7 +8588,7 @@ INSERT INTO `cet_reranked` VALUES (4279, 4422, 4, '★', 'smuggle', '走私', NU
 
 INSERT INTO `cet_reranked` VALUES (4280, 4426, 4, '★', 'statute', '法规', NULL, '法律、法规与司法', NULL, 0, 0, 36.09, 'be limited by statute', '被法规所限制', '真题 2013英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (4281, 4427, 4, '★', 'stifle', '扼杀、抑制', NULL, '帮助、阻碍与影响', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4281, 4427, 4, '★', 'stifle', '扼杀、抑制', NULL, '帮助、阻碍与影响', NULL, 0, 0, 36.09, 'The new rules may stifle students\' creativity.', '新规定可能会扼杀学生的创造力。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4282, 4429, 4, '★', 'stoop', '弯腰', NULL, '走、跑、跳与身体移动', NULL, 0, 0, 36.09, 'She stooped to pick up the fallen book.', '她弯腰捡起掉落的书。', 'DeepSeek');
 
@@ -8596,13 +8596,13 @@ INSERT INTO `cet_reranked` VALUES (4283, 4434, 4, '★', 'symposium', '讨论会
 
 INSERT INTO `cet_reranked` VALUES (4284, 4437, 4, NULL, 'thrust', '推力', NULL, '手部动作', NULL, 0, 0, 36.09, 'The engine\'s thrust pushed the rocket into space.', '发动机的推力将火箭推入太空。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4285, 4442, 4, '★', 'unilateral', '单方面的', NULL, '外交、国际关系与条约', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4285, 4442, 4, '★', 'unilateral', '单方面的', NULL, '外交、国际关系与条约', NULL, 0, 0, 36.09, 'The company made a unilateral decision to cut salaries.', '公司单方面做出了减薪决定。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4286, 4443, 4, '★', 'uranium', '铀', NULL, '物理、化学与实验', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4286, 4443, 4, '★', 'uranium', '铀', NULL, '物理、化学与实验', NULL, 0, 0, 36.09, 'The power plant uses uranium to generate electricity.', '发电厂使用铀来发电。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4287, 4445, 4, '★', 'vent', '通风孔、发泄', NULL, '建筑、房屋与住所', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4287, 4445, 4, '★', 'vent', '通风孔、发泄', NULL, '建筑、房屋与住所', NULL, 0, 0, 36.09, 'The vent in the ceiling lets fresh air in.', '天花板上的通风孔让新鲜空气进来。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4288, 4448, 4, '★', 'wield', '行使', NULL, '领导、权力与服从', NULL, 0, 0, 36.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4288, 4448, 4, '★', 'wield', '行使', NULL, '领导、权力与服从', NULL, 0, 0, 36.09, 'The manager wields great power in the company.', '经理在公司里行使很大的权力。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4289, 4449, 4, '★', 'withhold', '保留、扣留', NULL, '给予、获得与占有', NULL, 0, 0, 36.09, 'withhold the truth', '隐瞒真相', '真题 2013英一·T4');
 
@@ -8620,53 +8620,53 @@ INSERT INTO `cet_reranked` VALUES (4295, 4653, 2, '★', 'bewilder', '使迷惑'
 
 INSERT INTO `cet_reranked` VALUES (4296, 4656, 2, NULL, 'blossom', '花', NULL, '生物、动物与植物', 'B2', 0, 0, 35.99, 'The cherry trees blossom early this spring.', '今年春天樱花树开花很早。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4297, 4661, 2, NULL, 'cardboard', '硬纸板', NULL, '材料、原料与物质', 'B2', 0, 0, 35.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4297, 4661, 2, NULL, 'cardboard', '硬纸板', NULL, '材料、原料与物质', 'B2', 0, 0, 35.99, 'The students built a small house out of cardboard.', '学生们用硬纸板搭了一座小房子。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4298, 4663, 2, NULL, 'centigrade', '百分度的', NULL, '形状、尺寸与度量', 'B2', 0, 0, 35.99, 'The temperature dropped ten degrees centigrade overnight.', '气温一夜之间下降了十摄氏度。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4299, 4666, 2, NULL, 'clap', '击掌、拍手', NULL, '手部动作', 'B2', 0, 0, 35.99, 'clap hands', '拍手', '真题 2017英二·T1');
 
-INSERT INTO `cet_reranked` VALUES (4300, 4670, 2, '★', 'clog', '阻塞', NULL, '帮助、阻碍与影响', 'B2', 0, 0, 35.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4300, 4670, 2, '★', 'clog', '阻塞', NULL, '帮助、阻碍与影响', 'B2', 0, 0, 35.99, 'Leaves can clog the drain after heavy rain.', '大雨过后，树叶会堵塞排水管。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4301, 4673, 2, NULL, 'comb', '梳子', NULL, '外貌、服饰与打扮', 'B2', 0, 0, 35.99, 'She ran a comb through her wet hair.', '她用梳子梳理湿发。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4302, 4710, 2, '★', 'humane', '人道的', NULL, '优点、美德与正面评价', 'B2', 0, 0, 35.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4302, 4710, 2, '★', 'humane', '人道的', NULL, '优点、美德与正面评价', 'B2', 0, 0, 35.99, 'The shelter provides humane care for stray animals.', '收容所为流浪动物提供人道的照料。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4303, 4713, 2, '★', 'indebted', '负债的、感激的', NULL, '金钱、银行与金融', 'B2', 0, 0, 35.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4303, 4713, 2, '★', 'indebted', '负债的、感激的', NULL, '金钱、银行与金融', 'B2', 0, 0, 35.99, 'I am deeply indebted to my professor for his help.', '我非常感激教授的帮助。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4304, 4714, 2, '★', 'infringe', '侵犯、违反', NULL, '法律、法规与司法', 'B2', 0, 0, 35.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4304, 4714, 2, '★', 'infringe', '侵犯、违反', NULL, '法律、法规与司法', 'B2', 0, 0, 35.99, 'Loud music may infringe on others\' rights.', '大声放音乐可能会侵犯他人的权利。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4305, 4722, 2, NULL, 'legislate', '立法', NULL, '法律、法规与司法', 'B2', 0, 0, 35.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4305, 4722, 2, NULL, 'legislate', '立法', NULL, '法律、法规与司法', 'B2', 0, 0, 35.99, 'The government plans to legislate against online fraud.', '政府计划针对网络诈骗立法。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4306, 4724, 2, NULL, 'lick', '舔', NULL, '感官动作与感知', 'B2', 0, 0, 35.99, 'The cat licked its paws after eating.', '猫吃完后舔了舔爪子。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4307, 4727, 2, NULL, 'madam', '夫人', NULL, '人物身份与社会角色', 'B2', 0, 0, 35.99, 'Madam, may I ask a question?', '夫人，我可以问个问题吗？', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4308, 4731, 2, '★', 'mint', '薄荷、铸币厂', NULL, '生物、动物与植物', 'B2', 0, 0, 35.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4308, 4731, 2, '★', 'mint', '薄荷、铸币厂', NULL, '生物、动物与植物', 'B2', 0, 0, 35.99, 'She grows mint in a small pot.', '她在小花盆里种薄荷。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4309, 4737, 2, NULL, 'outing', '郊游', NULL, '旅行、旅游与行程', 'B2', 0, 0, 35.99, 'The whole class went on an outing to the countryside.', '全班同学去乡下郊游了。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4310, 4739, 2, NULL, 'ox', '牛', NULL, '生物、动物与植物', 'B2', 0, 0, 35.99, 'The farmer uses an ox to plow the field.', '农民用牛耕田。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4311, 4743, 2, '★', 'partisan', '游击队员、党羽', NULL, '军事、战争与武器', 'B2', 0, 0, 35.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4311, 4743, 2, '★', 'partisan', '游击队员、党羽', NULL, '军事、战争与武器', 'B2', 0, 0, 35.99, 'The partisan hid in the mountains with his rifle.', '那名游击队员带着步枪躲在山里。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4312, 4746, 2, '★', 'peel', '果皮', NULL, '手部动作', 'B2', 0, 0, 35.99, 'She threw the banana peel into the trash can.', '她把香蕉皮扔进了垃圾桶。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4313, 4749, 2, '★', 'pumpkin', '南瓜', NULL, '生物、动物与植物', 'B2', 0, 0, 35.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4313, 4749, 2, '★', 'pumpkin', '南瓜', NULL, '生物、动物与植物', 'B2', 0, 0, 35.99, 'My grandmother grows pumpkins in her garden.', '我奶奶在她的花园里种南瓜。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4314, 4752, 2, '★', 'repress', '抑制', NULL, '心理态度与欲望', 'B2', 0, 0, 35.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4314, 4752, 2, '★', 'repress', '抑制', NULL, '心理态度与欲望', 'B2', 0, 0, 35.99, 'She tried to repress her anger during the meeting.', '她试图在会议中抑制自己的怒火。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4315, 4759, 2, '★', 'showcase', '陈列、展示', NULL, '贸易、市场与买卖', 'B2', 0, 0, 35.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4315, 4759, 2, '★', 'showcase', '陈列、展示', NULL, '贸易、市场与买卖', 'B2', 0, 0, 35.99, 'The library showcases students\' artwork every spring.', '图书馆每年春天都会展示学生的艺术作品。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4316, 4761, 2, '★', 'slaughter', '屠杀', NULL, '军事、战争与武器', 'B2', 0, 0, 35.99, 'The war caused the senseless slaughter of thousands of civilians.', '这场战争导致数千平民遭到无谓的屠杀。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4317, 4766, 2, '★', 'stab', '刺、刺伤', NULL, '手部动作', 'B2', 0, 0, 35.99, 'The attacker stabbed him in the arm.', '袭击者刺伤了他的手臂。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4318, 4768, 2, '★', 'stammer', '口吃', NULL, '声音、喊叫与嗓音', 'B2', 0, 0, 35.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4318, 4768, 2, '★', 'stammer', '口吃', NULL, '声音、喊叫与嗓音', 'B2', 0, 0, 35.99, 'He tends to stammer when he feels nervous.', '他紧张时容易口吃。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4319, 4771, 2, '★', 'sulfur', '硫', NULL, '材料、原料与物质', 'B2', 0, 0, 35.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4319, 4771, 2, '★', 'sulfur', '硫', NULL, '材料、原料与物质', 'B2', 0, 0, 35.99, 'Sulfur is found in many common minerals.', '硫存在于许多常见矿物中。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4320, 4775, 2, '★', 'terrace', '露台、平台', NULL, '建筑、房屋与住所', 'B2', 0, 0, 35.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4320, 4775, 2, '★', 'terrace', '露台、平台', NULL, '建筑、房屋与住所', 'B2', 0, 0, 35.99, 'We enjoy tea on the terrace every evening.', '我们每天傍晚在露台上喝茶。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4321, 4787, 2, '★', 'zip', '拉链、尖啸声', NULL, '外貌、服饰与打扮', 'B2', 0, 0, 35.99, 'The zipper on my jacket broke this morning.', '我夹克上的拉链今天早上坏了。', 'DeepSeek');
 
@@ -8702,7 +8702,7 @@ INSERT INTO `cet_reranked` VALUES (4336, 3894, 7, '★', 'doze', '瞌睡', NULL,
 
 INSERT INTO `cet_reranked` VALUES (4337, 3914, 7, NULL, 'harbor', '港口', 'harbour', '交通、运输与车辆', 'B1', 0, 0, 35.79, 'The city built a new harbor for trade.', '这座城市为贸易建造了一个新港口。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4338, 3925, 7, NULL, 'logo', '标识、商标', NULL, '语言、文字与符号', 'B1', 0, 0, 35.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4338, 3925, 7, NULL, 'logo', '标识、商标', NULL, '语言、文字与符号', 'B1', 0, 0, 35.79, 'The new logo appears on every school uniform.', '新标识出现在每套校服上。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4339, 3935, 7, '★', 'nickname', '昵称', NULL, '语言、文字与符号', 'B1', 0, 0, 35.79, 'an impressive nickname', '一个令人印象深刻的绰号', '真题 2013英二·T2');
 
@@ -8710,7 +8710,7 @@ INSERT INTO `cet_reranked` VALUES (4340, 3936, 7, NULL, 'niece', '侄女', NULL,
 
 INSERT INTO `cet_reranked` VALUES (4341, 3946, 7, NULL, 'postcard', '明信片', NULL, '通讯、邮政与联络', 'B1', 0, 0, 35.79, 'She sent me a postcard from Paris.', '她从巴黎给我寄了一张明信片。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4342, 3948, 7, NULL, 'proverb', '谚语', NULL, '语言、文字与符号', 'B1', 0, 0, 35.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4342, 3948, 7, NULL, 'proverb', '谚语', NULL, '语言、文字与符号', 'B1', 0, 0, 35.79, 'My grandmother often quotes an old proverb.', '我奶奶经常引用一句古老的谚语。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4343, 3954, 7, '★', 'refund', '退款', NULL, '金钱、银行与金融', 'B1', 0, 0, 35.79, 'The store promised to refund the full amount.', '商店承诺全额退款。', 'DeepSeek');
 
@@ -8720,7 +8720,7 @@ INSERT INTO `cet_reranked` VALUES (4345, 3971, 7, NULL, 'southwest', '西南', N
 
 INSERT INTO `cet_reranked` VALUES (4346, 3974, 7, NULL, 'swear', '赌咒、发誓', NULL, '声称、承认、否认与承诺', 'B1', 0, 0, 35.79, 'Witnesses must swear to tell the truth in court.', '证人必须在法庭上发誓说实话。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4347, 3979, 7, '★', 'tournament', '锦标赛', NULL, '体育、运动与竞赛', 'B1', 0, 0, 35.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4347, 3979, 7, '★', 'tournament', '锦标赛', NULL, '体育、运动与竞赛', 'B1', 0, 0, 35.79, 'Our team won the basketball tournament last week.', '我们队上周赢得了篮球锦标赛。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4348, 3981, 7, NULL, 'undo', '取消', NULL, '制造、破坏与物理改变', 'B1', 0, 0, 35.79, 'The new policy may undo recent economic gains.', '新政策可能会抵消近期的经济成果。', 'DeepSeek');
 
@@ -8792,9 +8792,9 @@ INSERT INTO `cet_reranked` VALUES (4381, 4075, 6, NULL, 'palm', '棕榈', NULL, 
 
 INSERT INTO `cet_reranked` VALUES (4382, 4078, 6, '★', 'pharmacy', '药房', NULL, '健康、疾病与医疗', 'B1', 0, 0, 34.46, 'The pharmacy on campus provides affordable medicines for students.', '校园里的药房为学生提供价格实惠的药品。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4383, 4089, 6, '★', 'ration', '配给、定量', NULL, '贸易、市场与买卖', 'B1', 0, 0, 34.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4383, 4089, 6, '★', 'ration', '配给、定量', NULL, '贸易、市场与买卖', 'B1', 0, 0, 34.46, 'The soldiers received a daily ration of food.', '士兵们每天领取定量的食物。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4384, 4104, 6, '★', 'spice', '香料', NULL, '食物、饮料与饮食', 'B1', 0, 0, 34.46, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4384, 4104, 6, '★', 'spice', '香料', NULL, '食物、饮料与饮食', 'B1', 0, 0, 34.46, 'This soup needs more spice for flavor.', '这汤需要多加些香料来提味。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4385, 4112, 6, NULL, 'straw', '稻草', NULL, '农业、种植与畜牧', 'B1', 0, 0, 34.46, 'a plastic straw', '塑料吸管', '真题 2019英二·T4');
 
@@ -8808,9 +8808,9 @@ INSERT INTO `cet_reranked` VALUES (4389, 2905, 18, NULL, 'horror', '恐怖', NUL
 
 INSERT INTO `cet_reranked` VALUES (4390, 2924, 18, NULL, 'slim', '苗条的', NULL, '外貌、服饰与打扮', 'A2', 0, 0, 34.44, 'a slim hope', '小的希望( 一线希望)', '真题 2011英二·T2');
 
-INSERT INTO `cet_reranked` VALUES (4391, 2926, 18, NULL, 'surf', '冲浪', NULL, '体育、运动与竞赛', 'A2', 0, 0, 34.44, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4391, 2926, 18, NULL, 'surf', '冲浪', NULL, '体育、运动与竞赛', 'A2', 0, 0, 34.44, 'They surf at the beach every summer.', '他们每年夏天都在海滩冲浪。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4392, 2378, 30, NULL, 'grandparent', '祖父母', NULL, '家庭与亲属关系', 'A1', 0, 0, 34.34, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4392, 2378, 30, NULL, 'grandparent', '祖父母', NULL, '家庭与亲属关系', 'A1', 0, 0, 34.34, 'My grandparents live in a small village.', '我的祖父母住在一个小村庄里。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4393, 2390, 30, NULL, 'piano', '钢琴', NULL, '艺术、音乐与美术', 'A1', 0, 0, 34.34, 'She practices the piano for two hours every day.', '她每天练习钢琴两小时。', 'DeepSeek');
 
@@ -8818,7 +8818,7 @@ INSERT INTO `cet_reranked` VALUES (4394, 2391, 30, NULL, 'poem', '诗', NULL, '�
 
 INSERT INTO `cet_reranked` VALUES (4395, 2397, 30, NULL, 'subway', '地铁', NULL, '交通、运输与车辆', 'A1', 0, 0, 34.34, 'The new subway line reduces traffic congestion downtown.', '新地铁线路缓解了市中心的交通拥堵。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4396, 2398, 30, NULL, 'theater', '电影院、戏剧', NULL, '文学、戏剧与影视', 'A1', 0, 0, 34.34, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4396, 2398, 30, NULL, 'theater', '电影院、戏剧', NULL, '文学、戏剧与影视', 'A1', 0, 0, 34.34, 'We watched a new play at the theater last night.', '昨晚我们在剧院看了一部新剧。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4397, 2429, 29, NULL, 'rude', '粗鲁的', NULL, '性格与品性', 'A1', 0, 0, 34.01, 'His rude remarks offended many colleagues at the meeting.', '他在会上粗鲁的言论冒犯了许多同事。', 'DeepSeek');
 
@@ -8832,25 +8832,25 @@ INSERT INTO `cet_reranked` VALUES (4401, 2961, 17, NULL, 'lamp', '灯', NULL, '�
 
 INSERT INTO `cet_reranked` VALUES (4402, 2965, 17, NULL, 'medal', '奖章', NULL, '体育、运动与竞赛', 'A2', 0, 0, 33.9, 'She won a gold medal in the national competition.', '她在全国比赛中赢得了一枚金牌。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4403, 2967, 17, NULL, 'midnight', '午夜', NULL, '时间、日期与时期', 'A2', 0, 0, 33.9, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4403, 2967, 17, NULL, 'midnight', '午夜', NULL, '时间、日期与时期', 'A2', 0, 0, 33.9, 'The library closes at midnight during exams.', '考试期间图书馆午夜关门。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4404, 2970, 17, NULL, 'pear', '梨树', NULL, '食物、饮料与饮食', 'A2', 0, 0, 33.9, 'The old pear stands beside the farmhouse.', '那棵老梨树立在农舍旁。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4405, 2971, 17, NULL, 'pill', '药丸', NULL, '健康、疾病与医疗', 'A2', 0, 0, 33.9, 'The doctor advised him to take the pill twice daily.', '医生建议他每天服用两次这种药丸。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4406, 4452, 3, '★', 'acupuncture', '针灸', NULL, '健康、疾病与医疗', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4406, 4452, 3, '★', 'acupuncture', '针灸', NULL, '健康、疾病与医疗', NULL, 0, 0, 33.86, 'Acupuncture can help reduce chronic pain.', '针灸有助于减轻慢性疼痛。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4407, 4453, 3, NULL, 'aerial', '天线', 'erial', '交通、运输与车辆', NULL, 0, 0, 33.86, 'The aerial on the roof improves signal reception.', '屋顶上的天线改善了信号接收。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4408, 4454, 3, '★', 'afloat', '漂浮的、在流传中的', NULL, '移动、运输与位置变化(通用动词)', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4408, 4454, 3, '★', 'afloat', '漂浮的、在流传中的', NULL, '移动、运输与位置变化(通用动词)', NULL, 0, 0, 33.86, 'The small boat stayed afloat on the calm lake.', '小船在平静的湖面上漂浮着。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4409, 4456, 3, '★', 'ail', '生病', NULL, '健康、疾病与医疗', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4409, 4456, 3, '★', 'ail', '生病', NULL, '健康、疾病与医疗', NULL, 0, 0, 33.86, 'She began to ail after the long trip.', '长途旅行后她开始生病了。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4410, 4458, 3, '★', 'ammunition', '弹药', NULL, '军事、战争与武器', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4410, 4458, 3, '★', 'ammunition', '弹药', NULL, '军事、战争与武器', NULL, 0, 0, 33.86, 'The soldiers carried enough ammunition for the battle.', '士兵们为战斗携带了足够的弹药。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4411, 4463, 3, '★', 'avail', '利益、有利于', NULL, '重要性、必要性与价值评价', NULL, 0, 0, 33.86, 'Hard work will avail you in the long run.', '从长远来看，努力工作会对你有利。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4412, 4467, 3, '★', 'bass', '鲈鱼、男低音', NULL, '生物、动物与植物', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4412, 4467, 3, '★', 'bass', '鲈鱼、男低音', NULL, '生物、动物与植物', NULL, 0, 0, 33.86, 'The bass in the lake tastes delicious.', '湖里的鲈鱼味道鲜美。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4413, 4472, 3, '★', 'beware', '小心', NULL, '安全、危险与风险', NULL, 0, 0, 33.86, 'Investors should beware of hidden risks in the market.', '投资者应小心市场中的隐藏风险。', 'DeepSeek');
 
@@ -8858,11 +8858,11 @@ INSERT INTO `cet_reranked` VALUES (4414, 4475, 3, NULL, 'born', '出生的', NUL
 
 INSERT INTO `cet_reranked` VALUES (4415, 4477, 3, NULL, 'brow', '眉毛', NULL, '人体部位与生理机能', NULL, 0, 0, 33.86, 'Her brow furrowed as she read the report.', '她读报告时眉头紧锁。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4416, 4478, 3, NULL, 'buckle', '皮带扣、扣紧', NULL, '房间、家具与家居用品', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4416, 4478, 3, NULL, 'buckle', '皮带扣、扣紧', NULL, '房间、家具与家居用品', NULL, 0, 0, 33.86, 'He buckled his belt before the long hike.', '长途徒步前他扣紧了腰带。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4417, 4480, 3, '★', 'bureaucrat', '官僚', NULL, '政治、政府与制度', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4417, 4480, 3, '★', 'bureaucrat', '官僚', NULL, '政治、政府与制度', NULL, 0, 0, 33.86, 'The bureaucrat signed the form without reading it.', '那位官僚没看就签了表格。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4418, 4481, 3, '★', 'butt', '屁股、烟蒂', NULL, '人体部位与生理机能', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4418, 4481, 3, '★', 'butt', '屁股、烟蒂', NULL, '人体部位与生理机能', NULL, 0, 0, 33.86, 'He slipped and fell on his butt.', '他滑了一跤，一屁股坐在地上。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4419, 4482, 3, NULL, 'chalk', '粉笔', NULL, '工具、器械与设备', NULL, 0, 0, 33.86, 'The teacher wrote the formula on the blackboard with chalk.', '老师用粉笔把公式写在了黑板上。', 'DeepSeek');
 
@@ -8870,17 +8870,17 @@ INSERT INTO `cet_reranked` VALUES (4420, 4484, 3, '★', 'clasp', '钩、扣子'
 
 INSERT INTO `cet_reranked` VALUES (4421, 4487, 3, NULL, 'commence', '开始', NULL, '开始、结束与持续', NULL, 0, 0, 33.86, 'The experiment will commence once funding is approved.', '资金获批后，实验即将开始。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4422, 4488, 3, '★', 'complacent', '自满的', NULL, '心理态度与欲望', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4422, 4488, 3, '★', 'complacent', '自满的', NULL, '心理态度与欲望', NULL, 0, 0, 33.86, 'We should never become complacent about our progress.', '我们不应因自己的进步而自满。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4423, 4490, 3, '★', 'decree', '法令、颁布', NULL, '法律、法规与司法', NULL, 0, 0, 33.86, 'The government issued a decree to protect the forest.', '政府颁布法令以保护森林。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4424, 4491, 3, NULL, 'defer', '推迟', NULL, '时间、日期与时期', NULL, 0, 0, 33.86, 'defer a decision', '推迟做决定', '真题 2018英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (4425, 4494, 3, '★', 'detergent', '清洁剂', NULL, '房间、家具与家居用品', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4425, 4494, 3, '★', 'detergent', '清洁剂', NULL, '房间、家具与家居用品', NULL, 0, 0, 33.86, 'She bought some detergent for the kitchen.', '她买了一些厨房用的清洁剂。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4426, 4497, 3, '★', 'discreet', '谨慎的', NULL, '性格与品性', NULL, 0, 0, 33.86, 'She remained discreet about the sensitive financial details.', '她对敏感的财务细节保持谨慎。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4427, 4498, 3, '★', 'dogma', '教条', NULL, '信念、观点与哲学思想', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4427, 4498, 3, '★', 'dogma', '教条', NULL, '信念、观点与哲学思想', NULL, 0, 0, 33.86, 'The teacher encouraged students to question rigid dogma.', '老师鼓励学生质疑僵化的教条。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4428, 4501, 3, '★', 'edible', '可食用的、食品', NULL, '食物、饮料与饮食', NULL, 0, 0, 33.86, 'The edible parts of the plant are rich in nutrients.', '这种植物的可食用部分富含营养。', 'DeepSeek');
 
@@ -8896,15 +8896,15 @@ INSERT INTO `cet_reranked` VALUES (4433, 4509, 3, NULL, 'fist', '拳头', NULL, 
 
 INSERT INTO `cet_reranked` VALUES (4434, 4510, 3, '★', 'flare', '爆发、闪光', NULL, '火、光与热', NULL, 0, 0, 33.86, 'A sudden flare of violence shocked the entire community.', '暴力的突然爆发震惊了整个社区。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4435, 4512, 3, '★', 'foil', '箔、陪衬', NULL, '材料、原料与物质', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4435, 4512, 3, '★', 'foil', '箔、陪衬', NULL, '材料、原料与物质', NULL, 0, 0, 33.86, 'Wrap the leftover food in foil before storing it.', '存放剩饭前，先用箔纸把它包好。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4436, 4513, 3, '★', 'foretell', '预言、预示', NULL, '想象、创意与梦想', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4436, 4513, 3, '★', 'foretell', '预言、预示', NULL, '想象、创意与梦想', NULL, 0, 0, 33.86, 'Dark clouds often foretell a heavy storm.', '乌云常常预示着一场大暴雨。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4437, 4514, 3, '★', 'fort', '堡垒', NULL, '军事、战争与武器', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4437, 4514, 3, '★', 'fort', '堡垒', NULL, '军事、战争与武器', NULL, 0, 0, 33.86, 'The old fort stands on the hill.', '那座古老的堡垒矗立在山丘上。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4438, 4516, 3, NULL, 'freeway', '高速公路', NULL, '道路、路线与方向', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4438, 4516, 3, NULL, 'freeway', '高速公路', NULL, '道路、路线与方向', NULL, 0, 0, 33.86, 'The freeway was crowded during morning rush hour.', '早高峰时段高速公路上很拥挤。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4439, 4518, 3, NULL, 'gloom', '忧郁', NULL, '情绪与情感', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4439, 4518, 3, NULL, 'gloom', '忧郁', NULL, '情绪与情感', NULL, 0, 0, 33.86, 'A sense of gloom filled the empty classroom.', '一种忧郁的情绪弥漫在空荡荡的教室里。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4440, 4520, 3, NULL, 'grind', '磨', NULL, '制造、破坏与物理改变', NULL, 0, 0, 33.86, 'Workers grind the metal into fine powder.', '工人们把金属磨成细粉。', 'DeepSeek');
 
@@ -8918,33 +8918,33 @@ INSERT INTO `cet_reranked` VALUES (4444, 4531, 3, '★', 'hurl', '用力投掷�
 
 INSERT INTO `cet_reranked` VALUES (4445, 4535, 3, '★', 'intelligible', '可理解的', NULL, '思考、推理与分析', NULL, 0, 0, 33.86, 'The professor\'s explanation was intelligible to all students.', '教授的解释对所有学生来说都是可理解的。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4446, 4537, 3, '★', 'jerk', '混蛋、猛拉', NULL, '缺点、问题与负面评价', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4446, 4537, 3, '★', 'jerk', '混蛋、猛拉', NULL, '缺点、问题与负面评价', NULL, 0, 0, 33.86, 'He gave the rope a sudden jerk.', '他猛地拉了一下绳子。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4447, 4538, 3, '★', 'lad', '小伙子', NULL, '性别、年龄与人口', NULL, 0, 0, 33.86, 'The young lad works hard at his studies.', '这个小伙子学习很用功。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4448, 4540, 3, '★', 'lubricate', '润滑', NULL, '制造、破坏与物理改变', NULL, 0, 0, 33.86, 'Oil helps lubricate the machine\'s moving parts.', '机油有助于润滑机器的运动部件。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4449, 4543, 3, NULL, 'marshal', '典礼官、元帅', NULL, '职业与职位', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4449, 4543, 3, NULL, 'marshal', '典礼官、元帅', NULL, '职业与职位', NULL, 0, 0, 33.86, 'The marshal led the graduation parade.', '典礼官带领了毕业游行队伍。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4450, 4545, 3, NULL, 'mat', '垫子', NULL, '房间、家具与家居用品', NULL, 0, 0, 33.86, 'She placed a soft mat beside the bed.', '她在床边放了一块柔软的垫子。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4451, 4550, 3, NULL, 'mister', '先生', NULL, '人物身份与社会角色', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4451, 4550, 3, NULL, 'mister', '先生', NULL, '人物身份与社会角色', NULL, 0, 0, 33.86, 'Excuse me, mister, you dropped your book.', '打扰一下，先生，您的书掉了。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4452, 4555, 3, '★', 'noteworthy', '值得注意的', NULL, '重要性、必要性与价值评价', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4452, 4555, 3, '★', 'noteworthy', '值得注意的', NULL, '重要性、必要性与价值评价', NULL, 0, 0, 33.86, 'Her progress in math is noteworthy this term.', '她这学期数学的进步值得注意。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4453, 4560, 3, '★', 'overhaul', '彻底检查、革新', NULL, '制造、破坏与物理改变', NULL, 0, 0, 33.86, 'a complete overhaul', '全面的大修', '真题 2019英二·T3');
 
 INSERT INTO `cet_reranked` VALUES (4454, 4566, 3, NULL, 'paste', '粘贴', NULL, '材料、原料与物质', NULL, 0, 0, 33.86, 'She pasted the chart into her research paper.', '她把图表粘贴到了研究论文中。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4455, 4567, 3, '★', 'pastry', '油酥糕点', NULL, '食物、饮料与饮食', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4455, 4567, 3, '★', 'pastry', '油酥糕点', NULL, '食物、饮料与饮食', NULL, 0, 0, 33.86, 'She bought a sweet pastry for breakfast.', '她买了一个甜油酥糕点当早餐。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4456, 4573, 3, '★', 'petition', '请愿', NULL, '问答、请求、命令与建议', NULL, 0, 0, 33.86, 'Citizens signed a petition to protect the local park.', '市民签署请愿书以保护当地公园。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4457, 4575, 3, '★', 'plateau', '高原', NULL, '土地、地形与自然资源', NULL, 0, 0, 33.86, 'The Tibetan plateau plays a key role in regional climate.', '青藏高原在区域气候中起着关键作用。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4458, 4576, 3, '★', 'plaza', '广场', NULL, '城市、乡村与社区', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4458, 4576, 3, '★', 'plaza', '广场', NULL, '城市、乡村与社区', NULL, 0, 0, 33.86, 'Students often meet friends at the central plaza.', '学生们常在中央广场与朋友碰面。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4459, 4580, 3, '★', 'prerequisite', '前提', NULL, '因果、条件与逻辑关系', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4459, 4580, 3, '★', 'prerequisite', '前提', NULL, '因果、条件与逻辑关系', NULL, 0, 0, 33.86, 'Good grades are a prerequisite for this scholarship.', '好成绩是获得这项奖学金的前提。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4460, 4581, 3, '★', 'propagate', '传播', NULL, '通讯、邮政与联络', NULL, 0, 0, 33.86, 'propagate scientific ideas', '传播科学思想', '真题 2010英一·T3');
 
@@ -8956,7 +8956,7 @@ INSERT INTO `cet_reranked` VALUES (4463, 4584, 3, '★', 'rejoice', '高兴', NU
 
 INSERT INTO `cet_reranked` VALUES (4464, 4588, 3, '★', 'saddle', '鞍', NULL, '工具、器械与设备', NULL, 0, 0, 33.86, 'The rider tightened the saddle before the long journey.', '骑手在长途旅行前紧了紧马鞍。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4465, 4594, 3, '★', 'seduce', '引诱、勾引', NULL, '心理态度与欲望', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4465, 4594, 3, '★', 'seduce', '引诱、勾引', NULL, '心理态度与欲望', NULL, 0, 0, 33.86, 'The smell of fresh cookies seduced him into the kitchen.', '新鲜饼干的香味把他引诱进了厨房。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4466, 4595, 3, '★', 'shaft', '轴', NULL, '工具、器械与设备', NULL, 0, 0, 33.86, 'The shaft transmits power to the machine.', '这根轴将动力传递给机器。', 'DeepSeek');
 
@@ -8964,19 +8964,19 @@ INSERT INTO `cet_reranked` VALUES (4467, 4599, 3, NULL, 'spade', '铁锹、铲',
 
 INSERT INTO `cet_reranked` VALUES (4468, 4601, 3, '★', 'stagnate', '停滞不前', NULL, '稳定、平衡与常态', NULL, 0, 0, 33.86, 'The economy may stagnate without technological innovation.', '缺乏技术创新，经济可能停滞不前。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4469, 4602, 3, '★', 'stigma', '耻辱', NULL, '缺点、问题与负面评价', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4469, 4602, 3, '★', 'stigma', '耻辱', NULL, '缺点、问题与负面评价', NULL, 0, 0, 33.86, 'Many students still face stigma for seeking mental health help.', '许多学生因寻求心理健康帮助而仍面临耻辱。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4470, 4607, 3, '★', 'tariff', '关税', NULL, '经济、产业与财政', NULL, 0, 0, 33.86, 'New tariffs raise prices for ordinary consumers.', '新关税推高了普通消费者的生活成本。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4471, 4609, 3, '★', 'throne', '王位', NULL, '领导、权力与服从', NULL, 0, 0, 33.86, 'the heir to the throne', '王位继承人', '真题 2015英一·T1');
 
-INSERT INTO `cet_reranked` VALUES (4472, 4613, 3, NULL, 'tyre', '轮胎', NULL, '交通、运输与车辆', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4472, 4613, 3, NULL, 'tyre', '轮胎', NULL, '交通、运输与车辆', NULL, 0, 0, 33.86, 'The front tyre of my bike is flat.', '我自行车的前轮胎瘪了。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4473, 4614, 3, NULL, 'underdeveloped', '不发达的', NULL, '变化、发展与趋势', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4473, 4614, 3, NULL, 'underdeveloped', '不发达的', NULL, '变化、发展与趋势', NULL, 0, 0, 33.86, 'The underdeveloped region needs more schools and hospitals.', '这个不发达地区需要更多学校和医院。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4474, 4615, 3, NULL, 'veil', '面纱', NULL, '外貌、服饰与打扮', NULL, 0, 0, 33.86, 'The bride lifted her veil and smiled at the guests.', '新娘掀起面纱，向宾客微笑。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4475, 4619, 3, '★', 'voucher', '代金券', NULL, '金钱、银行与金融', NULL, 0, 0, 33.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4475, 4619, 3, '★', 'voucher', '代金券', NULL, '金钱、银行与金融', NULL, 0, 0, 33.86, 'She used a voucher to buy her lunch.', '她用代金券买了午饭。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4476, 4624, 3, '★', 'wedge', '楔子', NULL, '形状、尺寸与度量', NULL, 0, 0, 33.86, 'He drove a wooden wedge into the crack.', '他把一个木楔子敲进了裂缝里。', 'DeepSeek');
 
@@ -9016,7 +9016,7 @@ INSERT INTO `cet_reranked` VALUES (4493, 2506, 27, NULL, 'potato', '马铃薯', 
 
 INSERT INTO `cet_reranked` VALUES (4494, 2536, 26, NULL, 'sing', '唱歌', NULL, '艺术、音乐与美术', 'A1', 0, 0, 32.96, 'She sings softly while studying in the library.', '她在图书馆学习时轻声唱歌。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4495, 4141, 5, NULL, 'awesome', '极好的', NULL, '优点、美德与正面评价', 'B1', 0, 0, 32.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4495, 4141, 5, NULL, 'awesome', '极好的', NULL, '优点、美德与正面评价', 'B1', 0, 0, 32.92, 'The science show was awesome.', '那个科学表演棒极了。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4496, 4154, 5, NULL, 'complicate', '复杂的', NULL, '难易、简繁与可能性', 'B1', 0, 0, 32.92, 'New regulations complicate the approval process for small firms.', '新规使小公司的审批流程变得复杂。', 'DeepSeek');
 
@@ -9028,7 +9028,7 @@ INSERT INTO `cet_reranked` VALUES (4499, 4189, 5, NULL, 'fountain', '喷泉', NU
 
 INSERT INTO `cet_reranked` VALUES (4500, 4193, 5, '★', 'glide', '滑翔', NULL, '移动、运输与位置变化(通用动词)', 'B1', 0, 0, 32.92, 'The eagle glides above the valley in search of food.', '老鹰在山谷上方滑翔觅食。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4501, 4197, 5, '★', 'idol', '偶像', NULL, '人物身份与社会角色', 'B1', 0, 0, 32.92, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4501, 4197, 5, '★', 'idol', '偶像', NULL, '人物身份与社会角色', 'B1', 0, 0, 32.92, 'Many students admire their idol for his hard work.', '许多学生因他的努力而崇拜自己的偶像。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4502, 4221, 5, NULL, 'necklace', '项链', NULL, '外貌、服饰与打扮', 'B1', 0, 0, 32.92, 'The museum displays a necklace from ancient Egypt.', '博物馆展出了一条来自古埃及的项链。', 'DeepSeek');
 
@@ -9078,7 +9078,7 @@ INSERT INTO `cet_reranked` VALUES (4524, 3170, 14, NULL, 'gentle', '温和的', 
 
 INSERT INTO `cet_reranked` VALUES (4525, 3172, 14, NULL, 'golf', '高尔夫球', NULL, '体育、运动与竞赛', 'A2', 0, 0, 32.08, 'He plays golf every weekend with his colleagues.', '他每个周末都和同事打高尔夫球。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4526, 3176, 14, '★', 'hockey', '曲棍球', NULL, '体育、运动与竞赛', 'A2', 0, 0, 32.08, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4526, 3176, 14, '★', 'hockey', '曲棍球', NULL, '体育、运动与竞赛', 'A2', 0, 0, 32.08, 'Our school hockey team won the match yesterday.', '我们学校的曲棍球队昨天赢得了比赛。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4527, 3179, 14, NULL, 'impatient', '不耐烦的', NULL, '情绪与情感', 'A2', 0, 0, 32.08, 'The impatient driver kept honking at the slow traffic.', '不耐烦的司机不停地对着缓慢的车流按喇叭。', 'DeepSeek');
 
@@ -9088,11 +9088,11 @@ INSERT INTO `cet_reranked` VALUES (4529, 4794, 1, '★', 'anguish', '痛苦', NU
 
 INSERT INTO `cet_reranked` VALUES (4530, 4809, 1, NULL, 'blade', '叶片', NULL, '通用名词(具体物件杂项)', 'B2', 0, 0, 31.93, 'Each blade of the turbine must be inspected regularly.', '涡轮机的每个叶片都必须定期检查。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4531, 4812, 1, NULL, 'brag', '吹牛', NULL, '声称、承认、否认与承诺', 'B2', 0, 0, 31.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4531, 4812, 1, NULL, 'brag', '吹牛', NULL, '声称、承认、否认与承诺', 'B2', 0, 0, 31.93, 'He likes to brag about his new phone.', '他喜欢吹嘘自己的新手机。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4532, 4819, 1, NULL, 'cane', '手杖', NULL, '通用名词(具体物件杂项)', 'B2', 0, 0, 31.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4532, 4819, 1, NULL, 'cane', '手杖', NULL, '通用名词(具体物件杂项)', 'B2', 0, 0, 31.93, 'The old man walks slowly with a wooden cane.', '老人拄着木手杖慢慢行走。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4533, 4820, 1, '★', 'caravan', '商队、旅行拖车', NULL, '旅行、旅游与行程', 'B2', 0, 0, 31.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4533, 4820, 1, '★', 'caravan', '商队、旅行拖车', NULL, '旅行、旅游与行程', 'B2', 0, 0, 31.93, 'The caravan crossed the desert at night.', '商队在夜间穿越了沙漠。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4534, 4822, 1, NULL, 'cellar', '地窖', NULL, '房间、家具与家居用品', 'B2', 0, 0, 31.93, 'The farmer stored potatoes in the cool cellar.', '农民把土豆储存在阴凉的地窖里。', 'DeepSeek');
 
@@ -9100,11 +9100,11 @@ INSERT INTO `cet_reranked` VALUES (4535, 4823, 1, '★', 'cemetery', '墓地', N
 
 INSERT INTO `cet_reranked` VALUES (4536, 4830, 1, NULL, 'coarse', '粗糙的', NULL, '通用形容词(性质状态杂项)', 'B2', 0, 0, 31.93, 'The coarse fabric irritates sensitive skin.', '粗糙的织物会刺激敏感皮肤。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4537, 4831, 1, '★', 'coconut', '椰子', NULL, '生物、动物与植物', 'B2', 0, 0, 31.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4537, 4831, 1, '★', 'coconut', '椰子', NULL, '生物、动物与植物', 'B2', 0, 0, 31.93, 'She drank fresh coconut water after the run.', '跑步后她喝了新鲜的椰子水。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4538, 4834, 1, '★', 'complexion', '肤色', NULL, '外貌、服饰与打扮', 'B2', 0, 0, 31.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4538, 4834, 1, '★', 'complexion', '肤色', NULL, '外貌、服饰与打扮', 'B2', 0, 0, 31.93, 'Her complexion looks healthy after the summer holiday.', '暑假过后，她的肤色看起来很健康。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4539, 4837, 1, '★', 'conceit', '自负', NULL, '性格与品性', 'B2', 0, 0, 31.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4539, 4837, 1, '★', 'conceit', '自负', NULL, '性格与品性', 'B2', 0, 0, 31.93, 'His conceit made him unpopular among his classmates.', '他的自负使他在同学中不受欢迎。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4540, 4845, 1, NULL, 'darling', '亲爱的', NULL, '家庭与亲属关系', 'B2', 0, 0, 31.93, 'She called her husband darling in the letter.', '她在信中称呼丈夫为亲爱的。', 'DeepSeek');
 
@@ -9112,9 +9112,9 @@ INSERT INTO `cet_reranked` VALUES (4541, 4860, 1, NULL, 'enquire', '询问', NUL
 
 INSERT INTO `cet_reranked` VALUES (4542, 4872, 1, NULL, 'gang', '一伙', NULL, '社会、群体与公共事务', 'B2', 0, 0, 31.93, 'A gang of youths gathered near the station.', '一伙年轻人在车站附近聚集。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4543, 4876, 1, '★', 'gorge', '峡谷', NULL, '土地、地形与自然资源', 'B2', 0, 0, 31.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4543, 4876, 1, '★', 'gorge', '峡谷', NULL, '土地、地形与自然资源', 'B2', 0, 0, 31.93, 'The river flows through a deep gorge.', '河流穿过一道深峡谷。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4544, 4877, 1, NULL, 'gravitation', '万有引力', NULL, '物理、化学与实验', 'B2', 0, 0, 31.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4544, 4877, 1, NULL, 'gravitation', '万有引力', NULL, '物理、化学与实验', 'B2', 0, 0, 31.93, 'Gravitation keeps the planets in their orbits.', '万有引力使行星保持在轨道上。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4545, 4882, 1, '★', 'idiot', '白痴', NULL, '人物身份与社会角色', 'B2', 0, 0, 31.93, 'Only an idiot would ignore such clear evidence.', '只有白痴才会忽视如此明确的证据。', 'DeepSeek');
 
@@ -9136,15 +9136,15 @@ INSERT INTO `cet_reranked` VALUES (4553, 4922, 1, NULL, 'paw', '爪子', NULL, '
 
 INSERT INTO `cet_reranked` VALUES (4554, 4935, 1, NULL, 'riddle', '谜', NULL, '娱乐、游戏与休闲', 'B2', 0, 0, 31.93, 'The ancient riddle still puzzles many scholars today.', '这个古老的谜至今仍让许多学者困惑。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4555, 4937, 1, '★', 'salon', '美容院、沙龙', NULL, '建筑、房屋与住所', 'B2', 0, 0, 31.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4555, 4937, 1, '★', 'salon', '美容院、沙龙', NULL, '建筑、房屋与住所', 'B2', 0, 0, 31.93, 'She visits the salon every Saturday morning.', '她每周六上午都去美容院。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4556, 4945, 1, '★', 'squad', '班、小组', NULL, '军事、战争与武器', 'B2', 0, 0, 31.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4556, 4945, 1, '★', 'squad', '班、小组', NULL, '军事、战争与武器', 'B2', 0, 0, 31.93, 'Our squad finished the project ahead of schedule.', '我们小组提前完成了项目。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4557, 4948, 1, NULL, 'stool', '凳子', NULL, '房间、家具与家居用品', 'B2', 0, 0, 31.93, 'She placed the wooden stool beside the desk.', '她把木凳放在书桌旁边。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4558, 4954, 1, '★', 'tack', '大头钉、附加', NULL, '工具、器械与设备', 'B2', 0, 0, 31.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4558, 4954, 1, '★', 'tack', '大头钉、附加', NULL, '工具、器械与设备', 'B2', 0, 0, 31.93, 'She used a tack to pin the notice on the board.', '她用大头钉把通知钉在布告板上。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4559, 4957, 1, '★', 'tickle', '痒', NULL, '健康、疾病与医疗', 'B2', 0, 0, 31.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4559, 4957, 1, '★', 'tickle', '痒', NULL, '健康、疾病与医疗', 'B2', 0, 0, 31.93, 'The soft grass tickled my bare feet.', '柔软的草让我的光脚发痒。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4560, 4960, 1, '★', 'tub', '浴盆、桶', NULL, '房间、家具与家居用品', 'B2', 0, 0, 31.93, 'She filled the tub with warm water before bathing.', '洗澡前，她往浴盆里放满了温水。', 'DeepSeek');
 
@@ -9162,7 +9162,7 @@ INSERT INTO `cet_reranked` VALUES (4566, 2668, 23, NULL, 'yellow', '黄色', NUL
 
 INSERT INTO `cet_reranked` VALUES (4567, 3221, 13, NULL, 'bulb', '电灯泡', NULL, '工具、器械与设备', 'A2', 0, 0, 31.39, 'electric light bulb', '电灯泡', '真题 2019英一·T3');
 
-INSERT INTO `cet_reranked` VALUES (4568, 3222, 13, NULL, 'cereal', '麦片粥、谷类食物', NULL, '食物、饮料与饮食', 'A2', 0, 0, 31.39, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4568, 3222, 13, NULL, 'cereal', '麦片粥、谷类食物', NULL, '食物、饮料与饮食', 'A2', 0, 0, 31.39, 'She eats cereal with milk every morning.', '她每天早上吃加牛奶的麦片。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4569, 3228, 13, NULL, 'crown', '王冠', NULL, '领导、权力与服从', 'A2', 0, 0, 31.39, 'a Minister of the Crown', '王国的大臣', '真题 2009·T4');
 
@@ -9174,7 +9174,7 @@ INSERT INTO `cet_reranked` VALUES (4572, 3284, 13, NULL, 'spill', '泄漏', NULL
 
 INSERT INTO `cet_reranked` VALUES (4573, 3288, 13, NULL, 'stair', '楼梯', NULL, '建筑、房屋与住所', 'A2', 0, 0, 31.39, 'She climbed the narrow stairs to the attic.', '她爬上狭窄的楼梯来到阁楼。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4574, 3289, 13, NULL, 'suitcase', '手提箱', NULL, '旅行、旅游与行程', 'A2', 0, 0, 31.39, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4574, 3289, 13, NULL, 'suitcase', '手提箱', NULL, '旅行、旅游与行程', 'A2', 0, 0, 31.39, 'She packed her suitcase for the trip.', '她为旅行收拾好了手提箱。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4575, 3297, 13, NULL, 'uneasy', '不安的', NULL, '情绪与情感', 'A2', 0, 0, 31.39, 'feel uneasy about his visit', '对他的来访感到不安', '真题 2014英一·T1');
 
@@ -9184,9 +9184,9 @@ INSERT INTO `cet_reranked` VALUES (4577, 2674, 22, NULL, 'cake', '蛋糕', NULL,
 
 INSERT INTO `cet_reranked` VALUES (4578, 2675, 22, NULL, 'cap', '帽子', NULL, '外貌、服饰与打扮', 'A1', 0, 0, 31.35, 'a cap on local council spending', '地方议会经济支出的最高限额', '真题 2021英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (4579, 2680, 22, NULL, 'dad', '爸爸', NULL, '家庭与亲属关系', 'A1', 0, 0, 31.35, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4579, 2680, 22, NULL, 'dad', '爸爸', NULL, '家庭与亲属关系', 'A1', 0, 0, 31.35, 'My dad cooks breakfast for us every Sunday.', '我爸爸每个星期天都给我们做早餐。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4580, 2687, 22, NULL, 'gray', '灰色的', NULL, '颜色、外观与视觉特征', 'A1', 0, 0, 31.35, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4580, 2687, 22, NULL, 'gray', '灰色的', NULL, '颜色、外观与视觉特征', 'A1', 0, 0, 31.35, 'The sky looks gray before the rain.', '下雨前天空看起来灰蒙蒙的。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4581, 2690, 22, NULL, 'jet', '喷射、喷气式飞机', NULL, '交通、运输与车辆', 'A1', 0, 0, 31.35, 'The jet took off smoothly despite the strong wind.', '尽管风很大，喷气式飞机仍平稳起飞。', 'DeepSeek');
 
@@ -9200,9 +9200,9 @@ INSERT INTO `cet_reranked` VALUES (4585, 4300, 4, NULL, 'beast', '兽', NULL, '�
 
 INSERT INTO `cet_reranked` VALUES (4586, 4305, 4, NULL, 'brass', '黄铜的', NULL, '材料、原料与物质', 'B1', 0, 0, 31.09, 'The brass fittings resist corrosion in humid conditions.', '黄铜配件在潮湿环境中能抗腐蚀。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4587, 4314, 4, '★', 'carton', '纸板箱', NULL, '通用名词(具体物件杂项)', 'B1', 0, 0, 31.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4587, 4314, 4, '★', 'carton', '纸板箱', NULL, '通用名词(具体物件杂项)', 'B1', 0, 0, 31.09, 'She put the books into a large carton.', '她把书放进一个大纸板箱里。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4588, 4333, 4, NULL, 'disk', '磁盘', NULL, '计算机、软件与互联网', 'B1', 0, 0, 31.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4588, 4333, 4, NULL, 'disk', '磁盘', NULL, '计算机、软件与互联网', 'B1', 0, 0, 31.09, 'He saved the file on a disk.', '他把文件保存在磁盘上。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4589, 4335, 4, NULL, 'downstairs', '楼下', NULL, '副词(方式/时间/程度)', 'B1', 0, 0, 31.09, 'The downstairs rooms are used for storage.', '楼下的房间被用来存放物品。', 'DeepSeek');
 
@@ -9216,13 +9216,13 @@ INSERT INTO `cet_reranked` VALUES (4593, 4362, 4, '★', 'humid', '潮湿的', N
 
 INSERT INTO `cet_reranked` VALUES (4594, 4373, 4, NULL, 'loaf', '块', NULL, '食物、饮料与饮食', 'B1', 0, 0, 31.09, 'She bought a loaf of bread for breakfast.', '她买了一块面包当早餐。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4595, 4379, 4, NULL, 'narrate', '叙述', NULL, '说、讲与口头表达', 'B1', 0, 0, 31.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4595, 4379, 4, NULL, 'narrate', '叙述', NULL, '说、讲与口头表达', 'B1', 0, 0, 31.09, 'She will narrate the story to the children.', '她将给孩子们讲述这个故事。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4596, 4388, 4, NULL, 'password', '密码', NULL, '计算机、软件与互联网', 'B1', 0, 0, 31.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4596, 4388, 4, NULL, 'password', '密码', NULL, '计算机、软件与互联网', 'B1', 0, 0, 31.09, 'Please keep your password safe and never share it.', '请妥善保管你的密码，切勿告诉他人。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4597, 4410, 4, NULL, 'ripe', '熟的', NULL, '生命阶段与生老病死', 'B1', 0, 0, 31.09, 'The apples on the tree are ripe now.', '树上的苹果现在熟了。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4598, 4413, 4, '★', 'salmon', '鲑鱼', NULL, '生物、动物与植物', 'B1', 0, 0, 31.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4598, 4413, 4, '★', 'salmon', '鲑鱼', NULL, '生物、动物与植物', 'B1', 0, 0, 31.09, 'We grilled salmon for dinner last night.', '我们昨晚晚餐烤了鲑鱼。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4599, 4416, 4, NULL, 'shiver', '发抖、哆嗦', NULL, '人体部位与生理机能', 'B1', 0, 0, 31.09, 'She shivered in the cold wind outside.', '她在外面寒风中冻得发抖。', 'DeepSeek');
 
@@ -9234,93 +9234,93 @@ INSERT INTO `cet_reranked` VALUES (4602, 4431, 4, '★', 'submarine', '潜水艇
 
 INSERT INTO `cet_reranked` VALUES (4603, 4447, 4, NULL, 'wagon', '货车', NULL, '交通、运输与车辆', 'B1', 0, 0, 31.09, 'The wagon carried goods across the long desert road.', '货车载着货物穿越漫长的沙漠公路。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4604, 4628, 2, '★', 'abort', '中止、夭折', NULL, '开始、结束与持续', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4604, 4628, 2, '★', 'abort', '中止、夭折', NULL, '开始、结束与持续', NULL, 0, 0, 30.99, 'The mission was aborted due to bad weather.', '由于天气恶劣，任务被中止了。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4605, 4631, 2, '★', 'affix', '贴上、词缀', NULL, '语言、文字与符号', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4605, 4631, 2, '★', 'affix', '贴上、词缀', NULL, '语言、文字与符号', NULL, 0, 0, 30.99, 'Please affix a stamp to the envelope.', '请把邮票贴在信封上。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4606, 4632, 2, NULL, 'alley', '巷', NULL, '城市、乡村与社区', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4606, 4632, 2, NULL, 'alley', '巷', NULL, '城市、乡村与社区', NULL, 0, 0, 30.99, 'The cat ran down the narrow alley.', '那只猫沿着狭窄的小巷跑了下去。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4607, 4633, 2, '★', 'alloy', '合金', NULL, '材料、原料与物质', NULL, 0, 0, 30.99, 'The new alloy resists heat and corrosion effectively.', '这种新合金能有效耐热和抗腐蚀。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4608, 4634, 2, '★', 'allure', '吸引力', NULL, '帮助、阻碍与影响', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4608, 4634, 2, '★', 'allure', '吸引力', NULL, '帮助、阻碍与影响', NULL, 0, 0, 30.99, 'The allure of city life attracts many graduates.', '城市生活的吸引力吸引了许多毕业生。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4609, 4636, 2, '★', 'antenna', '天线', NULL, '工具、器械与设备', NULL, 0, 0, 30.99, 'The antenna on the roof receives signals from distant stations.', '屋顶上的天线接收来自远处电台的信号。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4610, 4637, 2, '★', 'appease', '安抚', NULL, '情绪与情感', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4610, 4637, 2, '★', 'appease', '安抚', NULL, '情绪与情感', NULL, 0, 0, 30.99, 'She tried to appease the angry child with a toy.', '她试着用玩具安抚那个生气的孩子。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4611, 4639, 2, '★', 'ardent', '热切的', NULL, '心理态度与欲望', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4611, 4639, 2, '★', 'ardent', '热切的', NULL, '心理态度与欲望', NULL, 0, 0, 30.99, 'She is an ardent supporter of the campus recycling program.', '她是校园回收项目的热切支持者。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4612, 4642, 2, '★', 'asylum', '（尤指政治）避难、精神病院', NULL, '健康、疾病与医疗', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4612, 4642, 2, '★', 'asylum', '（尤指政治）避难、精神病院', NULL, '健康、疾病与医疗', NULL, 0, 0, 30.99, 'The refugees sought political asylum in a nearby country.', '难民们在邻国寻求政治避难。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4613, 4643, 2, '★', 'atlas', '地图集', NULL, '书籍、文献与图书馆', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4613, 4643, 2, '★', 'atlas', '地图集', NULL, '书籍、文献与图书馆', NULL, 0, 0, 30.99, 'The atlas on the shelf shows every country.', '书架上的地图集标出了每个国家。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4614, 4644, 2, NULL, 'auditorium', '礼堂', NULL, '建筑、房屋与住所', NULL, 0, 0, 30.99, 'The auditorium was packed with students for the lecture.', '礼堂里挤满了来听讲座的学生。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4615, 4646, 2, NULL, 'bait', '饵', NULL, '通用名词(具体物件杂项)', NULL, 0, 0, 30.99, 'bait a hook', '装饵于钩上', '真题 2006·T3');
 
-INSERT INTO `cet_reranked` VALUES (4616, 4648, 2, NULL, 'banknote', '纸币', NULL, '金钱、银行与金融', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4616, 4648, 2, NULL, 'banknote', '纸币', NULL, '金钱、银行与金融', NULL, 0, 0, 30.99, 'He paid the vendor with a banknote.', '他用一张纸币付钱给了小贩。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4617, 4651, 2, '★', 'beckon', '召唤、示意', NULL, '问答、请求、命令与建议', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4617, 4651, 2, '★', 'beckon', '召唤、示意', NULL, '问答、请求、命令与建议', NULL, 0, 0, 30.99, 'The teacher beckoned me to come closer.', '老师示意我靠近一点。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4618, 4654, 2, '★', 'bibliography', '参考书目', NULL, '书籍、文献与图书馆', NULL, 0, 0, 30.99, 'The paper includes a detailed bibliography at the end.', '这篇论文在末尾附有详细的参考书目。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4619, 4655, 2, '★', 'blackmail', '勒索、敲诈', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4619, 4655, 2, '★', 'blackmail', '勒索、敲诈', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 30.99, 'He tried to blackmail his classmate for money.', '他试图勒索同学的钱。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4620, 4657, 2, '★', 'bluff', '虚张声势', NULL, '声称、承认、否认与承诺', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4620, 4657, 2, '★', 'bluff', '虚张声势', NULL, '声称、承认、否认与承诺', NULL, 0, 0, 30.99, 'His threat was only a bluff.', '他的威胁只是虚张声势。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4621, 4659, 2, '★', 'cannon', '大炮', NULL, '军事、战争与武器', NULL, 0, 0, 30.99, 'The old cannon still stands at the fort entrance.', '那门旧大炮依然矗立在堡垒入口处。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4622, 4662, 2, '★', 'cardinal', '基本的', NULL, '宗教、信仰与仪式', NULL, 0, 0, 30.99, 'Trust is a cardinal principle in scientific research.', '信任是科学研究的一项基本原则。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4623, 4667, 2, '★', 'cleanse', '净化、清洗', NULL, '制造、破坏与物理改变', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4623, 4667, 2, '★', 'cleanse', '净化、清洗', NULL, '制造、破坏与物理改变', NULL, 0, 0, 30.99, 'Fresh water can cleanse the wound quickly.', '清水能迅速清洗伤口。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4624, 4668, 2, '★', 'clergy', '神职人员', NULL, '宗教、信仰与仪式', NULL, 0, 0, 30.99, 'The local clergy supported the education reform.', '当地神职人员支持这项教育改革。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4625, 4672, 2, NULL, 'coil', '圈、线圈', NULL, '制造、破坏与物理改变', NULL, 0, 0, 30.99, 'The electric coil generates heat when current flows through it.', '电流通过时，这个线圈会产生热量。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4626, 4674, 2, '★', 'confederation', '邦联', NULL, '政治、政府与制度', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4626, 4674, 2, '★', 'confederation', '邦联', NULL, '政治、政府与制度', NULL, 0, 0, 30.99, 'The small states formed a loose confederation.', '这些小州组成了一个松散的邦联。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4627, 4676, 2, '★', 'contagious', '传染性的', NULL, '健康、疾病与医疗', NULL, 0, 0, 30.99, 'The disease is highly contagious among young children.', '这种疾病在幼儿中极具传染性。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4628, 4677, 2, '★', 'convoy', '车队、船队、护航', NULL, '交通、运输与车辆', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4628, 4677, 2, '★', 'convoy', '车队、船队、护航', NULL, '交通、运输与车辆', NULL, 0, 0, 30.99, 'A convoy of trucks passed the campus gate.', '一支卡车车队经过了校门。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4629, 4678, 2, '★', 'cork', '软木塞', NULL, '材料、原料与物质', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4629, 4678, 2, '★', 'cork', '软木塞', NULL, '材料、原料与物质', NULL, 0, 0, 30.99, 'He pulled the cork out of the bottle.', '他把软木塞从瓶子里拔了出来。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4630, 4679, 2, '★', 'counterfeit', '伪造的、假冒的', NULL, '真伪、虚实与确定性', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4630, 4679, 2, '★', 'counterfeit', '伪造的、假冒的', NULL, '真伪、虚实与确定性', NULL, 0, 0, 30.99, 'Police warned students about counterfeit banknotes on campus.', '警方提醒学生注意校园里的假钞。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4631, 4680, 2, '★', 'crate', '板条箱', NULL, '房间、家具与家居用品', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4631, 4680, 2, '★', 'crate', '板条箱', NULL, '房间、家具与家居用品', NULL, 0, 0, 30.99, 'The workers loaded the crate onto the truck.', '工人们把板条箱装上了卡车。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4632, 4683, 2, '★', 'dart', '飞奔、飞镖', NULL, '走、跑、跳与身体移动', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4632, 4683, 2, '★', 'dart', '飞奔、飞镖', NULL, '走、跑、跳与身体移动', NULL, 0, 0, 30.99, 'The cat darted across the garden.', '那只猫飞快地穿过花园。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4633, 4686, 2, '★', 'deplore', '谴责', NULL, '评价、判断与是非标准', NULL, 0, 0, 30.99, 'Many scholars deplore the misuse of public funds.', '许多学者谴责公共资金的滥用。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4634, 4687, 2, '★', 'deport', '驱逐出境', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4634, 4687, 2, '★', 'deport', '驱逐出境', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 30.99, 'The government decided to deport the illegal immigrants.', '政府决定将非法移民驱逐出境。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4635, 4688, 2, NULL, 'depress', '降低', NULL, '情绪与情感', NULL, 0, 0, 30.99, 'that movie depressed me', '那部电影使我沮丧', '真题 2014英二·T2');
 
-INSERT INTO `cet_reranked` VALUES (4636, 4690, 2, '★', 'dodge', '躲避', NULL, '移动、运输与位置变化(通用动词)', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4636, 4690, 2, '★', 'dodge', '躲避', NULL, '移动、运输与位置变化(通用动词)', NULL, 0, 0, 30.99, 'The player dodged the ball quickly.', '那名球员迅速躲开了球。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4637, 4691, 2, '★', 'dough', '生面团', NULL, '食物、饮料与饮食', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4637, 4691, 2, '★', 'dough', '生面团', NULL, '食物、饮料与饮食', NULL, 0, 0, 30.99, 'She mixed the dough for the bread.', '她揉好了做面包的生面团。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4638, 4692, 2, '★', 'downgrade', '使降级', NULL, '变化、发展与趋势', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4638, 4692, 2, '★', 'downgrade', '使降级', NULL, '变化、发展与趋势', NULL, 0, 0, 30.99, 'The company decided to downgrade his position last month.', '公司上个月决定降低他的职位。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4639, 4693, 2, NULL, 'dragon', '龙', NULL, '生物、动物与植物', NULL, 0, 0, 30.99, 'The dragon is a symbol of power in Chinese culture.', '龙在中国文化中是权力的象征。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4640, 4694, 2, NULL, 'dusk', '黄昏', NULL, '时间、日期与时期', NULL, 0, 0, 30.99, 'The survey team returned to camp at dusk.', '调查队在黄昏时返回了营地。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4641, 4695, 2, '★', 'errand', '差事', NULL, '工作、就业与职业生涯', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4641, 4695, 2, '★', 'errand', '差事', NULL, '工作、就业与职业生涯', NULL, 0, 0, 30.99, 'She ran an errand for her teacher.', '她帮老师跑了一趟差事。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4642, 4697, 2, '★', 'exposition', '博览会、说明', NULL, '新闻媒体与出版', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4642, 4697, 2, '★', 'exposition', '博览会、说明', NULL, '新闻媒体与出版', NULL, 0, 0, 30.99, 'The science exposition attracted many curious students.', '科学博览会吸引了许多好奇的学生。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4643, 4698, 2, NULL, 'expressway', '高速公路', NULL, '道路、路线与方向', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4643, 4698, 2, NULL, 'expressway', '高速公路', NULL, '道路、路线与方向', NULL, 0, 0, 30.99, 'The new expressway cuts travel time in half.', '新高速公路将出行时间缩短了一半。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4644, 4701, 2, '★', 'fascist', '法西斯主义者、法西斯主义的', NULL, '政治、政府与制度', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4644, 4701, 2, '★', 'fascist', '法西斯主义者、法西斯主义的', NULL, '政治、政府与制度', NULL, 0, 0, 30.99, 'The history class discussed the rise of fascist movements.', '历史课讨论了法西斯主义运动的兴起。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4645, 4702, 2, '★', 'foam', '泡沫', NULL, '材料、原料与物质', NULL, 0, 0, 30.99, 'foam packaging', '泡沫包装材料', '真题 2022英一·T1');
 
-INSERT INTO `cet_reranked` VALUES (4646, 4703, 2, NULL, 'foresight', '远见', NULL, '记忆、注意与心智感知', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4646, 4703, 2, NULL, 'foresight', '远见', NULL, '记忆、注意与心智感知', NULL, 0, 0, 30.99, 'Her foresight saved the team from a serious mistake.', '她的远见使团队免于一个严重错误。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4647, 4709, 2, '★', 'hive', '蜂房、蜂箱', NULL, '生物、动物与植物', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4647, 4709, 2, '★', 'hive', '蜂房、蜂箱', NULL, '生物、动物与植物', NULL, 0, 0, 30.99, 'The beekeeper opened the hive carefully.', '养蜂人小心地打开了蜂箱。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4648, 4718, 2, '★', 'jolly', '非常、快乐的', NULL, '情绪与情感', NULL, 0, 0, 30.99, 'a jolly face', '快乐的笑脸', '真题 2014英二·T1');
 
@@ -9328,11 +9328,11 @@ INSERT INTO `cet_reranked` VALUES (4649, 4719, 2, '★', 'judicial', '公正的�
 
 INSERT INTO `cet_reranked` VALUES (4650, 4720, 2, NULL, 'lace', '花边', NULL, '外貌、服饰与打扮', NULL, 0, 0, 30.99, 'The dress is decorated with delicate lace.', '这条裙子用精致的花边装饰。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4651, 4723, 2, '★', 'lenient', '宽容的', NULL, '性格与品性', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4651, 4723, 2, '★', 'lenient', '宽容的', NULL, '性格与品性', NULL, 0, 0, 30.99, 'The teacher was lenient about our late homework.', '老师对我们迟交作业很宽容。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4652, 4725, 2, NULL, 'loophole', '漏洞', NULL, '法律、法规与司法', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4652, 4725, 2, NULL, 'loophole', '漏洞', NULL, '法律、法规与司法', NULL, 0, 0, 30.99, 'The new rule has a serious loophole.', '这条新规定有一个严重的漏洞。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4653, 4726, 2, '★', 'luminous', '发光的', NULL, '火、光与热', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4653, 4726, 2, '★', 'luminous', '发光的', NULL, '火、光与热', NULL, 0, 0, 30.99, 'The clock has luminous hands for night reading.', '这个钟有发光的指针，方便夜间看时间。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4654, 4728, 2, NULL, 'maiden', '少女', NULL, '人物身份与社会角色', NULL, 0, 0, 30.99, 'The maiden sang softly by the river.', '少女在河边轻声歌唱。', 'DeepSeek');
 
@@ -9342,13 +9342,13 @@ INSERT INTO `cet_reranked` VALUES (4656, 4735, 2, '★', 'obstruct', '妨碍', N
 
 INSERT INTO `cet_reranked` VALUES (4657, 4740, 2, '★', 'oxide', '氧化物', NULL, '物理、化学与实验', NULL, 0, 0, 30.99, 'The oxide layer protects the metal from corrosion.', '氧化层保护金属免受腐蚀。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4658, 4742, 2, '★', 'parole', '假释', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4658, 4742, 2, '★', 'parole', '假释', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 30.99, 'The prisoner was released on parole after good behavior.', '那名囚犯因表现良好而获得假释。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4659, 4744, 2, '★', 'pathetic', '可怜的', NULL, '缺点、问题与负面评价', NULL, 0, 0, 30.99, 'The abandoned dog looked pathetic in the cold rain.', '那只被遗弃的狗在冷雨中看起来十分可怜。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4660, 4745, 2, '★', 'peck', '啄', NULL, '感官动作与感知', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4660, 4745, 2, '★', 'peck', '啄', NULL, '感官动作与感知', NULL, 0, 0, 30.99, 'The little bird pecked at the bread crumbs.', '小鸟啄食着面包屑。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4661, 4748, 2, '★', 'predominate', '占优势', NULL, '帮助、阻碍与影响', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4661, 4748, 2, '★', 'predominate', '占优势', NULL, '帮助、阻碍与影响', NULL, 0, 0, 30.99, 'Blue colors predominate in her paintings.', '蓝色在她的画作中占优势。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4662, 4754, 2, '★', 'retort', '反驳', NULL, '交流、讨论与协商', NULL, 0, 0, 30.99, 'She retorted that the data were incomplete.', '她反驳说数据并不完整。', 'DeepSeek');
 
@@ -9358,27 +9358,27 @@ INSERT INTO `cet_reranked` VALUES (4664, 4758, 2, '★', 'shepherd', '牧羊', N
 
 INSERT INTO `cet_reranked` VALUES (4665, 4760, 2, '★', 'skull', '头骨', NULL, '人体部位与生理机能', NULL, 0, 0, 30.99, 'The skull protects the brain from injury.', '头骨保护大脑免受损伤。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4666, 4762, 2, '★', 'socket', '插座', NULL, '工具、器械与设备', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4666, 4762, 2, '★', 'socket', '插座', NULL, '工具、器械与设备', NULL, 0, 0, 30.99, 'Please plug the charger into the socket.', '请把充电器插到插座上。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4667, 4767, 2, NULL, 'staircase', '楼梯', NULL, '建筑、房屋与住所', NULL, 0, 0, 30.99, 'The old building has a narrow wooden staircase.', '这座老建筑有一段狭窄的木楼梯。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4668, 4769, 2, '★', 'stationery', '文具', NULL, '工具、器械与设备', NULL, 0, 0, 30.99, 'Students should bring their own stationery to the exam.', '学生应自带文具参加考试。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4669, 4773, 2, '★', 'syndicate', '联合组织', NULL, '管理、组织与职场行为', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4669, 4773, 2, '★', 'syndicate', '联合组织', NULL, '管理、组织与职场行为', NULL, 0, 0, 30.99, 'The news syndicate shares stories with many local papers.', '这家新闻联合组织与许多地方报纸分享新闻。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4670, 4776, 2, '★', 'tertiary', '第三的、高等教育的', NULL, '教学、学习与培训', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4670, 4776, 2, '★', 'tertiary', '第三的、高等教育的', NULL, '教学、学习与培训', NULL, 0, 0, 30.99, 'She is pursuing tertiary education at a local university.', '她正在当地一所大学接受高等教育。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4671, 4779, 2, '★', 'trench', '沟', NULL, '军事、战争与武器', NULL, 0, 0, 30.99, 'the Mariana Trench', '马里亚纳海沟', '真题 2022英一·T1');
 
-INSERT INTO `cet_reranked` VALUES (4672, 4781, 2, '★', 'tribune', '护民官、论坛报', NULL, '政治、政府与制度', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4672, 4781, 2, '★', 'tribune', '护民官、论坛报', NULL, '政治、政府与制度', NULL, 0, 0, 30.99, 'The tribune spoke for the common people.', '护民官为平民发声。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4673, 4782, 2, '★', 'turnout', '投票人数、到场人数', NULL, '性别、年龄与人口', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4673, 4782, 2, '★', 'turnout', '投票人数、到场人数', NULL, '性别、年龄与人口', NULL, 0, 0, 30.99, 'The turnout for the school election was surprisingly high.', '学校选举的投票人数出乎意料地高。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4674, 4783, 2, '★', 'unanimous', '全体一致的', NULL, '合作、分享与联合', NULL, 0, 0, 30.99, 'the unanimous support', '全体一致的支持', '真题 2017英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (4675, 4784, 2, '★', 'unleash', '释放', NULL, '帮助、阻碍与影响', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4675, 4784, 2, '★', 'unleash', '释放', NULL, '帮助、阻碍与影响', NULL, 0, 0, 30.99, 'The new policy unleashed a wave of creativity among students.', '新政策释放了学生们的创造力浪潮。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4676, 4785, 2, '★', 'vogue', '时尚', NULL, '外貌、服饰与打扮', NULL, 0, 0, 30.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4676, 4785, 2, '★', 'vogue', '时尚', NULL, '外貌、服饰与打扮', NULL, 0, 0, 30.99, 'Short skirts are in vogue this summer.', '今年夏天短裙很流行。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4677, 2707, 21, NULL, 'awake', '醒着的、醒来', NULL, '人体部位与生理机能', 'A1', 0, 0, 30.91, 'The patient remained awake throughout the entire operation.', '整个手术过程中病人一直醒着。', 'DeepSeek');
 
@@ -9394,7 +9394,7 @@ INSERT INTO `cet_reranked` VALUES (4682, 3351, 12, NULL, 'lemon', '柠檬', NULL
 
 INSERT INTO `cet_reranked` VALUES (4683, 3352, 12, NULL, 'liberty', '自由', NULL, '抽象概念与泛指名词(其他)', 'A2', 0, 0, 30.65, 'Citizens value personal liberty in a democratic society.', '在民主社会中，公民珍视个人自由。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4684, 3358, 12, NULL, 'motorway', '高速公路', NULL, '道路、路线与方向', 'A2', 0, 0, 30.65, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4684, 3358, 12, NULL, 'motorway', '高速公路', NULL, '道路、路线与方向', 'A2', 0, 0, 30.65, 'The motorway was busy during the holiday.', '假期期间高速公路上车流繁忙。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4685, 3377, 12, NULL, 'sightseeing', '游览', NULL, '旅行、旅游与行程', 'A2', 0, 0, 30.65, 'The city attracts many tourists for sightseeing each year.', '这座城市每年吸引许多游客前来游览。', 'DeepSeek');
 
@@ -9408,33 +9408,33 @@ INSERT INTO `cet_reranked` VALUES (4689, 2788, 20, NULL, 'kick', '踢', NULL, '�
 
 INSERT INTO `cet_reranked` VALUES (4690, 2817, 20, NULL, 'uncle', '叔', NULL, '家庭与亲属关系', 'A1', 0, 0, 30.45, 'My uncle works as an engineer in Beijing.', '我叔叔在北京当工程师。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4691, 5004, 0, '★', 'beak', '鸟嘴', NULL, '生物、动物与植物', 'B2', 0, 0, 30, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4691, 5004, 0, '★', 'beak', '鸟嘴', NULL, '生物、动物与植物', 'B2', 0, 0, 30, 'The bird used its beak to crack the seed.', '那只鸟用鸟嘴啄开了种子。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4692, 5007, 0, NULL, 'best-seller', '畅销书', NULL, '书籍、文献与图书馆', 'B2', 0, 0, 30, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4692, 5007, 0, NULL, 'best-seller', '畅销书', NULL, '书籍、文献与图书馆', 'B2', 0, 0, 30, 'Her new novel quickly became a best-seller.', '她的新小说很快成了畅销书。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4693, 5011, 0, '★', 'botany', '植物', NULL, '生物、动物与植物', 'B2', 0, 0, 30, 'Botany helps us understand how plants grow.', '植物学帮助我们理解植物如何生长。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4694, 5025, 0, NULL, 'bumper', '保险杠', NULL, '交通、运输与车辆', 'B2', 0, 0, 30, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4694, 5025, 0, NULL, 'bumper', '保险杠', NULL, '交通、运输与车辆', 'B2', 0, 0, 30, 'The car\'s front bumper was slightly damaged.', '汽车的前保险杠轻微受损。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4695, 5028, 0, '★', 'caption', '说明文字', NULL, '新闻媒体与出版', 'B2', 0, 0, 30, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4695, 5028, 0, '★', 'caption', '说明文字', NULL, '新闻媒体与出版', 'B2', 0, 0, 30, 'The caption under the photo explains the experiment.', '照片下方的说明文字解释了这项实验。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4696, 5045, 0, NULL, 'colon', '冒号', NULL, '语言、文字与符号', 'B2', 0, 0, 30, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4696, 5045, 0, NULL, 'colon', '冒号', NULL, '语言、文字与符号', 'B2', 0, 0, 30, 'Please put a colon after this word.', '请在这个单词后面加一个冒号。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4697, 5050, 0, '★', 'corporal', '肉体的、下士', NULL, '人体部位与生理机能', 'B2', 0, 0, 30, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4697, 5050, 0, '★', 'corporal', '肉体的、下士', NULL, '人体部位与生理机能', 'B2', 0, 0, 30, 'Corporal punishment is banned in many schools.', '许多学校禁止体罚。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4698, 5056, 0, NULL, 'crocodile', '鳄鱼', NULL, '生物、动物与植物', 'B2', 0, 0, 30, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4698, 5056, 0, NULL, 'crocodile', '鳄鱼', NULL, '生物、动物与植物', 'B2', 0, 0, 30, 'The crocodile lay still by the river.', '鳄鱼一动不动地躺在河边。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4699, 5063, 0, NULL, 'data', '数据', NULL, '计算机、软件与互联网', 'B2', 0, 0, 30, 'The data suggest a strong link between diet and health.', '数据表明饮食与健康之间存在密切联系。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4700, 5074, 0, '★', 'dissident', '持不同政见者', NULL, '政治、政府与制度', 'B2', 0, 0, 30, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4700, 5074, 0, '★', 'dissident', '持不同政见者', NULL, '政治、政府与制度', 'B2', 0, 0, 30, 'The dissident spoke openly against the new policy.', '这位持不同政见者公开反对新政策。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4701, 5076, 0, NULL, 'dove', '鸽子', 'dive', '生物、动物与植物', 'B2', 0, 0, 30, 'A white dove symbolizes peace in many cultures.', '在许多文化中，白鸽象征和平。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4702, 5082, 0, NULL, 'embassy', '大使馆', NULL, '外交、国际关系与条约', 'B2', 0, 0, 30, 'The embassy issued a statement on the new visa policy.', '大使馆就新签证政策发表了一份声明。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4703, 5109, 0, NULL, 'high-tech', '高科技', NULL, '科学、技术与发明', 'B2', 0, 0, 30, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4703, 5109, 0, NULL, 'high-tech', '高科技', NULL, '科学、技术与发明', 'B2', 0, 0, 30, 'Our campus library uses high-tech security systems.', '我们校园图书馆使用了高科技安防系统。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4704, 5117, 0, NULL, 'hyphen', '连字号', NULL, '语言、文字与符号', 'B2', 0, 0, 30, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4704, 5117, 0, NULL, 'hyphen', '连字号', NULL, '语言、文字与符号', 'B2', 0, 0, 30, 'Use a hyphen to join these two words.', '用连字号把这两个单词连接起来。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4705, 5124, 0, NULL, 'influenza', '流行性感冒', NULL, '健康、疾病与医疗', 'B2', 0, 0, 30, 'have the flu', '(influenza)n. 流行性感冒, 流感', '真题 2013英一·T3');
 
@@ -9448,7 +9448,7 @@ INSERT INTO `cet_reranked` VALUES (4709, 5180, 0, NULL, 'outskirts', '郊区', N
 
 INSERT INTO `cet_reranked` VALUES (4710, 5188, 0, '★', 'peep', '偷看、窥视', NULL, '感官动作与感知', 'B2', 0, 0, 30, 'She peeped through the keyhole at the empty room.', '她透过钥匙孔偷看那个空房间。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4711, 5189, 0, '★', 'peg', '钉', NULL, '工具、器械与设备', 'B2', 0, 0, 30, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4711, 5189, 0, '★', 'peg', '钉', NULL, '工具、器械与设备', 'B2', 0, 0, 30, 'He hung his coat on a wooden peg.', '他把外套挂在木钉上。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4712, 5212, 0, '★', 'rim', '边', NULL, '空间、位置与距离', 'B2', 0, 0, 30, 'The cup\'s rim was chipped during shipping.', '杯子的边缘在运输过程中被磕坏了。', 'DeepSeek');
 
@@ -9458,11 +9458,11 @@ INSERT INTO `cet_reranked` VALUES (4714, 5225, 0, NULL, 'so-called', '所谓的'
 
 INSERT INTO `cet_reranked` VALUES (4715, 5228, 0, NULL, 'species', '种类', NULL, '生物、动物与植物', 'B2', 0, 0, 30, 'an endangered species', '一种濒危物种', '真题 2005·T1');
 
-INSERT INTO `cet_reranked` VALUES (4716, 5232, 0, '★', 'standby', '备用', NULL, '工具、器械与设备', 'B2', 0, 0, 30, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4716, 5232, 0, '★', 'standby', '备用', NULL, '工具、器械与设备', 'B2', 0, 0, 30, 'Keep a standby battery in your bag.', '在包里放一块备用电池。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4717, 5243, 0, '★', 'thigh', '大腿', NULL, '人体部位与生理机能', 'B2', 0, 0, 30, 'The runner felt pain in his right thigh.', '这位跑步者感到右大腿疼痛。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4718, 5249, 0, NULL, 'transcript', '成绩单', NULL, '考试、测验与成绩', 'B2', 0, 0, 30, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4718, 5249, 0, NULL, 'transcript', '成绩单', NULL, '考试、测验与成绩', 'B2', 0, 0, 30, 'She requested a copy of her academic transcript.', '她申请了一份成绩单的副本。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4719, 5259, 0, NULL, 'vinegar', '醋', NULL, '食物、饮料与饮食', 'B2', 0, 0, 30, 'Vinegar can preserve food by inhibiting bacterial growth.', '醋能通过抑制细菌生长来保存食物。', 'DeepSeek');
 
@@ -9530,13 +9530,13 @@ INSERT INTO `cet_reranked` VALUES (4750, 2990, 17, NULL, 'tomato', '西红柿', 
 
 INSERT INTO `cet_reranked` VALUES (4751, 2991, 17, NULL, 'turkey', '火鸡', NULL, '生物、动物与植物', 'A1', 0, 0, 28.9, 'Farmers raised turkeys for the holiday market.', '农民饲养火鸡供应节日市场。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4752, 4457, 3, '★', 'allergic', '过敏的', NULL, '健康、疾病与医疗', 'B1', 0, 0, 28.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4752, 4457, 3, '★', 'allergic', '过敏的', NULL, '健康、疾病与医疗', 'B1', 0, 0, 28.86, 'She is allergic to cats and dust.', '她对猫和灰尘过敏。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4753, 4460, 3, NULL, 'anyhow', '无论如何', NULL, '副词(方式/时间/程度)', 'B1', 0, 0, 28.86, 'Anyhow, the experiment must continue despite the funding cuts.', '无论如何，尽管经费削减，实验必须继续。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4754, 4466, 3, NULL, 'barbecue', '烧烤', NULL, '烹饪、厨房与餐饮行为', 'B1', 0, 0, 28.86, 'Families gather outdoors to barbecue food on weekends.', '周末，家人聚在户外烧烤食物。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4755, 4473, 3, NULL, 'biochemistry', '生物化学', NULL, '物理、化学与实验', 'B1', 0, 0, 28.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4755, 4473, 3, NULL, 'biochemistry', '生物化学', NULL, '物理、化学与实验', 'B1', 0, 0, 28.86, 'She studies biochemistry at a famous university.', '她在一所著名大学学习生物化学。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4756, 4476, 3, '★', 'bronze', '青铜', NULL, '材料、原料与物质', 'B1', 0, 0, 28.86, 'Ancient tools were often made of bronze.', '古代工具通常由青铜制成。', 'DeepSeek');
 
@@ -9556,11 +9556,11 @@ INSERT INTO `cet_reranked` VALUES (4763, 4519, 3, NULL, 'gorgeous', '华丽的',
 
 INSERT INTO `cet_reranked` VALUES (4764, 4533, 3, NULL, 'idiom', '成语', NULL, '语言、文字与符号', 'B1', 0, 0, 28.86, 'This Chinese idiom conveys a profound truth.', '这个中国成语传达了一个深刻的道理。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4765, 4534, 3, NULL, 'immigrate', '移民、移居', NULL, '性别、年龄与人口', 'B1', 0, 0, 28.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4765, 4534, 3, NULL, 'immigrate', '移民、移居', NULL, '性别、年龄与人口', 'B1', 0, 0, 28.86, 'Many birds immigrate here every winter.', '许多鸟类每年冬天移居到这里。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4766, 4536, 3, NULL, 'jealous', '嫉妒的', NULL, '情绪与情感', 'B1', 0, 0, 28.86, 'a jealous man', '妒忌的人', '真题 2005·T1');
 
-INSERT INTO `cet_reranked` VALUES (4767, 4553, 3, NULL, 'mule', '骡子', NULL, '生物、动物与植物', 'B1', 0, 0, 28.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4767, 4553, 3, NULL, 'mule', '骡子', NULL, '生物、动物与植物', 'B1', 0, 0, 28.86, 'The farmer uses a mule to carry goods.', '农民用骡子运货物。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4768, 4563, 3, '★', 'parachute', '降落伞', NULL, '工具、器械与设备', 'B1', 0, 0, 28.86, 'open the parachute', '打开降落伞', '真题 2007·T3');
 
@@ -9574,7 +9574,7 @@ INSERT INTO `cet_reranked` VALUES (4772, 4604, 3, '★', 'stun', '震惊', NULL,
 
 INSERT INTO `cet_reranked` VALUES (4773, 4620, 3, '★', 'warranty', '保修期', NULL, '法律、法规与司法', 'B1', 0, 0, 28.86, 'The warranty on this laptop expires next year.', '这台笔记本电脑的保修期明年到期。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4774, 4621, 3, NULL, 'warrior', '战士', NULL, '军事、战争与武器', 'B1', 0, 0, 28.86, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4774, 4621, 3, NULL, 'warrior', '战士', NULL, '军事、战争与武器', 'B1', 0, 0, 28.86, 'The warrior fought bravely in the battle.', '那位战士在战斗中勇敢作战。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4775, 2998, 16, NULL, 'cafe', '咖啡馆', NULL, '烹饪、厨房与餐饮行为', 'A1', 0, 0, 28.33, 'They often discuss research at a small cafe near campus.', '他们常在校园附近的一家小咖啡馆讨论研究。', 'DeepSeek');
 
@@ -9598,9 +9598,9 @@ INSERT INTO `cet_reranked` VALUES (4784, 3656, 9, NULL, 'envelope', '信封', NU
 
 INSERT INTO `cet_reranked` VALUES (4785, 3662, 9, NULL, 'fog', '雾', NULL, '天气、气候与自然现象', 'A2', 0, 0, 28.03, 'Thick fog delayed all flights at the airport.', '浓雾导致机场所有航班延误。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4786, 3684, 9, NULL, 'midday', '中午', NULL, '时间、日期与时期', 'A2', 0, 0, 28.03, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4786, 3684, 9, NULL, 'midday', '中午', NULL, '时间、日期与时期', 'A2', 0, 0, 28.03, 'We usually take a short break at midday.', '我们通常在中午短暂休息一下。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4787, 3693, 9, '★', 'pasta', '意大利面', NULL, '食物、饮料与饮食', 'A2', 0, 0, 28.03, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4787, 3693, 9, '★', 'pasta', '意大利面', NULL, '食物、饮料与饮食', 'A2', 0, 0, 28.03, 'She cooked pasta for dinner last night.', '她昨晚做了意大利面当晚餐。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4788, 3707, 9, NULL, 'soap', '肥皂', NULL, '房间、家具与家居用品', 'A2', 0, 0, 28.03, 'a piece of soap', '一块肥皂', '真题 2010英二·T3');
 
@@ -9638,103 +9638,103 @@ INSERT INTO `cet_reranked` VALUES (4804, 3840, 8, NULL, 'statue', '雕塑', NULL
 
 INSERT INTO `cet_reranked` VALUES (4805, 3855, 8, NULL, 'weekday', '工作日', NULL, '时间、日期与时期', 'A2', 0, 0, 26.97, 'Most employees spend weekdays working in the office.', '大多数员工在工作日都待在办公室工作。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4806, 4788, 1, '★', 'abreast', '并肩', NULL, '空间、位置与距离', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4806, 4788, 1, '★', 'abreast', '并肩', NULL, '空间、位置与距离', NULL, 0, 0, 26.93, 'The two runners stayed abreast during the whole race.', '两名赛跑者在整个比赛中并肩而行。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4807, 4790, 1, '★', 'agitate', '煽动、晃动', NULL, '情绪与情感', NULL, 0, 0, 26.93, 'The speech agitate the crowd.', '那个演讲使大家激动起来。', '真题 2012英二·T3');
 
-INSERT INTO `cet_reranked` VALUES (4808, 4792, 1, '★', 'amass', '积聚', NULL, '给予、获得与占有', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4808, 4792, 1, '★', 'amass', '积聚', NULL, '给予、获得与占有', NULL, 0, 0, 26.93, 'He amassed a large collection of old books.', '他积聚了大量旧书。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4809, 4793, 1, '★', 'amiable', '亲切的', NULL, '性格与品性', NULL, 0, 0, 26.93, 'The amiable professor patiently answered every student\'s question.', '这位亲切的教授耐心地回答了每个学生的问题。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4810, 4797, 1, '★', 'appal', '吓坏、惊骇', 'appall', '情绪与情感', NULL, 0, 0, 26.93, 'The scale of the disaster appalled the rescue workers.', '灾难的规模令救援人员感到惊骇。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4811, 4799, 1, '★', 'appraise', '评价', NULL, '评价、判断与是非标准', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4811, 4799, 1, '★', 'appraise', '评价', NULL, '评价、判断与是非标准', NULL, 0, 0, 26.93, 'Teachers appraise students\' work fairly.', '老师公平地评价学生的作业。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4812, 4800, 1, '★', 'assassinate', '暗杀', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 26.93, 'Rebels plotted to assassinate the president last year.', '叛乱者去年密谋暗杀总统。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4813, 4802, 1, NULL, 'attic', '阁楼', NULL, '建筑、房屋与住所', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4813, 4802, 1, NULL, 'attic', '阁楼', NULL, '建筑、房屋与住所', NULL, 0, 0, 26.93, 'We found old letters in the attic.', '我们在阁楼里发现了旧信件。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4814, 4804, 1, '★', 'barge', '驳船', NULL, '交通、运输与车辆', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4814, 4804, 1, '★', 'barge', '驳船', NULL, '交通、运输与车辆', NULL, 0, 0, 26.93, 'A barge carries coal along the river.', '一艘驳船沿河运送煤炭。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4815, 4806, 1, NULL, 'battalion', '（军）营', NULL, '军事、战争与武器', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4815, 4806, 1, NULL, 'battalion', '（军）营', NULL, '军事、战争与武器', NULL, 0, 0, 26.93, 'The battalion marched toward the training field at dawn.', '该营在黎明时向训练场行进。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4816, 4807, 1, '★', 'beset', '困扰', NULL, '帮助、阻碍与影响', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4816, 4807, 1, '★', 'beset', '困扰', NULL, '帮助、阻碍与影响', NULL, 0, 0, 26.93, 'Money problems beset many college students today.', '如今许多大学生饱受金钱问题的困扰。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4817, 4810, 1, '★', 'bleach', '漂白', NULL, '制造、破坏与物理改变', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4817, 4810, 1, '★', 'bleach', '漂白', NULL, '制造、破坏与物理改变', NULL, 0, 0, 26.93, 'She used bleach to whiten the stained shirt.', '她用漂白剂把有污渍的衬衫漂白了。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4818, 4811, 1, '★', 'bloc', '集团', NULL, '社会、群体与公共事务', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4818, 4811, 1, '★', 'bloc', '集团', NULL, '社会、群体与公共事务', NULL, 0, 0, 26.93, 'The two countries formed a trade bloc last year.', '这两个国家去年组建了一个贸易集团。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4819, 4814, 1, '★', 'brigade', '队、旅', NULL, '军事、战争与武器', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4819, 4814, 1, '★', 'brigade', '队、旅', NULL, '军事、战争与武器', NULL, 0, 0, 26.93, 'The fire brigade arrived within five minutes.', '消防队五分钟内赶到了。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4820, 4816, 1, NULL, 'buffet', '自助餐', NULL, '烹饪、厨房与餐饮行为', NULL, 0, 0, 26.93, 'The hotel offers a buffet every morning.', '这家酒店每天早上提供自助餐。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4821, 4817, 1, NULL, 'bystander', '旁观者', NULL, '人物身份与社会角色', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4821, 4817, 1, NULL, 'bystander', '旁观者', NULL, '人物身份与社会角色', NULL, 0, 0, 26.93, 'A bystander called the police immediately.', '一名旁观者立刻报了警。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4822, 4824, 1, '★', 'ceramic', '陶瓷', NULL, '材料、原料与物质', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4822, 4824, 1, '★', 'ceramic', '陶瓷', NULL, '材料、原料与物质', NULL, 0, 0, 26.93, 'She bought a ceramic cup at the campus shop.', '她在校园商店买了一个陶瓷杯子。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4823, 4825, 1, NULL, 'chopstick', '筷子', NULL, '烹饪、厨房与餐饮行为', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4823, 4825, 1, NULL, 'chopstick', '筷子', NULL, '烹饪、厨房与餐饮行为', NULL, 0, 0, 26.93, 'She can use chopsticks very well.', '她筷子用得非常好。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4824, 4826, 1, '★', 'chord', '和弦、弦', NULL, '艺术、音乐与美术', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4824, 4826, 1, '★', 'chord', '和弦、弦', NULL, '艺术、音乐与美术', NULL, 0, 0, 26.93, 'She played a soft chord on the piano.', '她在钢琴上弹了一个柔和的和弦。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4825, 4827, 1, '★', 'clamp', '夹子、夹住', NULL, '工具、器械与设备', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4825, 4827, 1, '★', 'clamp', '夹子、夹住', NULL, '工具、器械与设备', NULL, 0, 0, 26.93, 'She used a clamp to hold the papers together.', '她用夹子把文件夹在一起。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4826, 4828, 1, '★', 'clearance', '间隙', NULL, '空间、位置与距离', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4826, 4828, 1, '★', 'clearance', '间隙', NULL, '空间、位置与距离', NULL, 0, 0, 26.93, 'Leave enough clearance between the desk and the wall.', '在书桌和墙之间留出足够的间隙。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4827, 4829, 1, '★', 'clearing', '清除', NULL, '通用形容词(性质状态杂项)', NULL, 0, 0, 26.93, 'The report gives a clear explanation of the data.', '这份报告对数据给出了清楚的解释。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4828, 4833, 1, NULL, 'commune', '公社', NULL, '城市、乡村与社区', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4828, 4833, 1, NULL, 'commune', '公社', NULL, '城市、乡村与社区', NULL, 0, 0, 26.93, 'They established a small commune in the countryside.', '他们在乡下建立了一个小公社。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4829, 4836, 1, NULL, 'comrade', '同志', NULL, '人物身份与社会角色', NULL, 0, 0, 26.93, 'The old comrade shared stories of the revolution.', '那位老同志分享了革命年代的故事。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4830, 4838, 1, '★', 'condolence', '吊唁', NULL, '情绪与情感', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4830, 4838, 1, '★', 'condolence', '吊唁', NULL, '情绪与情感', NULL, 0, 0, 26.93, 'We sent our condolences to the grieving family.', '我们向悲痛的家庭表达了吊唁。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4831, 4840, 1, '★', 'consulate', '领事馆', NULL, '外交、国际关系与条约', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4831, 4840, 1, '★', 'consulate', '领事馆', NULL, '外交、国际关系与条约', NULL, 0, 0, 26.93, 'She visited the consulate to renew her passport.', '她去领事馆续办护照。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4832, 4841, 1, '★', 'cordial', '热忱的、诚恳的', NULL, '性格与品性', NULL, 0, 0, 26.93, 'The two nations held a cordial discussion on trade.', '两国就贸易问题进行了热忱的讨论。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4833, 4842, 1, '★', 'cosmopolitan', '世界性的', NULL, '国家、民族与地区', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4833, 4842, 1, '★', 'cosmopolitan', '世界性的', NULL, '国家、民族与地区', NULL, 0, 0, 26.93, 'The city has a cosmopolitan atmosphere.', '这座城市具有世界性的氛围。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4834, 4843, 1, NULL, 'countdown', '倒计时', NULL, '时间、日期与时期', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4834, 4843, 1, NULL, 'countdown', '倒计时', NULL, '时间、日期与时期', NULL, 0, 0, 26.93, 'The countdown to the final exam has begun.', '期末考试倒计时已经开始了。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4835, 4844, 1, NULL, 'cracker', '爆竹、黑客', NULL, '通用名词(具体物件杂项)', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4835, 4844, 1, NULL, 'cracker', '爆竹、黑客', NULL, '通用名词(具体物件杂项)', NULL, 0, 0, 26.93, 'The cracker exploded loudly during the festival.', '爆竹在节日期间响亮地爆炸了。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4836, 4846, 1, '★', 'deduct', '扣除', NULL, '数学、数量与计算', NULL, 0, 0, 26.93, 'The company will deduct the fee from your salary.', '公司将从你的工资中扣除这笔费用。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4837, 4847, 1, '★', 'degenerate', '退化', NULL, '变化、发展与趋势', NULL, 0, 0, 26.93, 'The debate quickly degenerated into a noisy quarrel.', '辩论很快退化成一场吵闹的争吵。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4838, 4848, 1, NULL, 'dent', '凹痕', NULL, '形状、尺寸与度量', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4838, 4848, 1, NULL, 'dent', '凹痕', NULL, '形状、尺寸与度量', NULL, 0, 0, 26.93, 'The car door has a small dent.', '车门上有一个小凹痕。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4839, 4849, 1, '★', 'deregulate', '解除管制', NULL, '政治、政府与制度', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4839, 4849, 1, '★', 'deregulate', '解除管制', NULL, '政治、政府与制度', NULL, 0, 0, 26.93, 'The government decided to deregulate the taxi industry.', '政府决定解除对出租车行业的管制。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4840, 4851, 1, '★', 'devour', '狼吞虎咽', NULL, '食物、饮料与饮食', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4840, 4851, 1, '★', 'devour', '狼吞虎咽', NULL, '食物、饮料与饮食', NULL, 0, 0, 26.93, 'The hungry student devoured his lunch in minutes.', '那个饥饿的学生几分钟内就狼吞虎咽地吃完了午饭。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4841, 4852, 1, NULL, 'dew', '露水', NULL, '天气、气候与自然现象', NULL, 0, 0, 26.93, 'Dew forms on the grass before sunrise.', '日出前草地上会形成露水。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4842, 4853, 1, '★', 'disarm', '解除武装', NULL, '军事、战争与武器', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4842, 4853, 1, '★', 'disarm', '解除武装', NULL, '军事、战争与武器', NULL, 0, 0, 26.93, 'The soldiers were ordered to disarm the rebels.', '士兵们奉命解除叛军的武装。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4843, 4855, 1, NULL, 'drip', '滴', NULL, '水、海洋与河流', NULL, 0, 0, 26.93, 'Water continues to drip from the leaking pipe.', '水不断从漏水的管道中滴下。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4844, 4856, 1, '★', 'eclipse', '丧失、形成日或月食', NULL, '天文、地理与宇宙', NULL, 0, 0, 26.93, 'The scandal caused a total eclipse of public trust in the government.', '这起丑闻导致公众对政府的信任完全丧失。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4845, 4858, 1, '★', 'emancipate', '解放', NULL, '帮助、阻碍与影响', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4845, 4858, 1, '★', 'emancipate', '解放', NULL, '帮助、阻碍与影响', NULL, 0, 0, 26.93, 'The new law emancipated many young people from poverty.', '新法律使许多年轻人摆脱了贫困。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4846, 4859, 1, '★', 'embargo', '禁运', NULL, '外交、国际关系与条约', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4846, 4859, 1, '★', 'embargo', '禁运', NULL, '外交、国际关系与条约', NULL, 0, 0, 26.93, 'The country imposed an embargo on imported oil.', '该国对进口石油实施了禁运。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4847, 4861, 1, '★', 'entrust', '交托、信托', NULL, '给予、获得与占有', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4847, 4861, 1, '★', 'entrust', '交托、信托', NULL, '给予、获得与占有', NULL, 0, 0, 26.93, 'She entrusted her keys to a close friend.', '她把钥匙交托给了一位密友。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4848, 4862, 1, '★', 'envelop', '覆盖', NULL, '制造、破坏与物理改变', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4848, 4862, 1, '★', 'envelop', '覆盖', NULL, '制造、破坏与物理改变', NULL, 0, 0, 26.93, 'Thick fog enveloped the entire campus this morning.', '今天早上浓雾笼罩了整个校园。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4849, 4863, 1, '★', 'equator', '赤道', NULL, '天文、地理与宇宙', NULL, 0, 0, 26.93, 'The equator divides the earth into two hemispheres.', '赤道将地球分为两个半球。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4850, 4865, 1, '★', 'flirt', '调情', NULL, '情绪与情感', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4850, 4865, 1, '★', 'flirt', '调情', NULL, '情绪与情感', NULL, 0, 0, 26.93, 'He likes to flirt with his classmates.', '他喜欢和同学们调情。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4851, 4866, 1, '★', 'folklore', '民间传说', NULL, '历史、传统与文化', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4851, 4866, 1, '★', 'folklore', '民间传说', NULL, '历史、传统与文化', NULL, 0, 0, 26.93, 'She studies folklore from small villages.', '她研究小村庄的民间传说。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4852, 4868, 1, '★', 'fortify', '增强', NULL, '帮助、阻碍与影响', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4852, 4868, 1, '★', 'fortify', '增强', NULL, '帮助、阻碍与影响', NULL, 0, 0, 26.93, 'Regular exercise fortifies your immune system.', '经常锻炼能增强你的免疫系统。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4853, 4875, 1, '★', 'gland', '腺', NULL, '人体部位与生理机能', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4853, 4875, 1, '★', 'gland', '腺', NULL, '人体部位与生理机能', NULL, 0, 0, 26.93, 'The thyroid gland controls your body\'s metabolism.', '甲状腺控制着人体的新陈代谢。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4854, 4879, 1, NULL, 'heartfelt', '衷心的', NULL, '情绪与情感', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4854, 4879, 1, NULL, 'heartfelt', '衷心的', NULL, '情绪与情感', NULL, 0, 0, 26.93, 'Please accept my heartfelt thanks for your help.', '请接受我对你帮助的衷心感谢。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4855, 4880, 1, '★', 'henceforth', '今后', NULL, '副词(方式/时间/程度)', NULL, 0, 0, 26.93, 'Henceforth, all applications must be submitted online.', '今后，所有申请必须在线提交。', 'DeepSeek');
 
@@ -9744,43 +9744,43 @@ INSERT INTO `cet_reranked` VALUES (4857, 4884, 1, '★', 'intercourse', '性交'
 
 INSERT INTO `cet_reranked` VALUES (4858, 4885, 1, '★', 'interim', '临时的', NULL, '时间、日期与时期', NULL, 0, 0, 26.93, 'an interim government', '临时政府', '真题 2016英二·T1');
 
-INSERT INTO `cet_reranked` VALUES (4859, 4887, 1, '★', 'jockey', '赛马的骑师、驾驶', NULL, '体育、运动与竞赛', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4859, 4887, 1, '★', 'jockey', '赛马的骑师、驾驶', NULL, '体育、运动与竞赛', NULL, 0, 0, 26.93, 'The jockey rode the horse to victory.', '骑师骑着那匹马赢得了比赛。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4860, 4888, 1, '★', 'judiciary', '司法系统', NULL, '法律、法规与司法', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4860, 4888, 1, '★', 'judiciary', '司法系统', NULL, '法律、法规与司法', NULL, 0, 0, 26.93, 'The judiciary protects citizens\' legal rights.', '司法系统保护公民的合法权利。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4861, 4891, 1, '★', 'knob', '旋钮', NULL, '房间、家具与家居用品', NULL, 0, 0, 26.93, 'She turned the knob to adjust the volume.', '她转动旋钮来调节音量。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4862, 4893, 1, '★', 'lavish', '奢侈的、慷慨给予', NULL, '优点、美德与正面评价', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4862, 4893, 1, '★', 'lavish', '奢侈的、慷慨给予', NULL, '优点、美德与正面评价', NULL, 0, 0, 26.93, 'They gave the guests a lavish welcome.', '他们给予了客人热情的欢迎。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4863, 4895, 1, '★', 'longitude', '经度', NULL, '天文、地理与宇宙', NULL, 0, 0, 26.93, 'Sailors used longitude to navigate across the open ocean.', '水手们利用经度在广阔的海洋上航行。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4864, 4898, 1, NULL, 'marsh', '沼泽', NULL, '土地、地形与自然资源', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4864, 4898, 1, NULL, 'marsh', '沼泽', NULL, '土地、地形与自然资源', NULL, 0, 0, 26.93, 'Many birds nest in the marsh near our school.', '许多鸟在我们学校附近的沼泽里筑巢。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4865, 4899, 1, '★', 'martyr', '殉道者', NULL, '宗教、信仰与仪式', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4865, 4899, 1, '★', 'martyr', '殉道者', NULL, '宗教、信仰与仪式', NULL, 0, 0, 26.93, 'The martyr refused to give up his faith.', '这位殉道者拒绝放弃自己的信仰。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4866, 4902, 1, '★', 'militant', '激进分子', NULL, '冲突、竞争与斗争', NULL, 0, 0, 26.93, 'Militants opposed the new economic reforms.', '激进分子反对新的经济改革。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4867, 4906, 1, '★', 'mow', '刈草', NULL, '农业、种植与畜牧', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4867, 4906, 1, '★', 'mow', '刈草', NULL, '农业、种植与畜牧', NULL, 0, 0, 26.93, 'My father mows the lawn every Saturday.', '我父亲每周六都修剪草坪。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4868, 4907, 1, '★', 'multilateral', '多边的', NULL, '外交、国际关系与条约', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4868, 4907, 1, '★', 'multilateral', '多边的', NULL, '外交、国际关系与条约', NULL, 0, 0, 26.93, 'The school joined a multilateral exchange program.', '学校加入了一个多边交流项目。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4869, 4913, 1, NULL, 'noodle', '面条', NULL, '食物、饮料与饮食', NULL, 0, 0, 26.93, 'She added fresh noodles to the boiling soup.', '她把新鲜面条加入沸腾的汤中。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4870, 4915, 1, '★', 'observatory', '天文台', NULL, '天文、地理与宇宙', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4870, 4915, 1, '★', 'observatory', '天文台', NULL, '天文、地理与宇宙', NULL, 0, 0, 26.93, 'We visited the observatory on the hill last night.', '昨晚我们参观了山上的天文台。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4871, 4916, 1, NULL, 'onward', '向前的、向前地', NULL, '道路、路线与方向', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4871, 4916, 1, NULL, 'onward', '向前的、向前地', NULL, '道路、路线与方向', NULL, 0, 0, 26.93, 'The hikers moved onward despite the heavy rain.', '尽管下着大雨，徒步者们仍继续向前行进。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4872, 4917, 1, NULL, 'outgoing', '外向的、即将离职的', NULL, '性格与品性', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4872, 4917, 1, NULL, 'outgoing', '外向的、即将离职的', NULL, '性格与品性', NULL, 0, 0, 26.93, 'She is very outgoing and makes friends easily.', '她非常外向，很容易交到朋友。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4873, 4919, 1, NULL, 'oversight', '监督、疏忽', NULL, '管理、组织与职场行为', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4873, 4919, 1, NULL, 'oversight', '监督、疏忽', NULL, '管理、组织与职场行为', NULL, 0, 0, 26.93, 'The project needs careful oversight from teachers.', '这个项目需要老师们的细心监督。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4874, 4921, 1, '★', 'passerby', '过路人', NULL, '人物身份与社会角色', NULL, 0, 0, 26.93, 'A passerby noticed the broken streetlight on the corner.', '一个过路人注意到了街角坏掉的路灯。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4875, 4925, 1, '★', 'peddle', '兜售', NULL, '贸易、市场与买卖', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4875, 4925, 1, '★', 'peddle', '兜售', NULL, '贸易、市场与买卖', NULL, 0, 0, 26.93, 'He tried to peddle fake tickets outside the stadium.', '他试图在体育场外兜售假票。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4876, 4927, 1, '★', 'porcelain', '瓷', NULL, '材料、原料与物质', NULL, 0, 0, 26.93, 'The museum displays ancient porcelain from China.', '博物馆展出中国古瓷。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4877, 4928, 1, '★', 'porridge', '粥', NULL, '食物、饮料与饮食', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4877, 4928, 1, '★', 'porridge', '粥', NULL, '食物、饮料与饮食', NULL, 0, 0, 26.93, 'She eats porridge for breakfast every morning.', '她每天早上喝粥当早餐。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4878, 4931, 1, '★', 'radioactive', '放射性的', NULL, '物理、化学与实验', NULL, 0, 0, 26.93, 'Radioactive waste must be stored safely for decades.', '放射性废物必须安全储存数十年。', 'DeepSeek');
 
@@ -9788,21 +9788,21 @@ INSERT INTO `cet_reranked` VALUES (4879, 4932, 1, '★', 'reel', '卷', NULL, '�
 
 INSERT INTO `cet_reranked` VALUES (4880, 4933, 1, '★', 'relish', '喜欢、享受', NULL, '食物、饮料与饮食', NULL, 0, 0, 26.93, 'She relishes the challenge of solving complex problems.', '她享受解决复杂问题带来的挑战。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4881, 4939, 1, '★', 'scrub', '擦洗', NULL, '手部动作', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4881, 4939, 1, '★', 'scrub', '擦洗', NULL, '手部动作', NULL, 0, 0, 26.93, 'She scrubbed the dirty floor after lunch.', '午饭后她擦洗了脏地板。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4882, 4941, 1, '★', 'shred', '碎片、撕碎', NULL, '制造、破坏与物理改变', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4882, 4941, 1, '★', 'shred', '碎片、撕碎', NULL, '制造、破坏与物理改变', NULL, 0, 0, 26.93, 'She shredded the old documents into tiny pieces.', '她把旧文件撕成了小碎片。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4883, 4942, 1, NULL, 'siege', '围攻', NULL, '军事、战争与武器', NULL, 0, 0, 26.93, 'The ancient city endured a long siege.', '这座古城经受住了长时间的围攻。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4884, 4943, 1, '★', 'snob', '势利小人', NULL, '缺点、问题与负面评价', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4884, 4943, 1, '★', 'snob', '势利小人', NULL, '缺点、问题与负面评价', NULL, 0, 0, 26.93, 'He is a snob who ignores poor classmates.', '他是个势利小人，瞧不起穷同学。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4885, 4949, 1, '★', 'stout', '（身体）结实的、勇敢的', NULL, '外貌、服饰与打扮', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4885, 4949, 1, '★', 'stout', '（身体）结实的、勇敢的', NULL, '外貌、服饰与打扮', NULL, 0, 0, 26.93, 'The stout boy carried the heavy box upstairs.', '那个结实的男孩把沉重的箱子搬上了楼。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4886, 4950, 1, '★', 'streak', '条纹、倾向', NULL, '颜色、外观与视觉特征', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4886, 4950, 1, '★', 'streak', '条纹、倾向', NULL, '颜色、外观与视觉特征', NULL, 0, 0, 26.93, 'A streak of paint marked the wall.', '一道油漆条纹留在墙上。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4887, 4951, 1, '★', 'streamline', '简化', NULL, '形状、尺寸与度量', NULL, 0, 0, 26.93, 'The company plans to streamline its approval process.', '公司计划简化其审批流程。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4888, 4952, 1, '★', 'stump', '树桩', NULL, '生物、动物与植物', NULL, 0, 0, 26.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4888, 4952, 1, '★', 'stump', '树桩', NULL, '生物、动物与植物', NULL, 0, 0, 26.93, 'He sat on a tree stump to rest.', '他坐在树桩上休息。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4889, 4953, 1, '★', 'symmetry', '匀称', NULL, '形状、尺寸与度量', NULL, 0, 0, 26.93, 'The building\'s symmetry pleases the eye.', '这座建筑的匀称赏心悦目。', 'DeepSeek');
 
@@ -9826,7 +9826,7 @@ INSERT INTO `cet_reranked` VALUES (4898, 4973, 1, '★', 'contingent', '代表�
 
 INSERT INTO `cet_reranked` VALUES (4899, 3213, 13, NULL, 'aunt', '姑、姨', NULL, '家庭与亲属关系', 'A1', 0, 0, 26.39, 'My aunt teaches economics at a local university.', '我姑妈在一所本地大学教经济学。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4900, 3227, 13, NULL, 'cookie', '饼干', NULL, '食物、饮料与饮食', 'A1', 0, 0, 26.39, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4900, 3227, 13, NULL, 'cookie', '饼干', NULL, '食物、饮料与饮食', 'A1', 0, 0, 26.39, 'She baked some cookies for the class party.', '她为班级聚会烤了一些饼干。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4901, 3242, 13, NULL, 'hamburger', '汉堡包', NULL, '食物、饮料与饮食', 'A1', 0, 0, 26.39, 'The new fast-food chain sells cheap hamburgers to students.', '这家新快餐连锁店向学生出售便宜的汉堡包。', 'DeepSeek');
 
@@ -9834,7 +9834,7 @@ INSERT INTO `cet_reranked` VALUES (4902, 3243, 13, NULL, 'handsome', '英俊的'
 
 INSERT INTO `cet_reranked` VALUES (4903, 3266, 13, NULL, 'picnic', '野餐', NULL, '娱乐、游戏与休闲', 'A1', 0, 0, 26.39, 'The students had a picnic in the park.', '学生们在公园里野餐。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4904, 3267, 13, NULL, 'pizza', '比萨饼', NULL, '食物、饮料与饮食', 'A1', 0, 0, 26.39, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4904, 3267, 13, NULL, 'pizza', '比萨饼', NULL, '食物、饮料与饮食', 'A1', 0, 0, 26.39, 'We ordered a large pizza for the party.', '我们为聚会点了一个大比萨饼。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4905, 4647, 2, NULL, 'bandage', '绷带', NULL, '健康、疾病与医疗', 'B1', 0, 0, 25.99, 'The nurse applied a bandage to the wound.', '护士在伤口上缠了绷带。', 'DeepSeek');
 
@@ -9848,23 +9848,23 @@ INSERT INTO `cet_reranked` VALUES (4909, 4681, 2, '★', 'crow', '乌鸦', NULL,
 
 INSERT INTO `cet_reranked` VALUES (4910, 4706, 2, NULL, 'gown', '长袍', NULL, '外貌、服饰与打扮', 'B1', 0, 0, 25.99, 'The professor wore a traditional gown at the ceremony.', '教授在典礼上穿着传统长袍。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4911, 4715, 2, NULL, 'insane', '疯狂的、荒谬的', NULL, '情绪与情感', 'B1', 0, 0, 25.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4911, 4715, 2, NULL, 'insane', '疯狂的、荒谬的', NULL, '情绪与情感', 'B1', 0, 0, 25.99, 'It is insane to drive so fast.', '开这么快车真是疯了。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4912, 4717, 2, '★', 'isle', '岛', NULL, '土地、地形与自然资源', 'B1', 0, 0, 25.99, 'The small isle attracts many tourists each year.', '这座小岛每年吸引许多游客。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4913, 4733, 2, '★', 'mourn', '哀悼', 'morn', '情绪与情感', 'B1', 0, 0, 25.99, 'The whole nation mourned the victims of the disaster.', '全国上下哀悼这场灾难的遇难者。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4914, 4738, 2, '★', 'outlaw', '法外之徒', NULL, '犯罪、惩罚与监狱', 'B1', 0, 0, 25.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4914, 4738, 2, '★', 'outlaw', '法外之徒', NULL, '犯罪、惩罚与监狱', 'B1', 0, 0, 25.99, 'The town feared the outlaw and his gang.', '镇上的人害怕那个法外之徒和他的团伙。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4915, 4753, 2, NULL, 'retell', '复述', NULL, '说、讲与口头表达', 'B1', 0, 0, 25.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4915, 4753, 2, NULL, 'retell', '复述', NULL, '说、讲与口头表达', 'B1', 0, 0, 25.99, 'Please retell the story in your own words.', '请用你自己的话复述这个故事。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4916, 4763, 2, '★', 'soothe', '安抚、缓和', NULL, '情绪与情感', 'B1', 0, 0, 25.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4916, 4763, 2, '★', 'soothe', '安抚、缓和', NULL, '情绪与情感', 'B1', 0, 0, 25.99, 'Soft music can soothe a worried student.', '轻柔的音乐能安抚焦虑的学生。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4917, 4765, 2, '★', 'spiral', '螺旋', NULL, '形状、尺寸与度量', 'B1', 0, 0, 25.99, 'Prices can spiral upward when demand outpaces supply.', '当需求超过供给时，价格可能螺旋式上升。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4918, 4772, 2, NULL, 'sunset', '日落', NULL, '天文、地理与宇宙', 'B1', 0, 0, 25.99, 'The sunset painted the sky a warm golden color.', '日落将天空染成温暖的金黄色。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4919, 4774, 2, NULL, 'takeoff', '起飞', NULL, '交通、运输与车辆', 'B1', 0, 0, 25.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4919, 4774, 2, NULL, 'takeoff', '起飞', NULL, '交通、运输与车辆', 'B1', 0, 0, 25.99, 'The plane\'s takeoff was delayed by heavy fog.', '大雾导致飞机起飞延误。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4920, 3866, 7, NULL, 'balloon', '气球', NULL, '通用名词(具体物件杂项)', 'A2', 0, 0, 25.79, 'The balloon rose slowly into the clear sky.', '气球缓缓升入晴朗的天空。', 'DeepSeek');
 
@@ -9882,7 +9882,7 @@ INSERT INTO `cet_reranked` VALUES (4926, 3907, 7, NULL, 'fork', '叉', NULL, '�
 
 INSERT INTO `cet_reranked` VALUES (4927, 3969, 7, NULL, 'sock', '袜子', NULL, '外貌、服饰与打扮', 'A2', 0, 0, 25.79, 'He put on a clean pair of socks before the interview.', '面试前他穿上了一双干净的袜子。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4928, 3972, 7, NULL, 'spaceship', '宇宙飞船', NULL, '科学、技术与发明', 'A2', 0, 0, 25.79, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4928, 3972, 7, NULL, 'spaceship', '宇宙飞船', NULL, '科学、技术与发明', 'A2', 0, 0, 25.79, 'The spaceship landed safely on the moon.', '宇宙飞船安全地降落在月球上。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4929, 3978, 7, NULL, 'toast', '烤、烤面包', NULL, '食物、饮料与饮食', 'A2', 0, 0, 25.79, 'She likes to toast bread for breakfast every morning.', '她喜欢每天早上烤面包当早餐。', 'DeepSeek');
 
@@ -9892,51 +9892,51 @@ INSERT INTO `cet_reranked` VALUES (4931, 3373, 12, NULL, 'salad', '色拉', NULL
 
 INSERT INTO `cet_reranked` VALUES (4932, 3376, 12, NULL, 'sheep', '羊', NULL, '生物、动物与植物', 'A1', 0, 0, 25.65, 'The sheep graze on the hillside every morning.', '羊群每天早晨在山坡上吃草。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4933, 4976, 0, '★', 'abbreviation', '缩写', NULL, '语言、文字与符号', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4933, 4976, 0, '★', 'abbreviation', '缩写', NULL, '语言、文字与符号', NULL, 0, 0, 25, 'The abbreviation for this word is common.', '这个词的缩写很常见。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4934, 4980, 0, '★', 'aide', '助手', NULL, '人物身份与社会角色', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4934, 4980, 0, '★', 'aide', '助手', NULL, '人物身份与社会角色', NULL, 0, 0, 25, 'The professor\'s aide helped set up the lab.', '教授的助手帮忙布置了实验室。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4935, 4981, 0, NULL, 'AIDS', '艾滋病', NULL, '帮助、阻碍与影响', NULL, 0, 0, 25, 'economic aid', '经济援助', '真题 2005·T2');
 
-INSERT INTO `cet_reranked` VALUES (4936, 4983, 0, '★', 'almighty', '万能的', NULL, '宗教、信仰与仪式', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4936, 4983, 0, '★', 'almighty', '万能的', NULL, '宗教、信仰与仪式', NULL, 0, 0, 25, 'They believe in an almighty god who created the world.', '他们信仰一位创造世界的万能之神。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4937, 4984, 0, '★', 'aloft', '在空中、在高处', NULL, '空间、位置与距离', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4937, 4984, 0, '★', 'aloft', '在空中、在高处', NULL, '空间、位置与距离', NULL, 0, 0, 25, 'The balloon floated aloft in the blue sky.', '气球在蓝天上高高飘浮。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4938, 4986, 0, '★', 'analogue', '模拟的', NULL, '异同、相似与对比', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4938, 4986, 0, '★', 'analogue', '模拟的', NULL, '异同、相似与对比', NULL, 0, 0, 25, 'This old radio uses an analogue signal.', '这台旧收音机使用模拟信号。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4939, 4987, 0, '★', 'antagonism', '对抗', NULL, '冲突、竞争与斗争', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4939, 4987, 0, '★', 'antagonism', '对抗', NULL, '冲突、竞争与斗争', NULL, 0, 0, 25, 'There is clear antagonism between the two rival teams.', '这两个对手队伍之间存在明显的对抗。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4940, 4990, 0, '★', 'arbitrate', '仲裁', NULL, '法律、法规与司法', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4940, 4990, 0, '★', 'arbitrate', '仲裁', NULL, '法律、法规与司法', NULL, 0, 0, 25, 'The committee will arbitrate the dispute between the two clubs.', '委员会将仲裁这两个社团之间的纠纷。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4941, 4991, 0, '★', 'armor', '盔甲', NULL, '军事、战争与武器', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4941, 4991, 0, '★', 'armor', '盔甲', NULL, '军事、战争与武器', NULL, 0, 0, 25, 'The knight wore heavy armor into battle.', '骑士穿着沉重的盔甲上战场。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4942, 4992, 0, '★', 'artillery', '大炮', NULL, '军事、战争与武器', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4942, 4992, 0, '★', 'artillery', '大炮', NULL, '军事、战争与武器', NULL, 0, 0, 25, 'The old fort still has several artillery pieces.', '这座古堡里仍存有几门大炮。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4943, 4993, 0, NULL, 'ass', '屁股、驴', NULL, '人体部位与生理机能', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4943, 4993, 0, NULL, 'ass', '屁股、驴', NULL, '人体部位与生理机能', NULL, 0, 0, 25, 'The farmer tied the ass to a tree.', '农夫把驴拴在了一棵树上。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4944, 4994, 0, '★', 'assorted', '各种各样的', NULL, '异同、相似与对比', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4944, 4994, 0, '★', 'assorted', '各种各样的', NULL, '异同、相似与对比', NULL, 0, 0, 25, 'The bakery sells assorted cookies and cakes.', '这家面包店出售各式饼干和蛋糕。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4945, 4995, 0, '★', 'atrocity', '暴行', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4945, 4995, 0, '★', 'atrocity', '暴行', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 25, 'The war left many atrocities unpunished.', '那场战争留下了许多未受惩罚的暴行。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4946, 4997, 0, NULL, 'avenge', '报仇', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4946, 4997, 0, NULL, 'avenge', '报仇', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 25, 'She vowed to avenge her brother\'s death.', '她发誓要为哥哥的死报仇。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4947, 4998, 0, NULL, 'baby boom', '婴儿潮', NULL, '性别、年龄与人口', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4947, 4998, 0, NULL, 'baby boom', '婴儿潮', NULL, '性别、年龄与人口', NULL, 0, 0, 25, 'The baby boom changed schools across the country.', '婴儿潮改变了全国各地的学校。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4948, 4999, 0, '★', 'baffle', '使困惑', NULL, '记忆、注意与心智感知', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4948, 4999, 0, '★', 'baffle', '使困惑', NULL, '记忆、注意与心智感知', NULL, 0, 0, 25, 'The strange question baffled all the students.', '这个奇怪的问题让所有学生都感到困惑。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4949, 5000, 0, NULL, 'bamboo', '竹', NULL, '生物、动物与植物', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4949, 5000, 0, NULL, 'bamboo', '竹', NULL, '生物、动物与植物', NULL, 0, 0, 25, 'Bamboo grows very fast in warm climates.', '竹子在温暖的气候中生长得很快。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4950, 5002, 0, '★', 'barracks', '兵营', NULL, '军事、战争与武器', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4950, 5002, 0, '★', 'barracks', '兵营', NULL, '军事、战争与武器', NULL, 0, 0, 25, 'The soldiers returned to the barracks after training.', '训练结束后，士兵们回到了兵营。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4951, 5003, 0, '★', 'bead', '珠子', NULL, '通用名词(具体物件杂项)', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4951, 5003, 0, '★', 'bead', '珠子', NULL, '通用名词(具体物件杂项)', NULL, 0, 0, 25, 'She wore a necklace of colorful glass beads.', '她戴着一串彩色玻璃珠子项链。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4952, 5005, 0, '★', 'beetle', '甲虫', NULL, '生物、动物与植物', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4952, 5005, 0, '★', 'beetle', '甲虫', NULL, '生物、动物与植物', NULL, 0, 0, 25, 'A black beetle crawled across the garden path.', '一只黑色甲虫爬过花园小径。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4953, 5008, 0, NULL, 'Bible', '圣经', NULL, '宗教、信仰与仪式', NULL, 0, 0, 25, 'The Bible remains a central text in Western culture.', '圣经仍是西方文化的核心文本。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4954, 5009, 0, '★', 'binoculars', '双筒望远镜', NULL, '工具、器械与设备', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4954, 5009, 0, '★', 'binoculars', '双筒望远镜', NULL, '工具、器械与设备', NULL, 0, 0, 25, 'She brought binoculars to watch the birds.', '她带了双筒望远镜去观鸟。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4955, 5010, 0, NULL, 'bitch', '母狗', NULL, '生物、动物与植物', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4955, 5010, 0, NULL, 'bitch', '母狗', NULL, '生物、动物与植物', NULL, 0, 0, 25, 'The bitch fed her puppies in the yard.', '那只母狗在院子里给小狗喂奶。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4956, 5014, 0, NULL, 'bowel', '肠', NULL, '人体部位与生理机能', NULL, 0, 0, 25, 'The disease can damage the bowel and other organs.', '这种疾病会损害肠道和其他器官。', 'DeepSeek');
 
@@ -9944,239 +9944,239 @@ INSERT INTO `cet_reranked` VALUES (4957, 5016, 0, '★', 'brace', '支撑、支�
 
 INSERT INTO `cet_reranked` VALUES (4958, 5018, 0, NULL, 'brandy', '白兰地酒', NULL, '食物、饮料与饮食', NULL, 0, 0, 25, 'He poured a glass of brandy after dinner.', '晚饭后他倒了一杯白兰地。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4959, 5019, 0, NULL, 'bridegroom', '新郎', NULL, '家庭与亲属关系', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4959, 5019, 0, NULL, 'bridegroom', '新郎', NULL, '家庭与亲属关系', NULL, 0, 0, 25, 'The bridegroom smiled at his bride.', '新郎对着新娘微笑。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4960, 5020, 0, NULL, 'broke', '破产的', NULL, '制造、破坏与物理改变', NULL, 0, 0, 25, 'a break for lunch', '午餐休息', '真题 2008·T1');
 
-INSERT INTO `cet_reranked` VALUES (4961, 5021, 0, NULL, 'brunch', '早午餐', NULL, '食物、饮料与饮食', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4961, 5021, 0, NULL, 'brunch', '早午餐', NULL, '食物、饮料与饮食', NULL, 0, 0, 25, 'We often enjoy brunch together on Sunday mornings.', '我们常在周日早上一起吃早午餐。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4962, 5023, 0, '★', 'Buddhism', '佛教', NULL, '宗教、信仰与仪式', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4962, 5023, 0, '★', 'Buddhism', '佛教', NULL, '宗教、信仰与仪式', NULL, 0, 0, 25, 'Buddhism originated in ancient India.', '佛教起源于古印度。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4963, 5027, 0, NULL, 'calling', '使命、职业', NULL, '说、讲与口头表达', NULL, 0, 0, 25, 'She called her professor to discuss the research proposal.', '她打电话给教授讨论研究计划。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4964, 5029, 0, '★', 'Catholic', '天主教徒、天主教的', NULL, '宗教、信仰与仪式', NULL, 0, 0, 25, 'The Catholic community built a new church downtown.', '天主教社区在市中心建了一座新教堂。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4965, 5030, 0, '★', 'cauliflower', '花椰菜', NULL, '生物、动物与植物', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4965, 5030, 0, '★', 'cauliflower', '花椰菜', NULL, '生物、动物与植物', NULL, 0, 0, 25, 'My mother cooks cauliflower with garlic for dinner.', '我妈妈晚餐用大蒜做花椰菜。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4966, 5031, 0, NULL, 'cell-phone', '手机', NULL, '通讯、邮政与联络', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4966, 5031, 0, NULL, 'cell-phone', '手机', NULL, '通讯、邮政与联络', NULL, 0, 0, 25, 'She checked her cell-phone during the break.', '她在休息时查看了手机。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4967, 5032, 0, NULL, 'Celsius', '摄氏', NULL, '形状、尺寸与度量', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4967, 5032, 0, NULL, 'Celsius', '摄氏', NULL, '形状、尺寸与度量', NULL, 0, 0, 25, 'Water boils at 100 degrees Celsius.', '水在100摄氏度沸腾。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4968, 5033, 0, '★', 'chant', '圣歌、吟唱', NULL, '宗教、信仰与仪式', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4968, 5033, 0, '★', 'chant', '圣歌、吟唱', NULL, '宗教、信仰与仪式', NULL, 0, 0, 25, 'The monks chant softly in the old temple.', '僧侣们在古寺中轻声吟唱。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4969, 5034, 0, NULL, 'Christ', '基督', NULL, '宗教、信仰与仪式', NULL, 0, 0, 25, 'Christ is central to the Christian faith.', '基督是基督教信仰的核心。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4970, 5035, 0, NULL, 'cigaret', '香烟', 'cigarette', '通用名词(具体物件杂项)', NULL, 0, 0, 25, 'extinguish the cigarette', '熄灭香烟', '真题 2006·T4');
 
-INSERT INTO `cet_reranked` VALUES (4971, 5036, 0, NULL, 'clear-cut', '清晰的', NULL, '真伪、虚实与确定性', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4971, 5036, 0, NULL, 'clear-cut', '清晰的', NULL, '真伪、虚实与确定性', NULL, 0, 0, 25, 'The teacher gave clear-cut instructions for the project.', '老师对这个项目给出了清晰的指示。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4972, 5038, 0, NULL, 'clockwise', '顺时针方向地', 'clockwize', '道路、路线与方向', NULL, 0, 0, 25, 'The motor rotates clockwise to open the valve.', '电机顺时针旋转以打开阀门。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4973, 5041, 0, NULL, 'cock', '公鸡', NULL, '生物、动物与植物', NULL, 0, 0, 25, 'The cock crowed loudly at dawn every day.', '公鸡每天黎明高声啼叫。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4974, 5042, 0, '★', 'cockpit', '战场', NULL, '军事、战争与武器', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4974, 5042, 0, '★', 'cockpit', '战场', NULL, '军事、战争与武器', NULL, 0, 0, 25, 'The pilot returned to the cockpit after the mission.', '任务结束后，飞行员回到了战场。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4975, 5043, 0, '★', 'coexist', '共存', NULL, '合作、分享与联合', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4975, 5043, 0, '★', 'coexist', '共存', NULL, '合作、分享与联合', NULL, 0, 0, 25, 'Different cultures can coexist peacefully in one city.', '不同的文化可以在同一座城市里和平共存。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4976, 5044, 0, NULL, 'cohesion', '凝聚力', NULL, '合作、分享与联合', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4976, 5044, 0, NULL, 'cohesion', '凝聚力', NULL, '合作、分享与联合', NULL, 0, 0, 25, 'Team sports can build strong cohesion among students.', '团队运动能在学生之间建立强大的凝聚力。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4977, 5046, 0, '★', 'colonel', '上校', NULL, '军事、战争与武器', NULL, 0, 0, 25, 'The colonel ordered his troops to advance at dawn.', '上校命令部队在黎明时前进。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4978, 5048, 0, '★', 'concurrent', '同时发生的', NULL, '时间、日期与时期', NULL, 0, 0, 25, 'Concurrent storms caused severe flooding in two regions.', '同时发生的暴风雨导致两个地区发生严重洪灾。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4979, 5049, 0, NULL, 'Confucian', '儒家', NULL, '信念、观点与哲学思想', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4979, 5049, 0, NULL, 'Confucian', '儒家', NULL, '信念、观点与哲学思想', NULL, 0, 0, 25, 'Confucian ideas still shape Chinese education today.', '儒家思想至今仍影响着中国的教育。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4980, 5052, 0, '★', 'corrode', '腐蚀', NULL, '制造、破坏与物理改变', NULL, 0, 0, 25, 'Salt water can corrode metal structures quickly.', '盐水会迅速腐蚀金属结构。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4981, 5053, 0, '★', 'coup', '政变', NULL, '政治、政府与制度', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4981, 5053, 0, '★', 'coup', '政变', NULL, '政治、政府与制度', NULL, 0, 0, 25, 'The army staged a coup and seized power.', '军队发动政变夺取了政权。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4982, 5054, 0, '★', 'crackdown', '镇压', NULL, '领导、权力与服从', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4982, 5054, 0, '★', 'crackdown', '镇压', NULL, '领导、权力与服从', NULL, 0, 0, 25, 'The government launched a crackdown on illegal gambling.', '政府发起了一场打击非法赌博的镇压行动。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4983, 5055, 0, '★', 'cradle', '摇篮', NULL, '房间、家具与家居用品', NULL, 0, 0, 25, 'The baby slept quietly in a wooden cradle.', '婴儿在木制摇篮里安静地睡着。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4984, 5057, 0, '★', 'cub', '幼兽', NULL, '生物、动物与植物', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4984, 5057, 0, '★', 'cub', '幼兽', NULL, '生物、动物与植物', NULL, 0, 0, 25, 'The mother bear protects her cub carefully.', '母熊小心地保护着她的幼崽。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4985, 5058, 0, '★', 'cunning', '狡猾的', NULL, '性格与品性', NULL, 0, 0, 25, 'a cunning tailor', '一个狡猾的裁缝', '真题 2015英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (4986, 5059, 0, '★', 'curfew', '宵禁', NULL, '法律、法规与司法', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4986, 5059, 0, '★', 'curfew', '宵禁', NULL, '法律、法规与司法', NULL, 0, 0, 25, 'The city imposed a strict curfew after the riots.', '暴乱后，该市实行了严格的宵禁。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4987, 5060, 0, '★', 'curtail', '削减', NULL, '制造、破坏与物理改变', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4987, 5060, 0, '★', 'curtail', '削减', NULL, '制造、破坏与物理改变', NULL, 0, 0, 25, 'The school curtailed its spending on new books.', '学校削减了购买新书的开支。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4988, 5064, 0, '★', 'deadlock', '僵局', NULL, '冲突、竞争与斗争', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4988, 5064, 0, '★', 'deadlock', '僵局', NULL, '冲突、竞争与斗争', NULL, 0, 0, 25, 'The talks ended in a deadlock over pay.', '谈判因薪酬问题陷入僵局。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4989, 5066, 0, '★', 'decimal', '小数', NULL, '数学、数量与计算', NULL, 0, 0, 25, 'The decimal system simplifies complex calculations.', '十进制小数系统简化了复杂的计算。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4990, 5067, 0, '★', 'delude', '欺骗', NULL, '声称、承认、否认与承诺', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4990, 5067, 0, '★', 'delude', '欺骗', NULL, '声称、承认、否认与承诺', NULL, 0, 0, 25, 'Don\'t delude yourself with false hopes.', '不要用虚假的希望欺骗自己。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4991, 5068, 0, '★', 'depreciate', '贬值', NULL, '价格、价值与财富', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4991, 5068, 0, '★', 'depreciate', '贬值', NULL, '价格、价值与财富', NULL, 0, 0, 25, 'The old car will depreciate quickly.', '这辆旧车会很快贬值。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4992, 5069, 0, '★', 'desolate', '荒凉的', NULL, '通用形容词(性质状态杂项)', NULL, 0, 0, 25, 'The desolate landscape stretched for miles after the war.', '战后，这片荒凉的土地绵延数英里。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4993, 5070, 0, NULL, 'despatch', '派遣', NULL, '通讯、邮政与联络', NULL, 0, 0, 25, 'The company will despatch engineers to the remote site.', '公司将派遣工程师前往偏远现场。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4994, 5073, 0, '★', 'discord', '不一致、不和谐', NULL, '冲突、竞争与斗争', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4994, 5073, 0, '★', 'discord', '不一致、不和谐', NULL, '冲突、竞争与斗争', NULL, 0, 0, 25, 'The discord between the two reports confused everyone.', '两份报告之间的不一致让所有人都感到困惑。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4995, 5077, 0, '★', 'dressing', '敷料、打扮', NULL, '外貌、服饰与打扮', NULL, 0, 0, 25, 'She dressed quickly and left for the interview.', '她迅速穿好衣服，去参加面试了。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (4996, 5078, 0, '★', 'Easter', '复活节', NULL, '宗教、信仰与仪式', NULL, 0, 0, 25, 'Many families celebrate Easter with a festive meal.', '许多家庭以节日大餐庆祝复活节。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4997, 5081, 0, NULL, 'eggplant', '茄子', NULL, '食物、饮料与饮食', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4997, 5081, 0, NULL, 'eggplant', '茄子', NULL, '食物、饮料与饮食', NULL, 0, 0, 25, 'She cooked eggplant with garlic for dinner.', '她晚餐做了蒜香茄子。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4998, 5083, 0, '★', 'embroidery', '刺绣', NULL, '外貌、服饰与打扮', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4998, 5083, 0, '★', 'embroidery', '刺绣', NULL, '外貌、服饰与打扮', NULL, 0, 0, 25, 'She learned embroidery from her grandmother.', '她跟祖母学刺绣。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (4999, 5084, 0, '★', 'envoy', '特使', NULL, '外交、国际关系与条约', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (4999, 5084, 0, '★', 'envoy', '特使', NULL, '外交、国际关系与条约', NULL, 0, 0, 25, 'The envoy delivered a message to the president.', '特使向总统递交了一封信。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5000, 5085, 0, '★', 'exponent', '倡导者、指数幂', NULL, '数学、数量与计算', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5000, 5085, 0, '★', 'exponent', '倡导者、指数幂', NULL, '数学、数量与计算', NULL, 0, 0, 25, 'She is a famous exponent of green energy.', '她是绿色能源的著名倡导者。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5001, 5086, 0, NULL, 'fable', '寓言', NULL, '文学、戏剧与影视', NULL, 0, 0, 25, 'The teacher read a fable about honesty to the class.', '老师给全班读了一则关于诚实的寓言。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5002, 5090, 0, NULL, 'fireworks', '烟花', NULL, '娱乐、游戏与休闲', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5002, 5090, 0, NULL, 'fireworks', '烟花', NULL, '娱乐、游戏与休闲', NULL, 0, 0, 25, 'The fireworks lit up the night sky.', '烟花照亮了夜空。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5003, 5091, 0, '★', 'flank', '侧面', NULL, '整体、部分与组成', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5003, 5091, 0, '★', 'flank', '侧面', NULL, '整体、部分与组成', NULL, 0, 0, 25, 'The soldiers attacked the enemy\'s left flank.', '士兵们攻击了敌人的左侧翼。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5004, 5093, 0, '★', 'fragrant', '馥郁的', NULL, '感官动作与感知', NULL, 0, 0, 25, 'The garden was filled with fragrant flowers.', '花园里开满了馥郁的花朵。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5005, 5094, 0, '★', 'franchise', '特权、选举权', 'franchize', '政治、政府与制度', NULL, 0, 0, 25, 'Women fought hard to win the franchise in many countries.', '在许多国家，女性为赢得选举权进行了艰苦的斗争。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5006, 5096, 0, NULL, 'fuck', '他妈的、性交', NULL, '生命阶段与生老病死', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5006, 5096, 0, NULL, 'fuck', '他妈的、性交', NULL, '生命阶段与生老病死', NULL, 0, 0, 25, 'He told me to fuck off.', '他叫我滚开。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5007, 5101, 0, '★', 'glamor', '魅力', 'glamour', '优点、美德与正面评价', NULL, 0, 0, 25, 'the glamour of Hollywood', '(glamor)n. 魅力 / 魔法v. 迷惑', '真题 2011英一·T4');
 
-INSERT INTO `cet_reranked` VALUES (5008, 5102, 0, '★', 'glossary', '词汇表', NULL, '书籍、文献与图书馆', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5008, 5102, 0, '★', 'glossary', '词汇表', NULL, '书籍、文献与图书馆', NULL, 0, 0, 25, 'The glossary at the back helps students learn new words.', '书后的词汇表帮助学生学新单词。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5009, 5104, 0, '★', 'gospel', '福音', NULL, '宗教、信仰与仪式', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5009, 5104, 0, '★', 'gospel', '福音', NULL, '宗教、信仰与仪式', NULL, 0, 0, 25, 'The priest read the gospel to the students.', '神父向学生们宣读福音。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5010, 5105, 0, '★', 'grease', '油脂', NULL, '材料、原料与物质', NULL, 0, 0, 25, 'The mechanic wiped the grease off the engine parts.', '机械师擦去了发动机零件上的油脂。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5011, 5106, 0, '★', 'groove', '槽', NULL, '形状、尺寸与度量', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5011, 5106, 0, '★', 'groove', '槽', NULL, '形状、尺寸与度量', NULL, 0, 0, 25, 'The carpenter cut a groove in the wood.', '木匠在木头上刻了一条槽。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5012, 5108, 0, NULL, 'hereby', '特此', NULL, '介词、连词与功能词', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5012, 5108, 0, NULL, 'hereby', '特此', NULL, '介词、连词与功能词', NULL, 0, 0, 25, 'I hereby declare the meeting open.', '我特此宣布会议开始。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5013, 5111, 0, NULL, 'homosexual', '同性恋', NULL, '性别、年龄与人口', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5013, 5111, 0, NULL, 'homosexual', '同性恋', NULL, '性别、年龄与人口', NULL, 0, 0, 25, 'The novel tells a story about a homosexual couple.', '这部小说讲述了一对同性恋伴侣的故事。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5014, 5112, 0, NULL, 'horsepower', '马力', NULL, '能源、燃料与电力', NULL, 0, 0, 25, 'The new engine produces more horsepower than before.', '新发动机产生的马力比之前更大。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5015, 5113, 0, NULL, 'hotdog', '卖弄', NULL, '食物、饮料与饮食', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5015, 5113, 0, NULL, 'hotdog', '卖弄', NULL, '食物、饮料与饮食', NULL, 0, 0, 25, 'He likes to hotdog on the basketball court.', '他喜欢在篮球场上卖弄。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5016, 5114, 0, '★', 'hound', '猎狗', NULL, '生物、动物与植物', NULL, 0, 0, 25, 'The hound followed the scent through the forest.', '猎狗循着气味穿过森林。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5017, 5115, 0, '★', 'howl', '嚎叫', NULL, '声音、喊叫与嗓音', NULL, 0, 0, 25, 'The wind howled through the empty streets all night.', '风整夜在空荡的街道上呼啸。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5018, 5116, 0, '★', 'hurdle', '障碍', NULL, '帮助、阻碍与影响', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5018, 5116, 0, '★', 'hurdle', '障碍', NULL, '帮助、阻碍与影响', NULL, 0, 0, 25, 'Every new student must overcome the language hurdle.', '每个新生都必须克服语言障碍。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5019, 5120, 0, '★', 'illicit', '非法的', NULL, '法律、法规与司法', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5019, 5120, 0, '★', 'illicit', '非法的', NULL, '法律、法规与司法', NULL, 0, 0, 25, 'Police found illicit drugs in his dorm room.', '警方在他的宿舍里发现了非法毒品。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5020, 5121, 0, '★', 'impromptu', '即兴曲、即席的', NULL, '艺术、音乐与美术', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5020, 5121, 0, '★', 'impromptu', '即兴曲、即席的', NULL, '艺术、音乐与美术', NULL, 0, 0, 25, 'She played an impromptu piece at the party.', '她在聚会上即兴演奏了一首曲子。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5021, 5122, 0, '★', 'indict', '起诉', NULL, '法律、法规与司法', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5021, 5122, 0, '★', 'indict', '起诉', NULL, '法律、法规与司法', NULL, 0, 0, 25, 'The court decided to indict him for fraud.', '法院决定以欺诈罪起诉他。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5022, 5123, 0, '★', 'inflict', '使遭受、折磨', NULL, '帮助、阻碍与影响', NULL, 0, 0, 25, 'The new tax policy may inflict heavy burdens on small businesses.', '新的税收政策可能会给小企业带来沉重负担。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5023, 5125, 0, '★', 'inmate', '犯人', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5023, 5125, 0, '★', 'inmate', '犯人', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 25, 'The inmate writes a letter to his family.', '那名犯人给家人写了一封信。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5024, 5130, 0, NULL, 'jeep', '吉普车', NULL, '交通、运输与车辆', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5024, 5130, 0, NULL, 'jeep', '吉普车', NULL, '交通、运输与车辆', NULL, 0, 0, 25, 'They drove a jeep across the desert.', '他们开着一辆吉普车穿过沙漠。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5025, 5134, 0, NULL, 'knowhow', '诀窍', NULL, '知识、学问与智慧', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5025, 5134, 0, NULL, 'knowhow', '诀窍', NULL, '知识、学问与智慧', NULL, 0, 0, 25, 'She shared her knowhow about cooking healthy meals.', '她分享了做健康餐的诀窍。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5026, 5135, 0, '★', 'lash', '鞭打、抨击、睫毛', NULL, '手部动作', NULL, 0, 0, 25, 'Critics lash the new policy as unfair.', '批评者抨击这项新政策不公平。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5027, 5136, 0, NULL, 'lass', '小姑娘、少女', NULL, '性别、年龄与人口', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5027, 5136, 0, NULL, 'lass', '小姑娘、少女', NULL, '性别、年龄与人口', NULL, 0, 0, 25, 'The lass next door often helps her mother.', '隔壁的小姑娘经常帮妈妈干活。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5028, 5138, 0, '★', 'lesbian', '女同性恋的', NULL, '性别、年龄与人口', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5028, 5138, 0, '★', 'lesbian', '女同性恋的', NULL, '性别、年龄与人口', NULL, 0, 0, 25, 'The lesbian couple lives happily in our neighborhood.', '这对女同性恋伴侣在我们社区幸福地生活着。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5029, 5139, 0, '★', 'lieutenant', '中尉', NULL, '军事、战争与武器', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5029, 5139, 0, '★', 'lieutenant', '中尉', NULL, '军事、战争与武器', NULL, 0, 0, 25, 'The lieutenant led his soldiers across the river.', '中尉带领士兵们渡过了河。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5030, 5140, 0, '★', 'lime', '酸橙、石灰', NULL, '食物、饮料与饮食', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5030, 5140, 0, '★', 'lime', '酸橙、石灰', NULL, '食物、饮料与饮食', NULL, 0, 0, 25, 'She added fresh lime juice to her drink.', '她往饮料里加了新鲜的酸橙汁。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5031, 5141, 0, '★', 'limelight', '聚光灯', NULL, '火、光与热', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5031, 5141, 0, '★', 'limelight', '聚光灯', NULL, '火、光与热', NULL, 0, 0, 25, 'The young singer finally stepped into the limelight.', '这位年轻歌手终于步入了聚光灯下。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5032, 5143, 0, '★', 'lipstick', '口红', NULL, '外貌、服饰与打扮', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5032, 5143, 0, '★', 'lipstick', '口红', NULL, '外貌、服饰与打扮', NULL, 0, 0, 25, 'She wears bright red lipstick to the party.', '她涂着鲜红的口红去参加聚会。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5033, 5146, 0, '★', 'logistics', '物流', NULL, '交通、运输与车辆', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5033, 5146, 0, '★', 'logistics', '物流', NULL, '交通、运输与车辆', NULL, 0, 0, 25, 'The company handles logistics for online stores.', '这家公司为网店处理物流。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5034, 5147, 0, '★', 'loot', '抢劫', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5034, 5147, 0, '★', 'loot', '抢劫', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 25, 'Thieves looted the store during the blackout.', '停电期间窃贼抢劫了那家商店。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5035, 5148, 0, '★', 'lotion', '洗剂、乳液', NULL, '健康、疾病与医疗', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5035, 5148, 0, '★', 'lotion', '洗剂、乳液', NULL, '健康、疾病与医疗', NULL, 0, 0, 25, 'She applies lotion to her dry hands every night.', '她每晚给干燥的双手涂乳液。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5036, 5149, 0, '★', 'magistrate', '地方法官', NULL, '职业与职位', NULL, 0, 0, 25, 'The magistrate dismissed the case for lack of evidence.', '地方法官因证据不足驳回了此案。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5037, 5150, 0, '★', 'majesty', '威严', NULL, '领导、权力与服从', NULL, 0, 0, 25, 'The judge\'s majesty commands respect in the courtroom.', '法官的威严在法庭上令人肃然起敬。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5038, 5151, 0, '★', 'maneuver', '操纵、策略', NULL, '军事、战争与武器', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5038, 5151, 0, '★', 'maneuver', '操纵、策略', NULL, '军事、战争与武器', NULL, 0, 0, 25, 'The driver maneuvered the car into a narrow space.', '司机把车巧妙地开进了一个狭窄的空间。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5039, 5153, 0, NULL, 'Marxism', '马克思主义', NULL, '信念、观点与哲学思想', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5039, 5153, 0, NULL, 'Marxism', '马克思主义', NULL, '信念、观点与哲学思想', NULL, 0, 0, 25, 'We study Marxism in our political science class.', '我们在政治学课上学习马克思主义。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5040, 5156, 0, NULL, 'Medicare', '医疗保险', NULL, '健康、疾病与医疗', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5040, 5156, 0, NULL, 'Medicare', '医疗保险', NULL, '健康、疾病与医疗', NULL, 0, 0, 25, 'Medicare helps elderly people pay for hospital care.', '医疗保险帮助老年人支付住院费用。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5041, 5158, 0, NULL, 'middle-class', '中产阶级的', NULL, '国家、民族与地区', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5041, 5158, 0, NULL, 'middle-class', '中产阶级的', NULL, '国家、民族与地区', NULL, 0, 0, 25, 'Her family belongs to a typical middle-class neighborhood.', '她家属于典型的中产阶级社区。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5042, 5160, 0, '★', 'militia', '民兵组织', NULL, '军事、战争与武器', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5042, 5160, 0, '★', 'militia', '民兵组织', NULL, '军事、战争与武器', NULL, 0, 0, 25, 'The local militia trains every weekend.', '当地民兵组织每周末训练。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5043, 5162, 0, NULL, 'mistress', '情妇', NULL, '人物身份与社会角色', NULL, 0, 0, 25, 'The scandal revealed that the politician had a secret mistress.', '丑闻揭露了这位政客有一个秘密情妇。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5044, 5166, 0, NULL, 'negate', '否定', NULL, '声称、承认、否认与承诺', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5044, 5166, 0, NULL, 'negate', '否定', NULL, '声称、承认、否认与承诺', NULL, 0, 0, 25, 'His evidence seems to negate our theory.', '他的证据似乎否定了我们的理论。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5045, 5167, 0, '★', 'nil', '零', NULL, '数学、数量与计算', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5045, 5167, 0, '★', 'nil', '零', NULL, '数学、数量与计算', NULL, 0, 0, 25, 'The team scored nil in the final match.', '该队在决赛中一分未得。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5046, 5170, 0, NULL, 'nude', '与生俱有的', NULL, '外貌、服饰与打扮', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5046, 5170, 0, NULL, 'nude', '与生俱有的', NULL, '外貌、服饰与打扮', NULL, 0, 0, 25, 'The artist painted her in a nude pose.', '画家为她画了一幅裸体画。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5047, 5171, 0, '★', 'oar', '桨', NULL, '工具、器械与设备', NULL, 0, 0, 25, 'Each rower pulled the oar with steady rhythm.', '每位划手有节奏地划动船桨。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5048, 5172, 0, '★', 'obscene', '猥亵的', NULL, '缺点、问题与负面评价', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5048, 5172, 0, '★', 'obscene', '猥亵的', NULL, '缺点、问题与负面评价', NULL, 0, 0, 25, 'The movie was banned for its obscene scenes.', '这部电影因有猥亵场景而被禁。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5049, 5175, 0, NULL, 'odds', '可能性', NULL, '难易、简繁与可能性', NULL, 0, 0, 25, 'the odds of finding a good book', '找到一本好书的可能性', '真题 2007·T3');
 
-INSERT INTO `cet_reranked` VALUES (5050, 5179, 0, NULL, 'outdated', '过时的', NULL, '变化、发展与趋势', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5050, 5179, 0, NULL, 'outdated', '过时的', NULL, '变化、发展与趋势', NULL, 0, 0, 25, 'This textbook is outdated and needs replacing.', '这本教科书过时了，需要更换。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5051, 5181, 0, '★', 'override', '推翻', NULL, '领导、权力与服从', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5051, 5181, 0, '★', 'override', '推翻', NULL, '领导、权力与服从', NULL, 0, 0, 25, 'The judge decided to override the earlier ruling.', '法官决定推翻先前的裁决。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5052, 5182, 0, '★', 'overt', '公开的、明显的', NULL, '真伪、虚实与确定性', NULL, 0, 0, 25, 'The overt criticism of the policy surprised many observers.', '对该政策的公开批评让许多观察人士感到意外。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5053, 5183, 0, NULL, 'paddy', '稻田', NULL, '农业、种植与畜牧', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5053, 5183, 0, NULL, 'paddy', '稻田', NULL, '农业、种植与畜牧', NULL, 0, 0, 25, 'The farmers work in the paddy all day.', '农民们整天在稻田里劳作。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5054, 5187, 0, '★', 'parish', '教区', NULL, '宗教、信仰与仪式', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5054, 5187, 0, '★', 'parish', '教区', NULL, '宗教、信仰与仪式', NULL, 0, 0, 25, 'The old church serves the whole parish.', '这座古老的教堂为整个教区服务。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5055, 5190, 0, '★', 'pending', '待定的、直到', NULL, '真伪、虚实与确定性', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5055, 5190, 0, '★', 'pending', '待定的、直到', NULL, '真伪、虚实与确定性', NULL, 0, 0, 25, 'The final decision is still pending.', '最终决定仍未确定。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5056, 5193, 0, NULL, 'pistol', '手枪', NULL, '军事、战争与武器', NULL, 0, 0, 25, 'Police found a pistol hidden under the bed.', '警方发现床下藏着一把手枪。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5057, 5194, 0, '★', 'plaintiff', '原告', NULL, '法律、法规与司法', NULL, 0, 0, 25, 'The plaintiff sought compensation for the damage.', '原告就损害寻求赔偿。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5058, 5196, 0, NULL, 'podcast', '播客', NULL, '新闻媒体与出版', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5058, 5196, 0, NULL, 'podcast', '播客', NULL, '新闻媒体与出版', NULL, 0, 0, 25, 'I listen to a podcast every morning.', '我每天早上听播客。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5059, 5198, 0, '★', 'polytechnic', '理工学院', NULL, '教育机构与设施', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5059, 5198, 0, '★', 'polytechnic', '理工学院', NULL, '教育机构与设施', NULL, 0, 0, 25, 'She studies engineering at a polytechnic in the city.', '她在城里的一所理工学院学习工程学。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5060, 5200, 0, '★', 'proximate', '最接近的', NULL, '异同、相似与对比', NULL, 0, 0, 25, 'The proximate cause of the crisis remains unclear.', '这场危机最接近的原因仍不清楚。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5061, 5201, 0, '★', 'quart', '夸脱', NULL, '形状、尺寸与度量', NULL, 0, 0, 25, 'The recipe calls for a quart of fresh milk.', '这个食谱需要一夸脱新鲜牛奶。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5062, 5203, 0, NULL, 'ratify', '批准', NULL, '法律、法规与司法', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5062, 5203, 0, NULL, 'ratify', '批准', NULL, '法律、法规与司法', NULL, 0, 0, 25, 'The committee will ratify the new plan tomorrow.', '委员会明天将批准这项新计划。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5063, 5204, 0, '★', 'referendum', '公民投票', NULL, '政治、政府与制度', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5063, 5204, 0, '★', 'referendum', '公民投票', NULL, '政治、政府与制度', NULL, 0, 0, 25, 'The town held a referendum on the new school.', '镇上就新学校举行了公民投票。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5064, 5206, 0, '★', 'regiment', '（军）团', NULL, '军事、战争与武器', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5064, 5206, 0, '★', 'regiment', '（军）团', NULL, '军事、战争与武器', NULL, 0, 0, 25, 'The regiment marched through the town at dawn.', '该团黎明时穿过小镇行进。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5065, 5207, 0, '★', 'rehabilitate', '改造', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5065, 5207, 0, '★', 'rehabilitate', '改造', NULL, '犯罪、惩罚与监狱', NULL, 0, 0, 25, 'The program aims to rehabilitate young offenders.', '该项目旨在改造年轻的罪犯。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5066, 5208, 0, '★', 'reshuffle', '改组', NULL, '管理、组织与职场行为', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5066, 5208, 0, '★', 'reshuffle', '改组', NULL, '管理、组织与职场行为', NULL, 0, 0, 25, 'The company will reshuffle its management team next month.', '公司下个月将改组管理团队。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5067, 5209, 0, NULL, 'résumé', '简历', NULL, '工作、就业与职业生涯', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5067, 5209, 0, NULL, 'résumé', '简历', NULL, '工作、就业与职业生涯', NULL, 0, 0, 25, 'She sent her résumé to three companies.', '她把简历投给了三家公司。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5068, 5210, 0, '★', 'retaliate', '报复', NULL, '冲突、竞争与斗争', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5068, 5210, 0, '★', 'retaliate', '报复', NULL, '冲突、竞争与斗争', NULL, 0, 0, 25, 'He refused to retaliate against his critics.', '他拒绝对批评他的人进行报复。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5069, 5211, 0, '★', 'retarded', '智力迟钝的', NULL, '记忆、注意与心智感知', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5069, 5211, 0, '★', 'retarded', '智力迟钝的', NULL, '记忆、注意与心智感知', NULL, 0, 0, 25, 'The doctor said the child was mentally retarded.', '医生说这个孩子智力迟钝。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5070, 5213, 0, '★', 'salute', '致敬、敬礼', NULL, '军事、战争与武器', NULL, 0, 0, 25, 'We salute the scientists who advanced our understanding.', '我们向推动我们认知进步的科学家们致敬。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5071, 5218, 0, '★', 'sergeant', '中士、警官', NULL, '军事、战争与武器', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5071, 5218, 0, '★', 'sergeant', '中士、警官', NULL, '军事、战争与武器', NULL, 0, 0, 25, 'The sergeant praised the young soldiers for their courage.', '中士表扬了年轻士兵们的勇气。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5072, 5220, 0, '★', 'shipyard', '造船厂', NULL, '工业、制造与工厂', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5072, 5220, 0, '★', 'shipyard', '造船厂', NULL, '工业、制造与工厂', NULL, 0, 0, 25, 'My uncle works at a large shipyard.', '我叔叔在一家大型造船厂工作。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5073, 5221, 0, NULL, 'shit', '大便', NULL, '人体部位与生理机能', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5073, 5221, 0, NULL, 'shit', '大便', NULL, '人体部位与生理机能', NULL, 0, 0, 25, 'The dog left shit on the campus lawn.', '那只狗在校园草坪上留下了大便。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5074, 5222, 0, '★', 'shrub', '灌木', NULL, '生物、动物与植物', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5074, 5222, 0, '★', 'shrub', '灌木', NULL, '生物、动物与植物', NULL, 0, 0, 25, 'A small shrub grows beside the library.', '图书馆旁边长着一棵小灌木。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5075, 5223, 0, NULL, 'skyline', '天际线', NULL, '颜色、外观与视觉特征', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5075, 5223, 0, NULL, 'skyline', '天际线', NULL, '颜色、外观与视觉特征', NULL, 0, 0, 25, 'The city skyline looks beautiful at sunset.', '日落时分，城市天际线看起来很美。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5076, 5226, 0, NULL, 'socialism', '社会主义', NULL, '政治、政府与制度', NULL, 0, 0, 25, 'Socialism seeks to reduce economic inequality.', '社会主义旨在减少经济不平等。', 'DeepSeek');
 
@@ -10194,27 +10194,27 @@ INSERT INTO `cet_reranked` VALUES (5082, 5241, 0, NULL, 'Thanksgiving', '感恩�
 
 INSERT INTO `cet_reranked` VALUES (5083, 5244, 0, '★', 'thorn', '刺', NULL, '生物、动物与植物', NULL, 0, 0, 25, 'The rose\'s sharp thorn cut his finger.', '玫瑰的尖刺划破了他的手指。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5084, 5251, 0, '★', 'petrochemical', '石油化学制品', NULL, '材料、原料与物质', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5084, 5251, 0, '★', 'petrochemical', '石油化学制品', NULL, '材料、原料与物质', NULL, 0, 0, 25, 'The factory produces petrochemicals for everyday products.', '这家工厂生产用于日常产品的石油化学制品。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5085, 5253, 0, '★', 'uprising', '起义', NULL, '冲突、竞争与斗争', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5085, 5253, 0, '★', 'uprising', '起义', NULL, '冲突、竞争与斗争', NULL, 0, 0, 25, 'The uprising spread quickly across the northern provinces.', '起义迅速蔓延到北方各省。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5086, 5258, 0, '★', 'velvet', '天鹅绒', NULL, '材料、原料与物质', NULL, 0, 0, 25, 'The queen wore a velvet gown at the ceremony.', '女王在仪式上穿了一件天鹅绒长袍。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5087, 5260, 0, '★', 'waive', '放弃', NULL, '声称、承认、否认与承诺', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5087, 5260, 0, '★', 'waive', '放弃', NULL, '声称、承认、否认与承诺', NULL, 0, 0, 25, 'She decided to waive her right to appeal.', '她决定放弃上诉权。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5088, 5261, 0, NULL, 'watertight', '无懈可击的、防漏水的', NULL, '真伪、虚实与确定性', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5088, 5261, 0, NULL, 'watertight', '无懈可击的、防漏水的', NULL, '真伪、虚实与确定性', NULL, 0, 0, 25, 'The lawyer built a watertight case against the company.', '律师针对该公司构建了一个无懈可击的案子。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5089, 5262, 0, NULL, 'webcast', '网络直播', NULL, '新闻媒体与出版', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5089, 5262, 0, NULL, 'webcast', '网络直播', NULL, '新闻媒体与出版', NULL, 0, 0, 25, 'Our class watched a science webcast together.', '我们班一起观看了一场科学网络直播。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5090, 5264, 0, NULL, 'well-being', '幸福', NULL, '情绪与情感', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5090, 5264, 0, NULL, 'well-being', '幸福', NULL, '情绪与情感', NULL, 0, 0, 25, 'Exercise improves both physical and mental well-being.', '锻炼能增进身心健康与幸福。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5091, 5266, 0, NULL, 'well-off', '顺利的、手头宽裕的', NULL, '价格、价值与财富', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5091, 5266, 0, NULL, 'well-off', '顺利的、手头宽裕的', NULL, '价格、价值与财富', NULL, 0, 0, 25, 'Her family is well-off and lives comfortably.', '她家手头宽裕，生活舒适。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5092, 5267, 0, '★', 'wharf', '码头', NULL, '交通、运输与车辆', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5092, 5267, 0, '★', 'wharf', '码头', NULL, '交通、运输与车辆', NULL, 0, 0, 25, 'The fishing boats returned to the wharf at dawn.', '渔船在黎明时分回到了码头。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5093, 5268, 0, '★', 'whereabouts', '下落', NULL, '空间、位置与距离', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5093, 5268, 0, '★', 'whereabouts', '下落', NULL, '空间、位置与距离', NULL, 0, 0, 25, 'The police are still investigating his whereabouts.', '警方仍在调查他的下落。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5094, 5273, 0, '★', 'wretched', '可怜的、不幸的', NULL, '缺点、问题与负面评价', NULL, 0, 0, 25, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5094, 5273, 0, '★', 'wretched', '可怜的、不幸的', NULL, '缺点、问题与负面评价', NULL, 0, 0, 25, 'The wretched stray dog shivered in the cold rain.', '那只可怜的流浪狗在冷雨中瑟瑟发抖。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5095, 5277, 0, '★', 'zigzag', '曲折、之字形', NULL, '形状、尺寸与度量', NULL, 0, 0, 25, 'The path zigzags through the dense forest.', '这条小路在茂密的森林中曲折穿行。', 'DeepSeek');
 
@@ -10296,7 +10296,7 @@ INSERT INTO `cet_reranked` VALUES (5133, 3838, 8, NULL, 'soup', '汤', NULL, '�
 
 INSERT INTO `cet_reranked` VALUES (5134, 3845, 8, NULL, 'temple', '庙宇', NULL, '宗教、信仰与仪式', 'A1', 0, 0, 21.97, 'The ancient temple attracts thousands of visitors every year.', '这座古老的庙宇每年吸引成千上万的游客。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5135, 4796, 1, '★', 'antonym', '反义词', NULL, '语言、文字与符号', 'B1', 0, 0, 21.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5135, 4796, 1, '★', 'antonym', '反义词', NULL, '语言、文字与符号', 'B1', 0, 0, 21.93, 'The word \'hot\' is an antonym of \'cold\'.', '单词“hot”是“cold”的反义词。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5136, 4832, 1, '★', 'comet', '彗星', NULL, '天文、地理与宇宙', 'B1', 0, 0, 21.93, 'The comet will pass close to Earth next year.', '这颗彗星明年将接近地球。', 'DeepSeek');
 
@@ -10306,9 +10306,9 @@ INSERT INTO `cet_reranked` VALUES (5138, 4869, 1, NULL, 'fright', '惊恐', NULL
 
 INSERT INTO `cet_reranked` VALUES (5139, 4874, 1, '★', 'giggle', '咯咯地笑', NULL, '声音、喊叫与嗓音', 'B1', 0, 0, 21.93, 'The children giggled at the teacher\'s silly joke.', '孩子们被老师愚蠢的笑话逗得咯咯直笑。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5140, 4878, 1, '★', 'grill', '烤架', NULL, '烹饪、厨房与餐饮行为', 'B1', 0, 0, 21.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5140, 4878, 1, '★', 'grill', '烤架', NULL, '烹饪、厨房与餐饮行为', 'B1', 0, 0, 21.93, 'We cooked burgers on the grill.', '我们在烤架上烤了汉堡。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5141, 4881, 1, NULL, 'honeymoon', '蜜月', NULL, '旅行、旅游与行程', 'B1', 0, 0, 21.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5141, 4881, 1, NULL, 'honeymoon', '蜜月', NULL, '旅行、旅游与行程', 'B1', 0, 0, 21.93, 'They spent their honeymoon in a small seaside town.', '他们在一个海边小镇度过了蜜月。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5142, 4886, 1, '★', 'ivory', '象牙', NULL, '生物、动物与植物', 'B1', 0, 0, 21.93, 'The ban on ivory trade helps protect elephants.', '象牙贸易禁令有助于保护大象。', 'DeepSeek');
 
@@ -10318,7 +10318,7 @@ INSERT INTO `cet_reranked` VALUES (5144, 4905, 1, '★', 'mosquito', '蚊子', N
 
 INSERT INTO `cet_reranked` VALUES (5145, 4912, 1, NULL, 'nephew', '侄子', NULL, '家庭与亲属关系', 'B1', 0, 0, 21.93, 'My nephew studies economics at a university in Beijing.', '我的侄子在京的一所大学学习经济学。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5146, 4920, 1, '★', 'parrot', '鹦鹉', NULL, '生物、动物与植物', 'B1', 0, 0, 21.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5146, 4920, 1, '★', 'parrot', '鹦鹉', NULL, '生物、动物与植物', 'B1', 0, 0, 21.93, 'The parrot can copy human words.', '这只鹦鹉会模仿人说话。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5147, 4924, 1, NULL, 'peanut', '花生', NULL, '食物、饮料与饮食', 'B1', 0, 0, 21.93, 'Peanut allergies affect many children worldwide.', '花生过敏影响全球许多儿童。', 'DeepSeek');
 
@@ -10326,7 +10326,7 @@ INSERT INTO `cet_reranked` VALUES (5148, 4926, 1, NULL, 'pillow', '枕、枕头'
 
 INSERT INTO `cet_reranked` VALUES (5149, 4929, 1, NULL, 'preposition', '介词', NULL, '语言、文字与符号', 'B1', 0, 0, 21.93, 'The preposition \'of\' often indicates possession in English.', '介词of在英语中常表示所属关系。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5150, 4958, 1, '★', 'tornado', '龙卷风', NULL, '天气、气候与自然现象', 'B1', 0, 0, 21.93, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5150, 4958, 1, '★', 'tornado', '龙卷风', NULL, '天气、气候与自然现象', 'B1', 0, 0, 21.93, 'The tornado destroyed several houses in the small town.', '龙卷风摧毁了小镇上的几座房屋。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5151, 4974, 1, '★', 'encyclopedia', '百科全书', 'encyclopaedia', '书籍、文献与图书馆', 'B1', 0, 0, 21.93, 'The encyclopedia covers a wide range of scientific topics.', '这本百科全书涵盖了广泛的科学主题。', 'DeepSeek');
 
@@ -10358,13 +10358,13 @@ INSERT INTO `cet_reranked` VALUES (5164, 4978, 0, NULL, 'accustom', '习惯', NU
 
 INSERT INTO `cet_reranked` VALUES (5165, 4979, 0, NULL, 'adverb', '副词', NULL, '语言、文字与符号', 'B1', 0, 0, 20, 'The adverb clearly modifies the verb in this sentence.', '这个副词在句中明确地修饰动词。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5166, 4982, 0, NULL, 'air-conditioning', '的现在分词形式', NULL, '工具、器械与设备', 'B1', 0, 0, 20, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5166, 4982, 0, NULL, 'air-conditioning', '的现在分词形式', NULL, '工具、器械与设备', 'B1', 0, 0, 20, 'The office is air-conditioning the room quickly.', '办公室正在快速给房间降温。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5167, 5015, 0, NULL, 'boxing', '拳击', NULL, '通用名词(具体物件杂项)', 'B1', 0, 0, 20, 'The box contains several old documents.', '这个盒子里有几份旧文件。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5168, 5017, 0, NULL, 'brand-new', '崭新的', NULL, '优点、美德与正面评价', 'B1', 0, 0, 20, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5168, 5017, 0, NULL, 'brand-new', '崭新的', NULL, '优点、美德与正面评价', 'B1', 0, 0, 20, 'She bought a brand-new laptop for her online classes.', '她为上网课买了一台崭新的笔记本电脑。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5169, 5022, 0, NULL, 'buddy', '伙伴', NULL, '合作、分享与联合', 'B1', 0, 0, 20, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5169, 5022, 0, NULL, 'buddy', '伙伴', NULL, '合作、分享与联合', 'B1', 0, 0, 20, 'My buddy helps me with math homework.', '我的伙伴帮我做数学作业。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5170, 5026, 0, NULL, 'cabbage', '卷心菜', NULL, '食物、饮料与饮食', 'B1', 0, 0, 20, 'Cabbage is rich in vitamins and fiber.', '卷心菜富含维生素和纤维。', 'DeepSeek');
 
@@ -10372,7 +10372,7 @@ INSERT INTO `cet_reranked` VALUES (5171, 5061, 0, NULL, 'customs', '海关', NUL
 
 INSERT INTO `cet_reranked` VALUES (5172, 5071, 0, NULL, 'dialog', '对话', 'dialogue', '交流、讨论与协商', 'B1', 0, 0, 20, 'The dialog between the two countries resumed last year.', '两国之间的对话去年恢复了。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5173, 5079, 0, NULL, 'easy-going', '随和的', NULL, '性格与品性', 'B1', 0, 0, 20, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5173, 5079, 0, NULL, 'easy-going', '随和的', NULL, '性格与品性', 'B1', 0, 0, 20, 'My roommate is easy-going and friendly to everyone.', '我的室友很随和，对每个人都很友好。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5174, 5080, 0, NULL, 'economics', '经济学', NULL, '经济、产业与财政', 'B1', 0, 0, 20, 'Marxist economics', '马克思主义经济学', '真题 2010英二·T1');
 
@@ -10388,11 +10388,11 @@ INSERT INTO `cet_reranked` VALUES (5179, 5152, 0, NULL, 'March', '三月', NULL,
 
 INSERT INTO `cet_reranked` VALUES (5180, 5168, 0, NULL, 'northwest', '西北', NULL, '道路、路线与方向', 'B1', 0, 0, 20, 'The northwest region has abundant natural resources.', '西北地区拥有丰富的自然资源。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5181, 5176, 0, NULL, 'old-fashioned', '老式的', NULL, '颜色、外观与视觉特征', 'B1', 0, 0, 20, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5181, 5176, 0, NULL, 'old-fashioned', '老式的', NULL, '颜色、外观与视觉特征', 'B1', 0, 0, 20, 'My grandfather still uses an old-fashioned phone.', '我爷爷还在用一部老式电话。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5182, 5178, 0, NULL, 'ought to', '应该', NULL, '介词、连词与功能词', 'B1', 0, 0, 20, 'You ought to be careful', '你应该小心点。', '真题 2010英二·T4');
 
-INSERT INTO `cet_reranked` VALUES (5183, 5185, 0, '★', 'paralyze', '瘫痪', NULL, '健康、疾病与医疗', 'B1', 0, 0, 20, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5183, 5185, 0, '★', 'paralyze', '瘫痪', NULL, '健康、疾病与医疗', 'B1', 0, 0, 20, 'The accident paralyzed him from the waist down.', '那次事故使他腰部以下瘫痪。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5184, 5197, 0, NULL, 'politics', '政治、政治学', NULL, '政治、政府与制度', 'B1', 0, 0, 20, 'British politics', '英国政治', '真题 2009·T4');
 
@@ -10400,11 +10400,11 @@ INSERT INTO `cet_reranked` VALUES (5185, 5199, 0, NULL, 'provided', '提供的',
 
 INSERT INTO `cet_reranked` VALUES (5186, 5205, 0, NULL, 'regarding', '关于', NULL, '介词、连词与功能词', 'B1', 0, 0, 20, 'regarding your recent inquiry', '关于你最近的咨询', '真题 2010英一·T2');
 
-INSERT INTO `cet_reranked` VALUES (5187, 5216, 0, NULL, 'second-hand', '二手的', NULL, '通用名词(具体物件杂项)', 'B1', 0, 0, 20, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5187, 5216, 0, NULL, 'second-hand', '二手的', NULL, '通用名词(具体物件杂项)', 'B1', 0, 0, 20, 'She bought a second-hand bike for campus rides.', '她买了一辆二手自行车在校园里骑。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5188, 5230, 0, '★', 'sponge', '海绵', NULL, '材料、原料与物质', 'B1', 0, 0, 20, 'The sponge absorbs water quickly.', '海绵能迅速吸水。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5189, 5240, 0, NULL, 'telecommunications', '电信', NULL, '通讯、邮政与联络', 'B1', 0, 0, 20, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5189, 5240, 0, NULL, 'telecommunications', '电信', NULL, '通讯、邮政与联络', 'B1', 0, 0, 20, 'Telecommunications has changed how students learn online.', '电信改变了学生在线学习的方式。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5190, 5254, 0, NULL, 'up-to-date', '最新的', NULL, '通用形容词(性质状态杂项)', 'B1', 0, 0, 20, 'an up-to-date factory', '一个现代化的工厂', '真题 2010英二·T1');
 
@@ -10430,11 +10430,11 @@ INSERT INTO `cet_reranked` VALUES (5200, 4190, 5, NULL, 'frog', '蛙', NULL, '�
 
 INSERT INTO `cet_reranked` VALUES (5201, 4235, 5, NULL, 'pray', '祈祷', NULL, '宗教、信仰与仪式', 'A1', 0, 0, 17.92, 'pray for peace', '祈求和平', '真题 2023英一·T3');
 
-INSERT INTO `cet_reranked` VALUES (5202, 4327, 4, NULL, 'cute', '可爱的', NULL, '颜色、外观与视觉特征', 'A1', 0, 0, 16.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5202, 4327, 4, NULL, 'cute', '可爱的', NULL, '颜色、外观与视觉特征', 'A1', 0, 0, 16.09, 'The baby panda looks very cute.', '这只熊猫宝宝看起来非常可爱。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5203, 4369, 4, NULL, 'knife', '刀', NULL, '工具、器械与设备', 'A1', 0, 0, 16.09, 'The researchers used a sharp knife to cut the sample.', '研究人员用一把锋利的刀切割样本。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5204, 4371, 4, NULL, 'lily', '百合花', NULL, '生物、动物与植物', 'A1', 0, 0, 16.09, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5204, 4371, 4, NULL, 'lily', '百合花', NULL, '生物、动物与植物', 'A1', 0, 0, 16.09, 'She planted a white lily in the garden.', '她在花园里种了一株白百合。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5205, 4399, 4, NULL, 'rabbit', '兔子', NULL, '生物、动物与植物', 'A1', 0, 0, 16.09, 'The rabbit quickly disappeared into the thick bushes.', '兔子迅速消失在茂密的灌木丛中。', 'DeepSeek');
 
@@ -10442,17 +10442,17 @@ INSERT INTO `cet_reranked` VALUES (5206, 4415, 4, NULL, 'seventeen', '十七', N
 
 INSERT INTO `cet_reranked` VALUES (5207, 4630, 2, NULL, 'adjective', '形容词', NULL, '语言、文字与符号', 'A2', 0, 0, 15.99, 'use adjectives', '使用形容词', '真题 2020英二·T4');
 
-INSERT INTO `cet_reranked` VALUES (5208, 4664, 2, NULL, 'centimeter', '厘米', NULL, '形状、尺寸与度量', 'A2', 0, 0, 15.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5208, 4664, 2, NULL, 'centimeter', '厘米', NULL, '形状、尺寸与度量', 'A2', 0, 0, 15.99, 'The plant grew two centimeters taller this week.', '这株植物这周长高了两厘米。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5209, 4696, 2, NULL, 'euro', '欧元', NULL, '金钱、银行与金融', 'A2', 0, 0, 15.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5209, 4696, 2, NULL, 'euro', '欧元', NULL, '金钱、银行与金融', 'A2', 0, 0, 15.99, 'The price is ten euros per ticket.', '每张票的价格是十欧元。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5210, 4747, 2, '★', 'perfume', '香水', NULL, '材料、原料与物质', 'A2', 0, 0, 15.99, 'The perfume industry has grown rapidly in recent years.', '近年来，香水行业发展迅速。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5211, 4750, 2, NULL, 'raincoat', '雨衣', NULL, '外貌、服饰与打扮', 'A2', 0, 0, 15.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5211, 4750, 2, NULL, 'raincoat', '雨衣', NULL, '外貌、服饰与打扮', 'A2', 0, 0, 15.99, 'She wore a yellow raincoat in the rain.', '她在雨中穿着一件黄色雨衣。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5212, 4757, 2, NULL, 'sew', '缝', NULL, '制造、破坏与物理改变', 'A2', 0, 0, 15.99, 'She sewed the torn fabric carefully.', '她仔细地缝好了破损的布料。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5213, 4764, 2, '★', 'spaghetti', '意大利式细面条', NULL, '食物、饮料与饮食', 'A2', 0, 0, 15.99, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5213, 4764, 2, '★', 'spaghetti', '意大利式细面条', NULL, '食物、饮料与饮食', 'A2', 0, 0, 15.99, 'She cooked spaghetti for dinner last night.', '她昨晚做了意大利面当晚餐。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5214, 4521, 3, NULL, 'guitar', '吉他', NULL, '艺术、音乐与美术', 'A1', 0, 0, 13.86, 'He plays the guitar in a local band.', '他在当地一支乐队里弹吉他。', 'DeepSeek');
 
@@ -10490,13 +10490,13 @@ INSERT INTO `cet_reranked` VALUES (5230, 4652, 2, NULL, 'best', '最、最好的
 
 INSERT INTO `cet_reranked` VALUES (5231, 4755, 2, NULL, 'rose', '玫瑰', NULL, '生物、动物与植物', 'A1', 0, 0, 10.99, 'The garden is full of red roses in spring.', '春天花园里开满了红玫瑰。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5232, 5040, 0, NULL, 'clown', '小丑', NULL, '人物身份与社会角色', 'A2', 0, 0, 10, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5232, 5040, 0, NULL, 'clown', '小丑', NULL, '人物身份与社会角色', 'A2', 0, 0, 10, 'The clown made all the children laugh loudly.', '小丑让所有的孩子都大声笑了起来。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5233, 5072, 0, NULL, 'disco', '迪斯科舞厅', NULL, '娱乐、游戏与休闲', 'A2', 0, 0, 10, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5233, 5072, 0, NULL, 'disco', '迪斯科舞厅', NULL, '娱乐、游戏与休闲', 'A2', 0, 0, 10, 'They danced all night at the new disco.', '他们在新开的迪斯科舞厅跳了一整夜舞。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5234, 5100, 0, NULL, 'given', '考虑到、特定的', NULL, '给予、获得与占有', 'A2', 0, 0, 10, 'The new policy gives students more financial support.', '新政策给学生提供了更多经济支持。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5235, 5131, 0, '★', 'jelly', '果冻', NULL, '食物、饮料与饮食', 'A2', 0, 0, 10, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5235, 5131, 0, '★', 'jelly', '果冻', NULL, '食物、饮料与饮食', 'A2', 0, 0, 10, 'The kids ate jelly after lunch.', '孩子们午饭后吃了果冻。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5236, 5137, 0, NULL, 'left', '左边、向左', NULL, '空间、位置与距离', 'A2', 0, 0, 10, 'The data on the left show a clear trend.', '左边的数据显示出明显的趋势。', 'DeepSeek');
 
@@ -10504,7 +10504,7 @@ INSERT INTO `cet_reranked` VALUES (5237, 5161, 0, NULL, 'missing', '失踪的', 
 
 INSERT INTO `cet_reranked` VALUES (5238, 5164, 0, NULL, 'mug', '杯', NULL, '房间、家具与家居用品', 'A2', 0, 0, 10, 'She poured hot coffee into a ceramic mug.', '她把热咖啡倒进一个陶瓷杯里。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5239, 5177, 0, NULL, 'Olympic', '奥林匹克的', NULL, '体育、运动与竞赛', 'A2', 0, 0, 10, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5239, 5177, 0, NULL, 'Olympic', '奥林匹克的', NULL, '体育、运动与竞赛', 'A2', 0, 0, 10, 'She dreams of competing in the Olympic Games.', '她梦想参加奥林匹克运动会。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5240, 5215, 0, NULL, 'scissors', '剪刀', NULL, '工具、器械与设备', 'A2', 0, 0, 10, 'The scissors are kept in the top drawer.', '剪刀放在最上面的抽屉里。', 'DeepSeek');
 
@@ -10520,7 +10520,7 @@ INSERT INTO `cet_reranked` VALUES (5245, 4985, 0, NULL, 'am', '是', NULL, '通�
 
 INSERT INTO `cet_reranked` VALUES (5246, 4988, 0, NULL, 'April', '四月', NULL, '时间、日期与时期', 'A1', 0, 0, 5, 'The conference will be held in April next year.', '会议将于明年四月举行。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5247, 4989, 0, '★', 'apron', '围裙', NULL, '外貌、服饰与打扮', 'A1', 0, 0, 5, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5247, 4989, 0, '★', 'apron', '围裙', NULL, '外貌、服饰与打扮', 'A1', 0, 0, 5, 'She wears an apron while cooking dinner.', '她做晚饭时系着围裙。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5248, 4996, 0, NULL, 'August', '八月', NULL, '时间、日期与时期', 'A1', 0, 0, 5, 'The new policy will take effect in August.', '新政策将于八月生效。', 'DeepSeek');
 
@@ -10534,19 +10534,19 @@ INSERT INTO `cet_reranked` VALUES (5252, 5095, 0, NULL, 'Friday', '星期五', N
 
 INSERT INTO `cet_reranked` VALUES (5253, 5110, 0, NULL, 'him', '他', NULL, '数词、代词与限定词', 'A1', 0, 0, 5, 'The teacher praised him for his hard work.', '老师表扬了他的努力。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5254, 5119, 0, NULL, 'ice-cream', '冰淇淋', NULL, '食物、饮料与饮食', 'A1', 0, 0, 5, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5254, 5119, 0, NULL, 'ice-cream', '冰淇淋', NULL, '食物、饮料与饮食', 'A1', 0, 0, 5, 'The children shared a bowl of ice-cream.', '孩子们分享了一碗冰淇淋。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5255, 5126, 0, NULL, 'Internet', '因特网', NULL, '计算机、软件与互联网', 'A1', 0, 0, 5, 'The Internet has changed how people access information.', '因特网改变了人们获取信息的方式。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5256, 5128, 0, NULL, 'January', '一月', NULL, '时间、日期与时期', 'A1', 0, 0, 5, 'The new policy will take effect in January.', '新政策将在一月生效。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5257, 5129, 0, NULL, 'jeans', '牛仔裤', NULL, '外貌、服饰与打扮', 'A1', 0, 0, 5, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5257, 5129, 0, NULL, 'jeans', '牛仔裤', NULL, '外貌、服饰与打扮', 'A1', 0, 0, 5, 'She wears blue jeans to class every day.', '她每天穿蓝色牛仔裤去上课。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5258, 5132, 0, NULL, 'July', '七月', NULL, '时间、日期与时期', 'A1', 0, 0, 5, 'The new policy will take effect in July.', '新政策将于七月生效。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5259, 5133, 0, NULL, 'June', '六月', NULL, '时间、日期与时期', 'A1', 0, 0, 5, 'The new policy will take effect in June.', '新政策将于六月生效。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5260, 5144, 0, NULL, 'living-room', '起居室', NULL, '房间、家具与家居用品', 'A1', 0, 0, 5, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5260, 5144, 0, NULL, 'living-room', '起居室', NULL, '房间、家具与家居用品', 'A1', 0, 0, 5, 'We watch TV together in the living-room.', '我们一起在起居室看电视。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5261, 5154, 0, NULL, 'May', '五月', NULL, '时间、日期与时期', 'A1', 0, 0, 5, 'The new policy will take effect in May.', '新政策将于五月生效。', 'DeepSeek');
 
@@ -10580,7 +10580,7 @@ INSERT INTO `cet_reranked` VALUES (5275, 5255, 0, NULL, 'us', '我们', NULL, '�
 
 INSERT INTO `cet_reranked` VALUES (5276, 5263, 0, NULL, 'Wednesday', '星期三', NULL, '时间、日期与时期', 'A1', 0, 0, 5, 'The committee will meet next Wednesday to discuss the proposal.', '委员会将于下周三开会讨论该提案。', 'DeepSeek');
 
-INSERT INTO `cet_reranked` VALUES (5277, 5275, 0, NULL, 'yoghurt', '酸奶', NULL, '食物、饮料与饮食', 'A1', 0, 0, 5, NULL, NULL, NULL);
+INSERT INTO `cet_reranked` VALUES (5277, 5275, 0, NULL, 'yoghurt', '酸奶', NULL, '食物、饮料与饮食', 'A1', 0, 0, 5, 'She eats yoghurt with fruit every morning.', '她每天早上吃酸奶配水果。', 'DeepSeek');
 
 INSERT INTO `cet_reranked` VALUES (5278, 5276, 0, NULL, 'yours', '你的', NULL, '数词、代词与限定词', 'A1', 0, 0, 5, 'This book is yours, not mine.', '这本书是你的，不是我的。', 'DeepSeek');
 
