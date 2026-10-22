@@ -10,7 +10,7 @@
 
 每个单词有其他拼写（即考纲当中有多种写法的单词）的，一并列出，以保证原始数据的准确性。目前根据[这个数据](https://github.com/awxiaoxian2020/spelling-variations/blob/dev/src/bydictionary.json)进行了初步填充。有空再和考纲校对。
 
-[cet_full_list.json](https://github.com/exam-data/CETVocabulary/blob/master/cet_full_list.json) 里面存储了所有的数据，字段包括 `序号`、`词频`、`六级`、`单词`、`释义`、`其他拼写`、`分类名称`（117 个语义主题分类，与考研词汇数据一致）。也已转换成 [sql 文件](https://github.com/exam-data/CETVocabulary/blob/master/cet_full_list.sql)。
+[cet_full_list.json](https://github.com/exam-data/CETVocabulary/blob/master/cet_full_list.json) 里面存储了所有的数据，字段包括 `序号`、`词频`、`六级`、`单词`、`释义`、`其他拼写`、`分类名称`（117 个语义主题分类，与考研词汇数据一致）、`CEFR等级`、`学术词汇`、`高级词汇`、`综合得分`（智能重排评分）。另提供 `cet_reranked.json` / `cet_reranked_simple.json`（及同名 sql）智能重排版本，规则与考研词汇一致。也已转换成 [sql 文件](https://github.com/exam-data/CETVocabulary/blob/master/cet_full_list.sql)。
 
 本仓库数据基于 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 共享，程序基于 [MIT License](https://github.com/exam-data/CETVocabulary/blob/master/LICENSE-CODE).
 
