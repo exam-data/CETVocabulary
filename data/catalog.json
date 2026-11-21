@@ -1,0 +1,41 @@
+{
+  "说明": "所有路径相对于仓库根目录。JSON 为阅读与处理入口，SQL 为对应的 MySQL 导入文件。CET 不设真题核心词表。",
+  "datasets": [
+    {
+      "id": "full",
+      "name": "完整词表（词频顺序）",
+      "count": 5278,
+      "json": "cet_full_list.json",
+      "list_key": "四六级词汇词频排序表",
+      "sql": "data/sql/cet_full_list.sql",
+      "table": "cet_full_list"
+    },
+    {
+      "id": "reranked",
+      "name": "完整词表（智能重排）",
+      "count": 5278,
+      "json": "cet_reranked.json",
+      "list_key": "词汇表",
+      "sql": "data/sql/cet_reranked.sql",
+      "table": "cet_reranked"
+    },
+    {
+      "id": "beyond",
+      "name": "高中课标以外词汇",
+      "count": 2734,
+      "json": "cet_beyond_ks3000.json",
+      "list_key": "四六级超课标词表（课标3000以外）",
+      "sql": "data/sql/cet_beyond_ks3000.sql",
+      "table": "cet_beyond_ks3000"
+    },
+    {
+      "id": "beyond-reranked",
+      "name": "高中课标以外词汇（智能重排）",
+      "count": 2734,
+      "json": "cet_beyond_ks3000_reranked.json",
+      "list_key": "词汇表",
+      "sql": "data/sql/cet_beyond_ks3000_reranked.sql",
+      "table": "cet_beyond_ks3000_reranked"
+    }
+  ]
+}
